@@ -1,0 +1,5499 @@
+[
+ {
+  "id": "applaud",
+  "w": "applaud",
+  "zipf": 3.46,
+  "pos": "v.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "verb",
+    "cefr": "B1",
+    "headword": "applaud"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B1"
+  ],
+  "otherPos": [],
+  "cefr": "B1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/əˈplɔːd/",
+  "us": "/əˈplɔːd/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "brunch",
+  "w": "brunch",
+  "zipf": 3.46,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈbrʌntʃ/",
+  "us": "/ˈbrʌntʃ/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "criterion",
+  "w": "criterion",
+  "zipf": 3.46,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/kraɪˈtiərɪən/",
+  "us": "/kraɪˈtiərɪən/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "dialog",
+  "w": "dialog",
+  "zipf": 3.46,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "dialog"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B1"
+  ],
+  "otherPos": [],
+  "cefr": "B1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈdaɪəlɒɡ/",
+  "us": "/ˈdaɪəlɑːɡ/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "flashlight",
+  "w": "flashlight",
+  "zipf": 3.46,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng+override",
+  "ipaNote": "stress or vowel corrected after espeak-ng 1.51",
+  "uk": "/ˈflæʃlaɪt/",
+  "us": "/ˈflæʃlaɪt/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "liter",
+  "w": "liter",
+  "zipf": 3.46,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "liter"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "A2"
+  ],
+  "otherPos": [],
+  "cefr": "A2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈliːtə/",
+  "us": "/ˈliːtər/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "simplify",
+  "w": "simplify",
+  "zipf": 3.46,
+  "pos": "v.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "verb",
+    "cefr": "B1",
+    "headword": "simplify"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B1"
+  ],
+  "otherPos": [],
+  "cefr": "B1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈsɪmplɪˌfaɪ/",
+  "us": "/ˈsɪmplɪˌfaɪ/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "snowy",
+  "w": "snowy",
+  "zipf": 3.46,
+  "pos": "adj.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "adjective",
+    "cefr": "A1",
+    "headword": "snowy"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "A1"
+  ],
+  "otherPos": [],
+  "cefr": "A1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈsnəʊi/",
+  "us": "/ˈsnoʊi/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "statesman",
+  "w": "statesman",
+  "zipf": 3.46,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "statesman"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B2"
+  ],
+  "otherPos": [],
+  "cefr": "B2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈsteɪtsmən/",
+  "us": "/ˈsteɪtsmən/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "tram",
+  "w": "tram",
+  "zipf": 3.46,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "tram"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "A2"
+  ],
+  "otherPos": [],
+  "cefr": "A2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng+override",
+  "ipaNote": "stress or vowel corrected after espeak-ng 1.51",
+  "uk": "/træm/",
+  "us": "/træm/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "bathtub",
+  "w": "bathtub",
+  "zipf": 3.45,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng+override",
+  "ipaNote": "stress or vowel corrected after espeak-ng 1.51",
+  "uk": "/ˈbɑːθtʌb/",
+  "us": "/ˈbæθtʌb/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "biscuit",
+  "w": "biscuit",
+  "zipf": 3.45,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "A1",
+    "headword": "biscuit"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "A1"
+  ],
+  "otherPos": [],
+  "cefr": "A1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈbɪskɪt/",
+  "us": "/ˈbɪskɪt/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "hamburger",
+  "w": "hamburger",
+  "zipf": 3.45,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "A1",
+    "headword": "hamburger"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "A1"
+  ],
+  "otherPos": [],
+  "cefr": "A1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng+override",
+  "ipaNote": "stress or vowel corrected after espeak-ng 1.51",
+  "uk": "/ˈhæmbɜːɡə/",
+  "us": "/ˈhæmbɜːɡər/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "quake",
+  "w": "quake",
+  "zipf": 3.45,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "quake"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B1"
+  ],
+  "otherPos": [],
+  "cefr": "B1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈkweɪk/",
+  "us": "/ˈkweɪk/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "sew",
+  "w": "sew",
+  "zipf": 3.45,
+  "pos": "v.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "verb",
+    "cefr": "A2",
+    "headword": "sew"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "A2"
+  ],
+  "otherPos": [],
+  "cefr": "A2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈsəʊ/",
+  "us": "/ˈsoʊ/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "steward",
+  "w": "steward",
+  "zipf": 3.45,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈstjuːəd/",
+  "us": "/ˈstuːərd/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "stout",
+  "w": "stout",
+  "zipf": 3.45,
+  "pos": "adj.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈstaʊt/",
+  "us": "/ˈstaʊt/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "tentative",
+  "w": "tentative",
+  "zipf": 3.45,
+  "pos": "adj.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈtɛntəˌtɪv/",
+  "us": "/ˈtɛntəˌtɪv/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "cafeteria",
+  "w": "cafeteria",
+  "zipf": 3.44,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "cafeteria"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "A2"
+  ],
+  "otherPos": [],
+  "cefr": "A2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng+override",
+  "ipaNote": "stress or vowel corrected after espeak-ng 1.51",
+  "uk": "/ˌkæfəˈtɪəriə/",
+  "us": "/ˌkæfəˈtɪriə/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "clumsy",
+  "w": "clumsy",
+  "zipf": 3.44,
+  "pos": "adj.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "adjective",
+    "cefr": "B2",
+    "headword": "clumsy"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B2"
+  ],
+  "otherPos": [],
+  "cefr": "B2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈklʌmzi/",
+  "us": "/ˈklʌmzi/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "cupboard",
+  "w": "cupboard",
+  "zipf": 3.44,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "cupboard"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "A2"
+  ],
+  "otherPos": [],
+  "cefr": "A2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈkʌbəd/",
+  "us": "/ˈkʌbəd/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "dusk",
+  "w": "dusk",
+  "zipf": 3.44,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈdʌsk/",
+  "us": "/ˈdʌsk/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "lemonade",
+  "w": "lemonade",
+  "zipf": 3.44,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "lemonade"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "A2"
+  ],
+  "otherPos": [],
+  "cefr": "A2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˌlɛməˈneɪd/",
+  "us": "/ˌlɛməˈneɪd/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "postcard",
+  "w": "postcard",
+  "zipf": 3.44,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "postcard"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B1"
+  ],
+  "otherPos": [],
+  "cefr": "B1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈpəʊstkɑːd/",
+  "us": "/ˈpoʊstkɑːrd/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "questionnaire",
+  "w": "questionnaire",
+  "zipf": 3.44,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "questionnaire"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B1"
+  ],
+  "otherPos": [],
+  "cefr": "B1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˌkwɛstʃəˈneə/",
+  "us": "/ˌkwɛstʃəˈnɛr/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "riddle",
+  "w": "riddle",
+  "zipf": 3.44,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "riddle"
+   },
+   {
+    "pos": "verb",
+    "cefr": "B1",
+    "headword": "riddle"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B2"
+  ],
+  "otherPos": [
+   {
+    "pos": "verb",
+    "cefr": "B1"
+   }
+  ],
+  "cefr": "B2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈrɪdəl/",
+  "us": "/ˈrɪdəl/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "sniff",
+  "w": "sniff",
+  "zipf": 3.44,
+  "pos": "v.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "verb",
+    "cefr": "B2",
+    "headword": "sniff"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B2"
+  ],
+  "otherPos": [],
+  "cefr": "B2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈsnɪf/",
+  "us": "/ˈsnɪf/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "timetable",
+  "w": "timetable",
+  "zipf": 3.44,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "timetable"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "A2"
+  ],
+  "otherPos": [],
+  "cefr": "A2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈtaɪmteɪbəl/",
+  "us": "/ˈtaɪmteɪbəl/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "ache",
+  "w": "ache",
+  "zipf": 3.43,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "ache"
+   },
+   {
+    "pos": "verb",
+    "cefr": "B2",
+    "headword": "ache"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B1"
+  ],
+  "otherPos": [
+   {
+    "pos": "verb",
+    "cefr": "B2"
+   }
+  ],
+  "cefr": "B1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈeɪk/",
+  "us": "/ˈeɪk/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "dizzy",
+  "w": "dizzy",
+  "zipf": 3.43,
+  "pos": "adj.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "adjective",
+    "cefr": "A2",
+    "headword": "dizzy"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "A2"
+  ],
+  "otherPos": [],
+  "cefr": "A2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈdɪzi/",
+  "us": "/ˈdɪzi/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "mourn",
+  "w": "mourn",
+  "zipf": 3.43,
+  "pos": "v.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "verb",
+    "cefr": "B1",
+    "headword": "mourn"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B1"
+  ],
+  "otherPos": [],
+  "cefr": "B1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈmɔːn/",
+  "us": "/ˈmoːrn/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "betray",
+  "w": "betray",
+  "zipf": 3.42,
+  "pos": "v.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "verb",
+    "cefr": "B2",
+    "headword": "betray"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B2"
+  ],
+  "otherPos": [],
+  "cefr": "B2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/bɪˈtreɪ/",
+  "us": "/bɪˈtreɪ/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "broom",
+  "w": "broom",
+  "zipf": 3.42,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈbruːm/",
+  "us": "/ˈbruːm/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "handbag",
+  "w": "handbag",
+  "zipf": 3.42,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "handbag"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "A2"
+  ],
+  "otherPos": [],
+  "cefr": "A2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng+override",
+  "ipaNote": "stress or vowel corrected after espeak-ng 1.51",
+  "uk": "/ˈhændbæɡ/",
+  "us": "/ˈhændbæɡ/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "noodle",
+  "w": "noodle",
+  "zipf": 3.42,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈnuːdəl/",
+  "us": "/ˈnuːdəl/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "physicist",
+  "w": "physicist",
+  "zipf": 3.42,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈfɪzɪˌsɪst/",
+  "us": "/ˈfɪzɪˌsɪst/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "carve",
+  "w": "carve",
+  "zipf": 3.41,
+  "pos": "v.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "verb",
+    "cefr": "B2",
+    "headword": "carve"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B2"
+  ],
+  "otherPos": [],
+  "cefr": "B2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈkɑːv/",
+  "us": "/ˈkɑːrv/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "embarrass",
+  "w": "embarrass",
+  "zipf": 3.41,
+  "pos": "v.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "verb",
+    "cefr": "B1",
+    "headword": "embarrass"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B1"
+  ],
+  "otherPos": [],
+  "cefr": "B1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng+override",
+  "ipaNote": "stress or vowel corrected after espeak-ng 1.51",
+  "uk": "/ɪmˈbærəs/",
+  "us": "/ɪmˈbærəs/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "enquiry",
+  "w": "enquiry",
+  "zipf": 3.41,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "enquiry"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B1"
+  ],
+  "otherPos": [],
+  "cefr": "B1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ɛˈŋkwaɪəri/",
+  "us": "/ɛˈŋkwaɪəri/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "fortnight",
+  "w": "fortnight",
+  "zipf": 3.41,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "fortnight"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B1"
+  ],
+  "otherPos": [],
+  "cefr": "B1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈfɔːtnaɪt/",
+  "us": "/ˈfɔːrtnaɪt/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "arithmetic",
+  "w": "arithmetic",
+  "zipf": 3.4,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "arithmetic"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B1"
+  ],
+  "otherPos": [],
+  "cefr": "B1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/əˈrɪθməˌtɪk/",
+  "us": "/ərˈrɪθməˌtɪk/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "bedding",
+  "w": "bedding",
+  "zipf": 3.4,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈbɛdɪŋ/",
+  "us": "/ˈbɛdɪŋ/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "bureaucratic",
+  "w": "bureaucratic",
+  "zipf": 3.4,
+  "pos": "adj.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng+override",
+  "ipaNote": "stress or vowel corrected after espeak-ng 1.51",
+  "uk": "/ˌbjʊərəˈkrætɪk/",
+  "us": "/ˌbjʊərəˈkrætɪk/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "cassette",
+  "w": "cassette",
+  "zipf": 3.4,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "cassette"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "A2"
+  ],
+  "otherPos": [],
+  "cefr": "A2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/kəˈsɛt/",
+  "us": "/kəˈsɛt/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "housewife",
+  "w": "housewife",
+  "zipf": 3.4,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "housewife"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B2"
+  ],
+  "otherPos": [],
+  "cefr": "B2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈhaʊswaɪf/",
+  "us": "/ˈhaʊswaɪf/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "insure",
+  "w": "insure",
+  "zipf": 3.4,
+  "pos": "v.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ɪˈnʃʊə/",
+  "us": "/ɪˈnʃʊr/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "modem",
+  "w": "modem",
+  "zipf": 3.4,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "modem"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B1"
+  ],
+  "otherPos": [],
+  "cefr": "B1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈməʊdɛm/",
+  "us": "/ˈmoʊdəm/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "zebra",
+  "w": "zebra",
+  "zipf": 3.4,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "zebra"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B2"
+  ],
+  "otherPos": [],
+  "cefr": "B2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈzɛbrə/",
+  "us": "/ˈziːbrə/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "classify",
+  "w": "classify",
+  "zipf": 3.39,
+  "pos": "v.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "verb",
+    "cefr": "B1",
+    "headword": "classify"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B1"
+  ],
+  "otherPos": [],
+  "cefr": "B1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng+override",
+  "ipaNote": "stress or vowel corrected after espeak-ng 1.51",
+  "uk": "/ˈklæsɪfaɪ/",
+  "us": "/ˈklæsɪfaɪ/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "mop",
+  "w": "mop",
+  "zipf": 3.39,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈmɒp/",
+  "us": "/ˈmɑːp/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "troublesome",
+  "w": "troublesome",
+  "zipf": 3.39,
+  "pos": "adj.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "adjective",
+    "cefr": "B2",
+    "headword": "troublesome"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B2"
+  ],
+  "otherPos": [],
+  "cefr": "B2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈtrʌbəˌlsʌm/",
+  "us": "/ˈtrʌbəˌlsʌm/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "versatile-compact-disk",
+  "w": "versatile compact disk",
+  "zipf": 3.39,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng+override",
+  "ipaNote": "stress or vowel corrected after espeak-ng 1.51",
+  "uk": "/ˌvɜːsətaɪl kəmˈpækt ˌdɪsk/",
+  "us": "/ˌvɜːrsətaɪl kəmˈpækt ˌdɪsk/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "abrupt",
+  "w": "abrupt",
+  "zipf": 3.38,
+  "pos": "adj.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/əˈbrʌpt/",
+  "us": "/əˈbrʌpt/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "blouse",
+  "w": "blouse",
+  "zipf": 3.38,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈblaʊz/",
+  "us": "/ˈblaʊz/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "botany",
+  "w": "botany",
+  "zipf": 3.38,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "botany"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B2"
+  ],
+  "otherPos": [],
+  "cefr": "B2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈbɒtəni/",
+  "us": "/ˈbɑːtəni/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "mountainous",
+  "w": "mountainous",
+  "zipf": 3.38,
+  "pos": "adj.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈmaʊntɪnəs/",
+  "us": "/ˈmaʊntɪnəs/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "sow",
+  "w": "sow",
+  "zipf": 3.38,
+  "pos": "v.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈsəʊ/",
+  "us": "/ˈsoʊ/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "toothbrush",
+  "w": "toothbrush",
+  "zipf": 3.38,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "toothbrush"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "A2"
+  ],
+  "otherPos": [],
+  "cefr": "A2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈtuːθbrʌʃ/",
+  "us": "/ˈtuːθbrʌʃ/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "birthplace",
+  "w": "birthplace",
+  "zipf": 3.37,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "birthplace"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B2"
+  ],
+  "otherPos": [],
+  "cefr": "B2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈbɜːθpleɪs/",
+  "us": "/ˈbɜːθpleɪs/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "brochure",
+  "w": "brochure",
+  "zipf": 3.37,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "brochure"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B2"
+  ],
+  "otherPos": [],
+  "cefr": "B2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈbrəʊʃə/",
+  "us": "/broʊˈʃʊr/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "smoker",
+  "w": "smoker",
+  "zipf": 3.37,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "smoker"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B1"
+  ],
+  "otherPos": [],
+  "cefr": "B1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈsməʊkə/",
+  "us": "/ˈsmoʊkər/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "toothpaste",
+  "w": "toothpaste",
+  "zipf": 3.37,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "toothpaste"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B1"
+  ],
+  "otherPos": [],
+  "cefr": "B1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈtuːθpeɪst/",
+  "us": "/ˈtuːθpeɪst/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "weep",
+  "w": "weep",
+  "zipf": 3.37,
+  "pos": "v.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "weep"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [
+   {
+    "pos": "noun",
+    "cefr": "A2"
+   }
+  ],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈwiːp/",
+  "us": "/ˈwiːp/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "adolescence",
+  "w": "adolescence",
+  "zipf": 3.36,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng+override",
+  "ipaNote": "stress or vowel corrected after espeak-ng 1.51",
+  "uk": "/ˌædəˈlesəns/",
+  "us": "/ˌædəˈlesəns/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "apron",
+  "w": "apron",
+  "zipf": 3.36,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "A1",
+    "headword": "apron"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "A1"
+  ],
+  "otherPos": [],
+  "cefr": "A1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈeɪprən/",
+  "us": "/ˈeɪprən/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "biochemistry",
+  "w": "biochemistry",
+  "zipf": 3.36,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "biochemistry"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B1"
+  ],
+  "otherPos": [],
+  "cefr": "B1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˌbaɪəʊˈkɛmɪstri/",
+  "us": "/ˌbaɪoʊˈkɛmɪstri/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "decorate",
+  "w": "decorate",
+  "zipf": 3.36,
+  "pos": "v.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "verb",
+    "cefr": "B2",
+    "headword": "decorate"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B2"
+  ],
+  "otherPos": [],
+  "cefr": "B2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈdɛkəˌreɪt/",
+  "us": "/ˈdɛkərˌreɪt/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "glare",
+  "w": "glare",
+  "zipf": 3.36,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "glare"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B2"
+  ],
+  "otherPos": [],
+  "cefr": "B2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈɡleə/",
+  "us": "/ˈɡlɛr/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "souvenir",
+  "w": "souvenir",
+  "zipf": 3.36,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "souvenir"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B1"
+  ],
+  "otherPos": [],
+  "cefr": "B1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˌsuːvəˈniə/",
+  "us": "/ˌsuːvəˈnɪr/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "spaceship",
+  "w": "spaceship",
+  "zipf": 3.36,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "spaceship"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "A2"
+  ],
+  "otherPos": [],
+  "cefr": "A2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈspeɪsʃɪp/",
+  "us": "/ˈspeɪsʃɪp/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "contradict",
+  "w": "contradict",
+  "zipf": 3.35,
+  "pos": "v.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "verb",
+    "cefr": "B2",
+    "headword": "contradict"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B2"
+  ],
+  "otherPos": [],
+  "cefr": "B2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˌkɒntrəˈdɪkt/",
+  "us": "/ˌkɑːntrəˈdɪkt/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "hostess",
+  "w": "hostess",
+  "zipf": 3.35,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈhəʊstɛs/",
+  "us": "/ˈhoʊstɛs/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "outspoken",
+  "w": "outspoken",
+  "zipf": 3.35,
+  "pos": "adj.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/aʊˈtspəʊkən/",
+  "us": "/aʊˈtspoʊkən/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "pancake",
+  "w": "pancake",
+  "zipf": 3.35,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "pancake"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B2"
+  ],
+  "otherPos": [],
+  "cefr": "B2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng+override",
+  "ipaNote": "stress or vowel corrected after espeak-ng 1.51",
+  "uk": "/ˈpænkeɪk/",
+  "us": "/ˈpænkeɪk/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "recycle",
+  "w": "recycle",
+  "zipf": 3.35,
+  "pos": "v.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "verb",
+    "cefr": "A2",
+    "headword": "recycle"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "A2"
+  ],
+  "otherPos": [],
+  "cefr": "A2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/rɪˈsaɪkəl/",
+  "us": "/rɪˈsaɪkəl/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "watermelon",
+  "w": "watermelon",
+  "zipf": 3.35,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈwɔːtəˌmɛlən/",
+  "us": "/ˈwɔːtərˌmɛlən/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "westward",
+  "w": "westward",
+  "zipf": 3.35,
+  "pos": "adv.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "adverb",
+    "cefr": "B1",
+    "headword": "westward"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B1"
+  ],
+  "otherPos": [],
+  "cefr": "B1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈwɛstwəd/",
+  "us": "/ˈwɛstwərd/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "bungalow",
+  "w": "bungalow",
+  "zipf": 3.34,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈbʌŋɡəˌləʊ/",
+  "us": "/ˈbʌŋɡəˌloʊ/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "burglar",
+  "w": "burglar",
+  "zipf": 3.34,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "burglar"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B1"
+  ],
+  "otherPos": [],
+  "cefr": "B1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈbɜːɡlə/",
+  "us": "/ˈbɜːɡlər/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "classmate",
+  "w": "classmate",
+  "zipf": 3.34,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "A1",
+    "headword": "classmate"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "A1"
+  ],
+  "otherPos": [],
+  "cefr": "A1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng+override",
+  "ipaNote": "stress or vowel corrected after espeak-ng 1.51",
+  "uk": "/ˈklɑːsmeɪt/",
+  "us": "/ˈklæsmeɪt/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "cooker",
+  "w": "cooker",
+  "zipf": 3.34,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "cooker"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "A2"
+  ],
+  "otherPos": [],
+  "cefr": "A2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈkʊkə/",
+  "us": "/ˈkʊkər/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "mend",
+  "w": "mend",
+  "zipf": 3.33,
+  "pos": "v.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "verb",
+    "cefr": "B1",
+    "headword": "mend"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B1"
+  ],
+  "otherPos": [],
+  "cefr": "B1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈmɛnd/",
+  "us": "/ˈmɛnd/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "roundabout",
+  "w": "roundabout",
+  "zipf": 3.33,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "roundabout"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "A2"
+  ],
+  "otherPos": [],
+  "cefr": "A2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈraʊndəˌbaʊt/",
+  "us": "/ˈraʊndəˌbaʊt/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "spade",
+  "w": "spade",
+  "zipf": 3.33,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈspeɪd/",
+  "us": "/ˈspeɪd/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "giraffe",
+  "w": "giraffe",
+  "zipf": 3.32,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "giraffe"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B1"
+  ],
+  "otherPos": [],
+  "cefr": "B1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng+override",
+  "ipaNote": "stress or vowel corrected after espeak-ng 1.51",
+  "uk": "/dʒɪˈrɑːf/",
+  "us": "/dʒəˈræf/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "melon",
+  "w": "melon",
+  "zipf": 3.32,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "melon"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "A2"
+  ],
+  "otherPos": [],
+  "cefr": "A2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈmɛlən/",
+  "us": "/ˈmɛlən/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "allocate",
+  "w": "allocate",
+  "zipf": 3.31,
+  "pos": "v.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng+override",
+  "ipaNote": "stress or vowel corrected after espeak-ng 1.51",
+  "uk": "/ˈæləkeɪt/",
+  "us": "/ˈæləkeɪt/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "cosy",
+  "w": "cosy",
+  "zipf": 3.31,
+  "pos": "adj.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "adjective",
+    "cefr": "B2",
+    "headword": "cosy"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B2"
+  ],
+  "otherPos": [],
+  "cefr": "B2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈkəʊzi/",
+  "us": "/ˈkoʊzi/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "instruct",
+  "w": "instruct",
+  "zipf": 3.31,
+  "pos": "v.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "verb",
+    "cefr": "B2",
+    "headword": "instruct"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B2"
+  ],
+  "otherPos": [],
+  "cefr": "B2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ɪˈnstrʌkt/",
+  "us": "/ɪˈnstrʌkt/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "mailbox",
+  "w": "mailbox",
+  "zipf": 3.31,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "mailbox"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B1"
+  ],
+  "otherPos": [],
+  "cefr": "B1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈmeɪlbɒks/",
+  "us": "/ˈmeɪlbɑːks/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "quarrel",
+  "w": "quarrel",
+  "zipf": 3.31,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "quarrel"
+   },
+   {
+    "pos": "verb",
+    "cefr": "B2",
+    "headword": "quarrel"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B2"
+  ],
+  "otherPos": [
+   {
+    "pos": "verb",
+    "cefr": "B2"
+   }
+  ],
+  "cefr": "B2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈkwɒrəl/",
+  "us": "/ˈkwɔːrəl/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "rooster",
+  "w": "rooster",
+  "zipf": 3.31,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈruːstə/",
+  "us": "/ˈruːstər/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "weekday",
+  "w": "weekday",
+  "zipf": 3.31,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "weekday"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "A2"
+  ],
+  "otherPos": [],
+  "cefr": "A2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈwiːkdeɪ/",
+  "us": "/ˈwiːkdeɪ/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "considerate",
+  "w": "considerate",
+  "zipf": 3.3,
+  "pos": "adj.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/kəˈnsɪdərət/",
+  "us": "/kəˈnsɪdərət/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "jog",
+  "w": "jog",
+  "zipf": 3.3,
+  "pos": "v.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "jog"
+   },
+   {
+    "pos": "verb",
+    "cefr": "B1",
+    "headword": "jog"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B1"
+  ],
+  "otherPos": [
+   {
+    "pos": "noun",
+    "cefr": "B2"
+   }
+  ],
+  "cefr": "B1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈdʒɒɡ/",
+  "us": "/ˈdʒɑːɡ/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "zipper",
+  "w": "zipper",
+  "zipf": 3.3,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈzɪpə/",
+  "us": "/ˈzɪpər/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "excite",
+  "w": "excite",
+  "zipf": 3.29,
+  "pos": "v.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ɛˈksaɪt/",
+  "us": "/ɛˈksaɪt/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "hardworking",
+  "w": "hardworking",
+  "zipf": 3.29,
+  "pos": "adj.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈhɑːdwɜːkɪŋ/",
+  "us": "/ˈhɑːrdwɜːkɪŋ/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "punctuation",
+  "w": "punctuation",
+  "zipf": 3.29,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "punctuation"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "A2"
+  ],
+  "otherPos": [],
+  "cefr": "A2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˌpʌŋktʃuːˈeɪʃən/",
+  "us": "/ˌpʌŋktʃuːˈeɪʃən/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "airspace",
+  "w": "airspace",
+  "zipf": 3.28,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈeəspeɪs/",
+  "us": "/ˈɛrspeɪs/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "badminton",
+  "w": "badminton",
+  "zipf": 3.28,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "badminton"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "A2"
+  ],
+  "otherPos": [],
+  "cefr": "A2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng+override",
+  "ipaNote": "stress or vowel corrected after espeak-ng 1.51",
+  "uk": "/ˈbædmɪntən/",
+  "us": "/ˈbædmɪntən/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "eyesight",
+  "w": "eyesight",
+  "zipf": 3.28,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "eyesight"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B1"
+  ],
+  "otherPos": [],
+  "cefr": "B1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈaɪsaɪt/",
+  "us": "/ˈaɪsaɪt/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "ping-pong",
+  "w": "ping-pong",
+  "zipf": 3.28,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng+override",
+  "ipaNote": "stress or vowel corrected after espeak-ng 1.51",
+  "uk": "/ˌpɪŋˈpɒŋ/",
+  "us": "/ˌpɪŋˈpɑːŋ/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "recite",
+  "w": "recite",
+  "zipf": 3.28,
+  "pos": "v.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "verb",
+    "cefr": "B1",
+    "headword": "recite"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B1"
+  ],
+  "otherPos": [],
+  "cefr": "B1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/rɪˈsaɪt/",
+  "us": "/rɪˈsaɪt/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "shabby",
+  "w": "shabby",
+  "zipf": 3.28,
+  "pos": "adj.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "adjective",
+    "cefr": "B2",
+    "headword": "shabby"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B2"
+  ],
+  "otherPos": [],
+  "cefr": "B2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng+override",
+  "ipaNote": "stress or vowel corrected after espeak-ng 1.51",
+  "uk": "/ˈʃæbi/",
+  "us": "/ˈʃæbi/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "injure",
+  "w": "injure",
+  "zipf": 3.27,
+  "pos": "v.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "verb",
+    "cefr": "A2",
+    "headword": "injure"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "A2"
+  ],
+  "otherPos": [],
+  "cefr": "A2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈɪndʒə/",
+  "us": "/ˈɪndʒər/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "merciful",
+  "w": "merciful",
+  "zipf": 3.27,
+  "pos": "adj.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈmɜːsifəl/",
+  "us": "/ˈmɜːsifəl/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "sob",
+  "w": "sob",
+  "zipf": 3.27,
+  "pos": "v.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "verb",
+    "cefr": "B2",
+    "headword": "sob"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B2"
+  ],
+  "otherPos": [],
+  "cefr": "B2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈsɒb/",
+  "us": "/ˈsɑːb/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "receptionist",
+  "w": "receptionist",
+  "zipf": 3.26,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "receptionist"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "A2"
+  ],
+  "otherPos": [],
+  "cefr": "A2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/rɪˈsɛpʃəˌnɪst/",
+  "us": "/rɪˈsɛpʃəˌnɪst/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "stair",
+  "w": "stair",
+  "zipf": 3.26,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "stair"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "A2"
+  ],
+  "otherPos": [],
+  "cefr": "A2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈsteə/",
+  "us": "/ˈstɛr/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "tortoise",
+  "w": "tortoise",
+  "zipf": 3.26,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈtɔːtəs/",
+  "us": "/ˈtɔːrtəs/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "typewriter",
+  "w": "typewriter",
+  "zipf": 3.26,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈtaɪpraɪtə/",
+  "us": "/ˈtaɪpraɪtər/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "headmaster",
+  "w": "headmaster",
+  "zipf": 3.25,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng+override",
+  "ipaNote": "stress or vowel corrected after espeak-ng 1.51",
+  "uk": "/ˌhɛdˈmɑːstə/",
+  "us": "/ˌhɛdˈmæstər/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "quilt",
+  "w": "quilt",
+  "zipf": 3.25,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈkwɪlt/",
+  "us": "/ˈkwɪlt/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "thunderstorm",
+  "w": "thunderstorm",
+  "zipf": 3.25,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "thunderstorm"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "A2"
+  ],
+  "otherPos": [],
+  "cefr": "A2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈθʌndəˌstɔːm/",
+  "us": "/ˈθʌndərˌstoːrm/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "bandage",
+  "w": "bandage",
+  "zipf": 3.24,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "bandage"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B1"
+  ],
+  "otherPos": [],
+  "cefr": "B1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng+override",
+  "ipaNote": "stress or vowel corrected after espeak-ng 1.51",
+  "uk": "/ˈbændɪdʒ/",
+  "us": "/ˈbændɪdʒ/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "moustache",
+  "w": "moustache",
+  "zipf": 3.24,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "moustache"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B2"
+  ],
+  "otherPos": [],
+  "cefr": "B2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng+override",
+  "ipaNote": "stress or vowel corrected after espeak-ng 1.51",
+  "uk": "/məˈstɑːʃ/",
+  "us": "/ˈmʌstæʃ/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "rectangle",
+  "w": "rectangle",
+  "zipf": 3.24,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng+override",
+  "ipaNote": "stress or vowel corrected after espeak-ng 1.51",
+  "uk": "/ˈrektæŋɡl/",
+  "us": "/ˈrektæŋɡl/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "rewind",
+  "w": "rewind",
+  "zipf": 3.24,
+  "pos": "v.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/rɪˈwaɪnd/",
+  "us": "/rɪˈwaɪnd/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "bathe",
+  "w": "bathe",
+  "zipf": 3.22,
+  "pos": "v.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "verb",
+    "cefr": "B1",
+    "headword": "bathe"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B1"
+  ],
+  "otherPos": [],
+  "cefr": "B1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈbeɪð/",
+  "us": "/ˈbeɪð/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "seaweed",
+  "w": "seaweed",
+  "zipf": 3.22,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "seaweed"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B1"
+  ],
+  "otherPos": [],
+  "cefr": "B1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈsiːwiːd/",
+  "us": "/ˈsiːwiːd/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "armchair",
+  "w": "armchair",
+  "zipf": 3.21,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "armchair"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "A2"
+  ],
+  "otherPos": [],
+  "cefr": "A2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈɑːmtʃeə/",
+  "us": "/ˈɑːrmtʃɛr/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "drawback",
+  "w": "drawback",
+  "zipf": 3.21,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng+override",
+  "ipaNote": "stress or vowel corrected after espeak-ng 1.51",
+  "uk": "/ˈdrɔːbæk/",
+  "us": "/ˈdrɔːbæk/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "fragrant",
+  "w": "fragrant",
+  "zipf": 3.21,
+  "pos": "adj.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈfreɪɡrənt/",
+  "us": "/ˈfreɪɡrənt/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "kilometre",
+  "w": "kilometre",
+  "zipf": 3.21,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "kilometre"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "A2"
+  ],
+  "otherPos": [],
+  "cefr": "A2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng+override",
+  "ipaNote": "stress or vowel corrected after espeak-ng 1.51",
+  "uk": "/ˈkɪləmiːtə/",
+  "us": "/kɪˈlɑːmɪtər/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "lorry",
+  "w": "lorry",
+  "zipf": 3.21,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "lorry"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B1"
+  ],
+  "otherPos": [],
+  "cefr": "B1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈlɒri/",
+  "us": "/ˈlɔri/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "schoolboy",
+  "w": "schoolboy",
+  "zipf": 3.21,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈskuːlbɔɪ/",
+  "us": "/ˈskuːlbɔɪ/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "skateboard",
+  "w": "skateboard",
+  "zipf": 3.21,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "skateboard"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B2"
+  ],
+  "otherPos": [],
+  "cefr": "B2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈskeɪtbɔːd/",
+  "us": "/ˈskeɪtboːrd/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "anecdote",
+  "w": "anecdote",
+  "zipf": 3.2,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng+override",
+  "ipaNote": "stress or vowel corrected after espeak-ng 1.51",
+  "uk": "/ˈænɪkdəʊt/",
+  "us": "/ˈænɪkdoʊt/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "enlarge",
+  "w": "enlarge",
+  "zipf": 3.2,
+  "pos": "v.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ɛˈnlɑːdʒ/",
+  "us": "/ɛˈnlɑːrdʒ/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "skyscraper",
+  "w": "skyscraper",
+  "zipf": 3.2,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "skyscraper"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B1"
+  ],
+  "otherPos": [],
+  "cefr": "B1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈskaɪskreɪpə/",
+  "us": "/ˈskaɪskreɪpər/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "breathless",
+  "w": "breathless",
+  "zipf": 3.19,
+  "pos": "adj.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "adjective",
+    "cefr": "B1",
+    "headword": "breathless"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B1"
+  ],
+  "otherPos": [],
+  "cefr": "B1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈbrɛθləs/",
+  "us": "/ˈbrɛθləs/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "foggy",
+  "w": "foggy",
+  "zipf": 3.19,
+  "pos": "adj.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "adjective",
+    "cefr": "A1",
+    "headword": "foggy"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "A1"
+  ],
+  "otherPos": [],
+  "cefr": "A1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈfɒɡi/",
+  "us": "/ˈfɑːɡi/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "gymnasium",
+  "w": "gymnasium",
+  "zipf": 3.19,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng+override",
+  "ipaNote": "stress or vowel corrected after espeak-ng 1.51",
+  "uk": "/dʒɪmˈneɪziəm/",
+  "us": "/dʒɪmˈneɪziəm/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "kilometer",
+  "w": "kilometer",
+  "zipf": 3.19,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "kilometer"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "A2"
+  ],
+  "otherPos": [],
+  "cefr": "A2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng+override",
+  "ipaNote": "stress or vowel corrected after espeak-ng 1.51",
+  "uk": "/ˈkɪləmiːtə/",
+  "us": "/kɪˈlɑːmɪtər/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "sneeze",
+  "w": "sneeze",
+  "zipf": 3.19,
+  "pos": "v.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "sneeze"
+   },
+   {
+    "pos": "verb",
+    "cefr": "B2",
+    "headword": "sneeze"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B2"
+  ],
+  "otherPos": [
+   {
+    "pos": "noun",
+    "cefr": "B1"
+   }
+  ],
+  "cefr": "B2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈsniːz/",
+  "us": "/ˈsniːz/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "foresee",
+  "w": "foresee",
+  "zipf": 3.18,
+  "pos": "v.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "verb",
+    "cefr": "B2",
+    "headword": "foresee"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B2"
+  ],
+  "otherPos": [],
+  "cefr": "B2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng+override",
+  "ipaNote": "stress or vowel corrected after espeak-ng 1.51",
+  "uk": "/fɔːˈsiː/",
+  "us": "/fɔːrˈsiː/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "handkerchief",
+  "w": "handkerchief",
+  "zipf": 3.18,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "handkerchief"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B1"
+  ],
+  "otherPos": [],
+  "cefr": "B1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng+override",
+  "ipaNote": "stress or vowel corrected after espeak-ng 1.51",
+  "uk": "/ˈhæŋkətʃɪf/",
+  "us": "/ˈhæŋkərtʃɪf/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "howl",
+  "w": "howl",
+  "zipf": 3.18,
+  "pos": "v.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈhaʊl/",
+  "us": "/ˈhaʊl/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "canteen",
+  "w": "canteen",
+  "zipf": 3.17,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "canteen"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B1"
+  ],
+  "otherPos": [],
+  "cefr": "B1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng+override",
+  "ipaNote": "stress or vowel corrected after espeak-ng 1.51",
+  "uk": "/kænˈtiːn/",
+  "us": "/kænˈtiːn/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "circulate",
+  "w": "circulate",
+  "zipf": 3.17,
+  "pos": "v.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈsɜːkjʊˌleɪt/",
+  "us": "/ˈsɜːkjʊˌleɪt/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "passer-by",
+  "w": "passer-by",
+  "zipf": 3.17,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng+override",
+  "ipaNote": "stress or vowel corrected after espeak-ng 1.51",
+  "uk": "/ˌpɑːsəˈbaɪ/",
+  "us": "/ˌpæsərˈbaɪ/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "astronomer",
+  "w": "astronomer",
+  "zipf": 3.16,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "astronomer"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B1"
+  ],
+  "otherPos": [],
+  "cefr": "B1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/əˈstrɒnəmə/",
+  "us": "/əˈstrɑːnəmər/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "misunderstand",
+  "w": "misunderstand",
+  "zipf": 3.15,
+  "pos": "v.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "verb",
+    "cefr": "B2",
+    "headword": "misunderstand"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B2"
+  ],
+  "otherPos": [],
+  "cefr": "B2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng+override",
+  "ipaNote": "stress or vowel corrected after espeak-ng 1.51",
+  "uk": "/ˌmɪsʌndəˈstænd/",
+  "us": "/ˌmɪsʌndərˈstænd/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "settler",
+  "w": "settler",
+  "zipf": 3.15,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "settler"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B1"
+  ],
+  "otherPos": [],
+  "cefr": "B1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈsɛtlə/",
+  "us": "/ˈsɛtlər/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "sharpen",
+  "w": "sharpen",
+  "zipf": 3.15,
+  "pos": "v.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈʃɑːpən/",
+  "us": "/ˈʃɑːrpən/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "sightseeing",
+  "w": "sightseeing",
+  "zipf": 3.14,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "sightseeing"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "A2"
+  ],
+  "otherPos": [],
+  "cefr": "A2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈsaɪtsiːɪŋ/",
+  "us": "/ˈsaɪtsiːɪŋ/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "grandchild",
+  "w": "grandchild",
+  "zipf": 3.13,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "grandchild"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "A2"
+  ],
+  "otherPos": [],
+  "cefr": "A2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng+override",
+  "ipaNote": "stress or vowel corrected after espeak-ng 1.51",
+  "uk": "/ˈɡrændtʃaɪld/",
+  "us": "/ˈɡrændtʃaɪld/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "kilo",
+  "w": "kilo",
+  "zipf": 3.13,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "kilo"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "A2"
+  ],
+  "otherPos": [],
+  "cefr": "A2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈkiːləʊ/",
+  "us": "/ˈkiːloʊ/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "millimeter",
+  "w": "millimeter",
+  "zipf": 3.13,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "millimeter"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B2"
+  ],
+  "otherPos": [],
+  "cefr": "B2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈmɪlɪˌmiːtə/",
+  "us": "/ˈmɪlɪˌmiːtər/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "skillful",
+  "w": "skillful",
+  "zipf": 3.13,
+  "pos": "adj.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "adjective",
+    "cefr": "B2",
+    "headword": "skillful"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B2"
+  ],
+  "otherPos": [],
+  "cefr": "B2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈskɪlfəl/",
+  "us": "/ˈskɪlfəl/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "amuse",
+  "w": "amuse",
+  "zipf": 3.12,
+  "pos": "v.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "verb",
+    "cefr": "B2",
+    "headword": "amuse"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B2"
+  ],
+  "otherPos": [],
+  "cefr": "B2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/əˈmjuːz/",
+  "us": "/əˈmjuːz/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "dormitory",
+  "w": "dormitory",
+  "zipf": 3.12,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "dormitory"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B2"
+  ],
+  "otherPos": [],
+  "cefr": "B2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng+override",
+  "ipaNote": "stress or vowel corrected after espeak-ng 1.51",
+  "uk": "/ˈdɔːmɪtri/",
+  "us": "/ˈdɔːrmətɔːri/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "spokeswoman",
+  "w": "spokeswoman",
+  "zipf": 3.12,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "spokeswoman"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B2"
+  ],
+  "otherPos": [],
+  "cefr": "B2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈspəʊkswʊmən/",
+  "us": "/ˈspoʊkswʊmən/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "wrinkle",
+  "w": "wrinkle",
+  "zipf": 3.12,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈrɪŋkəl/",
+  "us": "/ˈrɪŋkəl/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "franc",
+  "w": "franc",
+  "zipf": 3.11,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng+override",
+  "ipaNote": "stress or vowel corrected after espeak-ng 1.51",
+  "uk": "/fræŋk/",
+  "us": "/fræŋk/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "porridge",
+  "w": "porridge",
+  "zipf": 3.11,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈpɒrɪdʒ/",
+  "us": "/ˈpɔrɪdʒ/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "postman",
+  "w": "postman",
+  "zipf": 3.1,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "postman"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B1"
+  ],
+  "otherPos": [],
+  "cefr": "B1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈpəʊstmən/",
+  "us": "/ˈpoʊstmən/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "schoolgirl",
+  "w": "schoolgirl",
+  "zipf": 3.1,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "schoolgirl"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B2"
+  ],
+  "otherPos": [],
+  "cefr": "B2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈskuːlɡɜːl/",
+  "us": "/ˈskuːlɡɜːl/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "violinist",
+  "w": "violinist",
+  "zipf": 3.1,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈvaɪəlɪˌnɪst/",
+  "us": "/ˈvaɪəlɪˌnɪst/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "sceptical",
+  "w": "sceptical",
+  "zipf": 3.09,
+  "pos": "adj.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈskɛptɪkəl/",
+  "us": "/ˈskɛptɪkəl/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "frighten",
+  "w": "frighten",
+  "zipf": 3.08,
+  "pos": "v.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "verb",
+    "cefr": "A2",
+    "headword": "frighten"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "A2"
+  ],
+  "otherPos": [],
+  "cefr": "A2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng+override",
+  "ipaNote": "stress or vowel corrected after espeak-ng 1.51",
+  "uk": "/ˈfraɪtən/",
+  "us": "/ˈfraɪtən/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "housework",
+  "w": "housework",
+  "zipf": 3.08,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "housework"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B1"
+  ],
+  "otherPos": [],
+  "cefr": "B1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈhaʊswɜːk/",
+  "us": "/ˈhaʊswɜːk/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "tiresome",
+  "w": "tiresome",
+  "zipf": 3.08,
+  "pos": "adj.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "adjective",
+    "cefr": "B2",
+    "headword": "tiresome"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B2"
+  ],
+  "otherPos": [],
+  "cefr": "B2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈtaɪəsʌm/",
+  "us": "/ˈtaɪərsʌm/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "yawn",
+  "w": "yawn",
+  "zipf": 3.07,
+  "pos": "v.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "yawn"
+   },
+   {
+    "pos": "verb",
+    "cefr": "B2",
+    "headword": "yawn"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B2"
+  ],
+  "otherPos": [
+   {
+    "pos": "noun",
+    "cefr": "B2"
+   }
+  ],
+  "cefr": "B2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈjɔːn/",
+  "us": "/ˈjɔːn/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "saucer",
+  "w": "saucer",
+  "zipf": 3.06,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "saucer"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B1"
+  ],
+  "otherPos": [],
+  "cefr": "B1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈsɔːsə/",
+  "us": "/ˈsɔːsər/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "bacterium",
+  "w": "bacterium",
+  "zipf": 3.05,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng+override",
+  "ipaNote": "stress or vowel corrected after espeak-ng 1.51",
+  "uk": "/bækˈtɪəriəm/",
+  "us": "/bækˈtɪriəm/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "crayon",
+  "w": "crayon",
+  "zipf": 3.05,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈkreɪɒn/",
+  "us": "/ˈkreɪɑːn/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "motherland",
+  "w": "motherland",
+  "zipf": 3.05,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "motherland"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B1"
+  ],
+  "otherPos": [],
+  "cefr": "B1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈmʌðɜːlənd/",
+  "us": "/ˈmʌðɜːlənd/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "smog",
+  "w": "smog",
+  "zipf": 3.05,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈsmɒɡ/",
+  "us": "/ˈsmɑːɡ/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "tremble",
+  "w": "tremble",
+  "zipf": 3.04,
+  "pos": "v.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "verb",
+    "cefr": "B1",
+    "headword": "tremble"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B1"
+  ],
+  "otherPos": [],
+  "cefr": "B1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈtrɛmbəl/",
+  "us": "/ˈtrɛmbəl/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "tasteless",
+  "w": "tasteless",
+  "zipf": 3.03,
+  "pos": "adj.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "adjective",
+    "cefr": "B1",
+    "headword": "tasteless"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B1"
+  ],
+  "otherPos": [],
+  "cefr": "B1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈteɪstləs/",
+  "us": "/ˈteɪstləs/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "wag",
+  "w": "wag",
+  "zipf": 3.03,
+  "pos": "v.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng+override",
+  "ipaNote": "stress or vowel corrected after espeak-ng 1.51",
+  "uk": "/wæɡ/",
+  "us": "/wæɡ/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "blackboard",
+  "w": "blackboard",
+  "zipf": 3.02,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "blackboard"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "A2"
+  ],
+  "otherPos": [],
+  "cefr": "A2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng+override",
+  "ipaNote": "stress or vowel corrected after espeak-ng 1.51",
+  "uk": "/ˈblækbɔːd/",
+  "us": "/ˈblækbɔːrd/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "fluency",
+  "w": "fluency",
+  "zipf": 3.02,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "fluency"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B2"
+  ],
+  "otherPos": [],
+  "cefr": "B2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈfluːənsi/",
+  "us": "/ˈfluːənsi/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "seagull",
+  "w": "seagull",
+  "zipf": 3.02,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈsiːɡʌl/",
+  "us": "/ˈsiːɡʌl/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "eggplant",
+  "w": "eggplant",
+  "zipf": 3.01,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈɛɡplənt/",
+  "us": "/ˈɛɡplənt/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "grocer",
+  "w": "grocer",
+  "zipf": 3.01,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈɡrəʊsə/",
+  "us": "/ˈɡroʊsər/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "kilogram",
+  "w": "kilogram",
+  "zipf": 3.01,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "kilogram"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "A2"
+  ],
+  "otherPos": [],
+  "cefr": "A2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng+override",
+  "ipaNote": "stress or vowel corrected after espeak-ng 1.51",
+  "uk": "/ˈkɪləɡræm/",
+  "us": "/ˈkɪləɡræm/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "mutton",
+  "w": "mutton",
+  "zipf": 3.01,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "mutton"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B2"
+  ],
+  "otherPos": [],
+  "cefr": "B2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng+override",
+  "ipaNote": "stress or vowel corrected after espeak-ng 1.51",
+  "uk": "/ˈmʌtən/",
+  "us": "/ˈmʌtən/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "sneaker",
+  "w": "sneaker",
+  "zipf": 3.01,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈsniːkə/",
+  "us": "/ˈsniːkər/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "yoghurt",
+  "w": "yoghurt",
+  "zipf": 3.01,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "A1",
+    "headword": "yoghurt"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "A1"
+  ],
+  "otherPos": [],
+  "cefr": "A1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈjɒɡət/",
+  "us": "/ˈjoʊɡərt/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "postcode",
+  "w": "postcode",
+  "zipf": 3.0,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈpəʊstkəʊd/",
+  "us": "/ˈpoʊstkoʊd/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "barbershop",
+  "w": "barbershop",
+  "zipf": 2.99,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "barbershop"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B2"
+  ],
+  "otherPos": [],
+  "cefr": "B2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈbɑːbəˌʃɒp/",
+  "us": "/ˈbɑːrbərˌʃɑːp/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "oceania",
+  "w": "Oceania",
+  "zipf": 2.99,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng+override",
+  "ipaNote": "stress or vowel corrected after espeak-ng 1.51",
+  "uk": "/ˌəʊsiˈɑːniə/",
+  "us": "/ˌoʊʃiˈæniə/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "outwards",
+  "w": "outwards",
+  "zipf": 2.99,
+  "pos": "adv.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈaʊtwədz/",
+  "us": "/ˈaʊtwərdz/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "fasten",
+  "w": "fasten",
+  "zipf": 2.98,
+  "pos": "v.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "verb",
+    "cefr": "B1",
+    "headword": "fasten"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B1"
+  ],
+  "otherPos": [],
+  "cefr": "B1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng+override",
+  "ipaNote": "stress or vowel corrected after espeak-ng 1.51",
+  "uk": "/ˈfɑːsən/",
+  "us": "/ˈfæsən/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "underline",
+  "w": "underline",
+  "zipf": 2.98,
+  "pos": "v.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "A1",
+    "headword": "underline"
+   },
+   {
+    "pos": "verb",
+    "cefr": "B1",
+    "headword": "underline"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B1"
+  ],
+  "otherPos": [
+   {
+    "pos": "noun",
+    "cefr": "A1"
+   }
+  ],
+  "cefr": "B1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˌʌndəˈlaɪn/",
+  "us": "/ˌʌndərˈlaɪn/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "erupt",
+  "w": "erupt",
+  "zipf": 2.97,
+  "pos": "v.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "verb",
+    "cefr": "B2",
+    "headword": "erupt"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B2"
+  ],
+  "otherPos": [],
+  "cefr": "B2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ɪˈrʌpt/",
+  "us": "/ɪˈrʌpt/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "idiom",
+  "w": "idiom",
+  "zipf": 2.97,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "idiom"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B1"
+  ],
+  "otherPos": [],
+  "cefr": "B1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈɪdɪəm/",
+  "us": "/ˈɪdɪəm/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "firework",
+  "w": "firework",
+  "zipf": 2.96,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "firework"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B1"
+  ],
+  "otherPos": [],
+  "cefr": "B1",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈfaɪəwɜːk/",
+  "us": "/ˈfaɪərwɜːk/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "businesswoman",
+  "w": "businesswoman",
+  "zipf": 2.95,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "businesswoman"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "A2"
+  ],
+  "otherPos": [],
+  "cefr": "A2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈbɪznəˌswʊmən/",
+  "us": "/ˈbɪznəˌswʊmən/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "eraser",
+  "w": "eraser",
+  "zipf": 2.94,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ɪˈreɪzə/",
+  "us": "/ɪˈreɪsər/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "chopsticks",
+  "w": "chopsticks",
+  "zipf": 2.93,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈtʃɒpstɪks/",
+  "us": "/ˈtʃɑːpstɪks/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "skilful",
+  "w": "skilful",
+  "zipf": 2.91,
+  "pos": "adj.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "adjective",
+    "cefr": "B2",
+    "headword": "skilful"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B2"
+  ],
+  "otherPos": [],
+  "cefr": "B2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈskɪlfəl/",
+  "us": "/ˈskɪlfəl/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "teapot",
+  "w": "teapot",
+  "zipf": 2.91,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈtiːpɒt/",
+  "us": "/ˈtiːpɑːt/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "villager",
+  "w": "villager",
+  "zipf": 2.9,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "villager"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "B2"
+  ],
+  "otherPos": [],
+  "cefr": "B2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈvɪlɪdʒə/",
+  "us": "/ˈvɪlɪdʒər/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "centimeter",
+  "w": "centimeter",
+  "zipf": 2.89,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "centimeter"
+   }
+  ],
+  "publishedVia": null,
+  "samePosLevels": [
+   "A2"
+  ],
+  "otherPos": [],
+  "cefr": "A2",
+  "decision": "cefr-j-same-pos",
+  "differ": true,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈsɛntɪˌmiːtə/",
+  "us": "/ˈsɛntɪˌmiːtər/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ },
+ {
+  "id": "chairwoman",
+  "w": "chairwoman",
+  "zipf": 2.89,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng",
+  "ipaNote": "espeak-ng 1.51, stress moved before a vowel onset, flap and syllabic consonants normalized",
+  "uk": "/ˈtʃeəwʊmən/",
+  "us": "/ˈtʃɛrwʊmən/",
+  "missingImg": false,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "upstream"
+ },
+ {
+  "id": "bean-curd",
+  "w": "bean curd",
+  "zipf": 2.88,
+  "pos": "n.",
+  "zipfBand": "C1",
+  "published": [],
+  "publishedVia": null,
+  "samePosLevels": [],
+  "otherPos": [],
+  "cefr": "C1",
+  "decision": "zipf-band",
+  "differ": false,
+  "ipaSource": "espeak-ng+override",
+  "ipaNote": "stress or vowel corrected after espeak-ng 1.51",
+  "uk": "/ˌbiːn ˈkɜːd/",
+  "us": "/ˌbiːn ˈkɜːrd/",
+  "missingImg": true,
+  "missingUk": false,
+  "missingUs": false,
+  "headwordAudio": "kokoro"
+ }
+]

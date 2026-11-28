@@ -1,0 +1,2605 @@
+[
+ {
+  "id": "applaud",
+  "w": "applaud",
+  "zipf": 3.46,
+  "zipfRaw": 3.46,
+  "zipfVia": "applaud",
+  "cefrj": [
+   {
+    "pos": "verb",
+    "cefr": "B1",
+    "headword": "applaud"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "brunch",
+  "w": "brunch",
+  "zipf": 3.46,
+  "zipfRaw": 3.46,
+  "zipfVia": "brunch",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "criterion",
+  "w": "criterion",
+  "zipf": 3.46,
+  "zipfRaw": 3.46,
+  "zipfVia": "criterion",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "dialog",
+  "w": "dialog",
+  "zipf": 3.46,
+  "zipfRaw": 3.46,
+  "zipfVia": "dialog",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "dialog"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "flashlight",
+  "w": "flashlight",
+  "zipf": 3.46,
+  "zipfRaw": 3.46,
+  "zipfVia": "flashlight",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "liter",
+  "w": "liter",
+  "zipf": 3.46,
+  "zipfRaw": 3.46,
+  "zipfVia": "liter",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "liter"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "simplify",
+  "w": "simplify",
+  "zipf": 3.46,
+  "zipfRaw": 3.46,
+  "zipfVia": "simplify",
+  "cefrj": [
+   {
+    "pos": "verb",
+    "cefr": "B1",
+    "headword": "simplify"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "snowy",
+  "w": "snowy",
+  "zipf": 3.46,
+  "zipfRaw": 3.46,
+  "zipfVia": "snowy",
+  "cefrj": [
+   {
+    "pos": "adjective",
+    "cefr": "A1",
+    "headword": "snowy"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "statesman",
+  "w": "statesman",
+  "zipf": 3.46,
+  "zipfRaw": 3.46,
+  "zipfVia": "statesman",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "statesman"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "tram",
+  "w": "tram",
+  "zipf": 3.46,
+  "zipfRaw": 3.46,
+  "zipfVia": "tram",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "tram"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "bathtub",
+  "w": "bathtub",
+  "zipf": 3.45,
+  "zipfRaw": 3.45,
+  "zipfVia": "bathtub",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "biscuit",
+  "w": "biscuit",
+  "zipf": 3.45,
+  "zipfRaw": 3.45,
+  "zipfVia": "biscuit",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "A1",
+    "headword": "biscuit"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "hamburger",
+  "w": "hamburger",
+  "zipf": 3.45,
+  "zipfRaw": 3.45,
+  "zipfVia": "hamburger",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "A1",
+    "headword": "hamburger"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "quake",
+  "w": "quake",
+  "zipf": 3.45,
+  "zipfRaw": 3.45,
+  "zipfVia": "quake",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "quake"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "sew",
+  "w": "sew",
+  "zipf": 3.45,
+  "zipfRaw": 3.45,
+  "zipfVia": "sew",
+  "cefrj": [
+   {
+    "pos": "verb",
+    "cefr": "A2",
+    "headword": "sew"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "steward",
+  "w": "steward",
+  "zipf": 3.45,
+  "zipfRaw": 3.45,
+  "zipfVia": "steward",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "stout",
+  "w": "stout",
+  "zipf": 3.45,
+  "zipfRaw": 3.45,
+  "zipfVia": "stout",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "tentative",
+  "w": "tentative",
+  "zipf": 3.45,
+  "zipfRaw": 3.45,
+  "zipfVia": "tentative",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "cafeteria",
+  "w": "cafeteria",
+  "zipf": 3.44,
+  "zipfRaw": 3.44,
+  "zipfVia": "cafeteria",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "cafeteria"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "clumsy",
+  "w": "clumsy",
+  "zipf": 3.44,
+  "zipfRaw": 3.44,
+  "zipfVia": "clumsy",
+  "cefrj": [
+   {
+    "pos": "adjective",
+    "cefr": "B2",
+    "headword": "clumsy"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "cupboard",
+  "w": "cupboard",
+  "zipf": 3.44,
+  "zipfRaw": 3.44,
+  "zipfVia": "cupboard",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "cupboard"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "dusk",
+  "w": "dusk",
+  "zipf": 3.44,
+  "zipfRaw": 3.44,
+  "zipfVia": "dusk",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "lemonade",
+  "w": "lemonade",
+  "zipf": 3.44,
+  "zipfRaw": 3.44,
+  "zipfVia": "lemonade",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "lemonade"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "postcard",
+  "w": "postcard",
+  "zipf": 3.44,
+  "zipfRaw": 3.44,
+  "zipfVia": "postcard",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "postcard"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "questionnaire",
+  "w": "questionnaire",
+  "zipf": 3.44,
+  "zipfRaw": 3.44,
+  "zipfVia": "questionnaire",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "questionnaire"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "riddle",
+  "w": "riddle",
+  "zipf": 3.44,
+  "zipfRaw": 3.44,
+  "zipfVia": "riddle",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "riddle"
+   },
+   {
+    "pos": "verb",
+    "cefr": "B1",
+    "headword": "riddle"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "sniff",
+  "w": "sniff",
+  "zipf": 3.44,
+  "zipfRaw": 3.44,
+  "zipfVia": "sniff",
+  "cefrj": [
+   {
+    "pos": "verb",
+    "cefr": "B2",
+    "headword": "sniff"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "timetable",
+  "w": "timetable",
+  "zipf": 3.44,
+  "zipfRaw": 3.44,
+  "zipfVia": "timetable",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "timetable"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "ache",
+  "w": "ache",
+  "zipf": 3.43,
+  "zipfRaw": 3.43,
+  "zipfVia": "ache",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "ache"
+   },
+   {
+    "pos": "verb",
+    "cefr": "B2",
+    "headword": "ache"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "dizzy",
+  "w": "dizzy",
+  "zipf": 3.43,
+  "zipfRaw": 3.43,
+  "zipfVia": "dizzy",
+  "cefrj": [
+   {
+    "pos": "adjective",
+    "cefr": "A2",
+    "headword": "dizzy"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "mourn",
+  "w": "mourn",
+  "zipf": 3.43,
+  "zipfRaw": 3.43,
+  "zipfVia": "mourn",
+  "cefrj": [
+   {
+    "pos": "verb",
+    "cefr": "B1",
+    "headword": "mourn"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "betray",
+  "w": "betray",
+  "zipf": 3.42,
+  "zipfRaw": 3.42,
+  "zipfVia": "betray",
+  "cefrj": [
+   {
+    "pos": "verb",
+    "cefr": "B2",
+    "headword": "betray"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "broom",
+  "w": "broom",
+  "zipf": 3.42,
+  "zipfRaw": 3.42,
+  "zipfVia": "broom",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "handbag",
+  "w": "handbag",
+  "zipf": 3.42,
+  "zipfRaw": 3.42,
+  "zipfVia": "handbag",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "handbag"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "noodle",
+  "w": "noodle",
+  "zipf": 3.42,
+  "zipfRaw": 3.42,
+  "zipfVia": "noodle",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "physicist",
+  "w": "physicist",
+  "zipf": 3.42,
+  "zipfRaw": 3.42,
+  "zipfVia": "physicist",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "carve",
+  "w": "carve",
+  "zipf": 3.41,
+  "zipfRaw": 3.41,
+  "zipfVia": "carve",
+  "cefrj": [
+   {
+    "pos": "verb",
+    "cefr": "B2",
+    "headword": "carve"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "embarrass",
+  "w": "embarrass",
+  "zipf": 3.41,
+  "zipfRaw": 3.41,
+  "zipfVia": "embarrass",
+  "cefrj": [
+   {
+    "pos": "verb",
+    "cefr": "B1",
+    "headword": "embarrass"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "enquiry",
+  "w": "enquiry",
+  "zipf": 3.41,
+  "zipfRaw": 3.41,
+  "zipfVia": "enquiry",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "enquiry"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "fortnight",
+  "w": "fortnight",
+  "zipf": 3.41,
+  "zipfRaw": 3.41,
+  "zipfVia": "fortnight",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "fortnight"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "arithmetic",
+  "w": "arithmetic",
+  "zipf": 3.4,
+  "zipfRaw": 3.4,
+  "zipfVia": "arithmetic",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "arithmetic"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "bedding",
+  "w": "bedding",
+  "zipf": 3.4,
+  "zipfRaw": 3.4,
+  "zipfVia": "bedding",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "bureaucratic",
+  "w": "bureaucratic",
+  "zipf": 3.4,
+  "zipfRaw": 3.4,
+  "zipfVia": "bureaucratic",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "cassette",
+  "w": "cassette",
+  "zipf": 3.4,
+  "zipfRaw": 3.4,
+  "zipfVia": "cassette",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "cassette"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "housewife",
+  "w": "housewife",
+  "zipf": 3.4,
+  "zipfRaw": 3.4,
+  "zipfVia": "housewife",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "housewife"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "insure",
+  "w": "insure",
+  "zipf": 3.4,
+  "zipfRaw": 3.4,
+  "zipfVia": "insure",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "modem",
+  "w": "modem",
+  "zipf": 3.4,
+  "zipfRaw": 3.4,
+  "zipfVia": "modem",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "modem"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "zebra",
+  "w": "zebra",
+  "zipf": 3.4,
+  "zipfRaw": 3.4,
+  "zipfVia": "zebra",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "zebra"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "classify",
+  "w": "classify",
+  "zipf": 3.39,
+  "zipfRaw": 3.39,
+  "zipfVia": "classify",
+  "cefrj": [
+   {
+    "pos": "verb",
+    "cefr": "B1",
+    "headword": "classify"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "mop",
+  "w": "mop",
+  "zipf": 3.39,
+  "zipfRaw": 3.39,
+  "zipfVia": "mop",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "troublesome",
+  "w": "troublesome",
+  "zipf": 3.39,
+  "zipfRaw": 3.39,
+  "zipfVia": "troublesome",
+  "cefrj": [
+   {
+    "pos": "adjective",
+    "cefr": "B2",
+    "headword": "troublesome"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "versatile-compact-disk",
+  "w": "versatile compact disk",
+  "zipf": 3.39,
+  "zipfRaw": 3.39,
+  "zipfVia": "versatile compact disk",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "abrupt",
+  "w": "abrupt",
+  "zipf": 3.38,
+  "zipfRaw": 3.38,
+  "zipfVia": "abrupt",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "blouse",
+  "w": "blouse",
+  "zipf": 3.38,
+  "zipfRaw": 3.38,
+  "zipfVia": "blouse",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "botany",
+  "w": "botany",
+  "zipf": 3.38,
+  "zipfRaw": 3.38,
+  "zipfVia": "botany",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "botany"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "mountainous",
+  "w": "mountainous",
+  "zipf": 3.38,
+  "zipfRaw": 3.38,
+  "zipfVia": "mountainous",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "sow",
+  "w": "sow",
+  "zipf": 3.38,
+  "zipfRaw": 3.38,
+  "zipfVia": "sow",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "toothbrush",
+  "w": "toothbrush",
+  "zipf": 3.38,
+  "zipfRaw": 3.38,
+  "zipfVia": "toothbrush",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "toothbrush"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "birthplace",
+  "w": "birthplace",
+  "zipf": 3.37,
+  "zipfRaw": 3.37,
+  "zipfVia": "birthplace",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "birthplace"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "brochure",
+  "w": "brochure",
+  "zipf": 3.37,
+  "zipfRaw": 3.37,
+  "zipfVia": "brochure",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "brochure"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "smoker",
+  "w": "smoker",
+  "zipf": 3.37,
+  "zipfRaw": 3.37,
+  "zipfVia": "smoker",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "smoker"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "toothpaste",
+  "w": "toothpaste",
+  "zipf": 3.37,
+  "zipfRaw": 3.37,
+  "zipfVia": "toothpaste",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "toothpaste"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "weep",
+  "w": "weep",
+  "zipf": 3.37,
+  "zipfRaw": 3.37,
+  "zipfVia": "weep",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "weep"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "adolescence",
+  "w": "adolescence",
+  "zipf": 3.36,
+  "zipfRaw": 3.36,
+  "zipfVia": "adolescence",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "apron",
+  "w": "apron",
+  "zipf": 3.36,
+  "zipfRaw": 3.36,
+  "zipfVia": "apron",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "A1",
+    "headword": "apron"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "biochemistry",
+  "w": "biochemistry",
+  "zipf": 3.36,
+  "zipfRaw": 3.36,
+  "zipfVia": "biochemistry",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "biochemistry"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "decorate",
+  "w": "decorate",
+  "zipf": 3.36,
+  "zipfRaw": 3.36,
+  "zipfVia": "decorate",
+  "cefrj": [
+   {
+    "pos": "verb",
+    "cefr": "B2",
+    "headword": "decorate"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "glare",
+  "w": "glare",
+  "zipf": 3.36,
+  "zipfRaw": 3.36,
+  "zipfVia": "glare",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "glare"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "souvenir",
+  "w": "souvenir",
+  "zipf": 3.36,
+  "zipfRaw": 3.36,
+  "zipfVia": "souvenir",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "souvenir"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "spaceship",
+  "w": "spaceship",
+  "zipf": 3.36,
+  "zipfRaw": 3.36,
+  "zipfVia": "spaceship",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "spaceship"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "contradict",
+  "w": "contradict",
+  "zipf": 3.35,
+  "zipfRaw": 3.35,
+  "zipfVia": "contradict",
+  "cefrj": [
+   {
+    "pos": "verb",
+    "cefr": "B2",
+    "headword": "contradict"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "hostess",
+  "w": "hostess",
+  "zipf": 3.35,
+  "zipfRaw": 3.35,
+  "zipfVia": "hostess",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "outspoken",
+  "w": "outspoken",
+  "zipf": 3.35,
+  "zipfRaw": 3.35,
+  "zipfVia": "outspoken",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "pancake",
+  "w": "pancake",
+  "zipf": 3.35,
+  "zipfRaw": 3.35,
+  "zipfVia": "pancake",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "pancake"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "recycle",
+  "w": "recycle",
+  "zipf": 3.35,
+  "zipfRaw": 3.35,
+  "zipfVia": "recycle",
+  "cefrj": [
+   {
+    "pos": "verb",
+    "cefr": "A2",
+    "headword": "recycle"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "watermelon",
+  "w": "watermelon",
+  "zipf": 3.35,
+  "zipfRaw": 3.35,
+  "zipfVia": "watermelon",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "westward",
+  "w": "westward",
+  "zipf": 3.35,
+  "zipfRaw": 3.35,
+  "zipfVia": "westward",
+  "cefrj": [
+   {
+    "pos": "adverb",
+    "cefr": "B1",
+    "headword": "westward"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "bungalow",
+  "w": "bungalow",
+  "zipf": 3.34,
+  "zipfRaw": 3.34,
+  "zipfVia": "bungalow",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "burglar",
+  "w": "burglar",
+  "zipf": 3.34,
+  "zipfRaw": 3.34,
+  "zipfVia": "burglar",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "burglar"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "classmate",
+  "w": "classmate",
+  "zipf": 3.34,
+  "zipfRaw": 3.34,
+  "zipfVia": "classmate",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "A1",
+    "headword": "classmate"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "cooker",
+  "w": "cooker",
+  "zipf": 3.34,
+  "zipfRaw": 3.34,
+  "zipfVia": "cooker",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "cooker"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "mend",
+  "w": "mend",
+  "zipf": 3.33,
+  "zipfRaw": 3.33,
+  "zipfVia": "mend",
+  "cefrj": [
+   {
+    "pos": "verb",
+    "cefr": "B1",
+    "headword": "mend"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "roundabout",
+  "w": "roundabout",
+  "zipf": 3.33,
+  "zipfRaw": 3.33,
+  "zipfVia": "roundabout",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "roundabout"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "spade",
+  "w": "spade",
+  "zipf": 3.33,
+  "zipfRaw": 3.33,
+  "zipfVia": "spade",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "giraffe",
+  "w": "giraffe",
+  "zipf": 3.32,
+  "zipfRaw": 3.32,
+  "zipfVia": "giraffe",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "giraffe"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "melon",
+  "w": "melon",
+  "zipf": 3.32,
+  "zipfRaw": 3.32,
+  "zipfVia": "melon",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "melon"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "allocate",
+  "w": "allocate",
+  "zipf": 3.31,
+  "zipfRaw": 3.31,
+  "zipfVia": "allocate",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "cosy",
+  "w": "cosy",
+  "zipf": 3.31,
+  "zipfRaw": 3.31,
+  "zipfVia": "cosy",
+  "cefrj": [
+   {
+    "pos": "adjective",
+    "cefr": "B2",
+    "headword": "cosy"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "instruct",
+  "w": "instruct",
+  "zipf": 3.31,
+  "zipfRaw": 3.31,
+  "zipfVia": "instruct",
+  "cefrj": [
+   {
+    "pos": "verb",
+    "cefr": "B2",
+    "headword": "instruct"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "mailbox",
+  "w": "mailbox",
+  "zipf": 3.31,
+  "zipfRaw": 3.31,
+  "zipfVia": "mailbox",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "mailbox"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "quarrel",
+  "w": "quarrel",
+  "zipf": 3.31,
+  "zipfRaw": 3.31,
+  "zipfVia": "quarrel",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "quarrel"
+   },
+   {
+    "pos": "verb",
+    "cefr": "B2",
+    "headword": "quarrel"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "rooster",
+  "w": "rooster",
+  "zipf": 3.31,
+  "zipfRaw": 3.31,
+  "zipfVia": "rooster",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "weekday",
+  "w": "weekday",
+  "zipf": 3.31,
+  "zipfRaw": 3.31,
+  "zipfVia": "weekday",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "weekday"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "considerate",
+  "w": "considerate",
+  "zipf": 3.3,
+  "zipfRaw": 3.3,
+  "zipfVia": "considerate",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "jog",
+  "w": "jog",
+  "zipf": 3.3,
+  "zipfRaw": 3.3,
+  "zipfVia": "jog",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "jog"
+   },
+   {
+    "pos": "verb",
+    "cefr": "B1",
+    "headword": "jog"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "zipper",
+  "w": "zipper",
+  "zipf": 3.3,
+  "zipfRaw": 3.3,
+  "zipfVia": "zipper",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "excite",
+  "w": "excite",
+  "zipf": 3.29,
+  "zipfRaw": 3.29,
+  "zipfVia": "excite",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "hardworking",
+  "w": "hardworking",
+  "zipf": 3.29,
+  "zipfRaw": 3.29,
+  "zipfVia": "hardworking",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "punctuation",
+  "w": "punctuation",
+  "zipf": 3.29,
+  "zipfRaw": 3.29,
+  "zipfVia": "punctuation",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "punctuation"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "airspace",
+  "w": "airspace",
+  "zipf": 3.28,
+  "zipfRaw": 3.28,
+  "zipfVia": "airspace",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "badminton",
+  "w": "badminton",
+  "zipf": 3.28,
+  "zipfRaw": 3.28,
+  "zipfVia": "badminton",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "badminton"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "eyesight",
+  "w": "eyesight",
+  "zipf": 3.28,
+  "zipfRaw": 3.28,
+  "zipfVia": "eyesight",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "eyesight"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "ping-pong",
+  "w": "ping-pong",
+  "zipf": 3.28,
+  "zipfRaw": 3.28,
+  "zipfVia": "ping-pong",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "recite",
+  "w": "recite",
+  "zipf": 3.28,
+  "zipfRaw": 3.28,
+  "zipfVia": "recite",
+  "cefrj": [
+   {
+    "pos": "verb",
+    "cefr": "B1",
+    "headword": "recite"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "shabby",
+  "w": "shabby",
+  "zipf": 3.28,
+  "zipfRaw": 3.28,
+  "zipfVia": "shabby",
+  "cefrj": [
+   {
+    "pos": "adjective",
+    "cefr": "B2",
+    "headword": "shabby"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "injure",
+  "w": "injure",
+  "zipf": 3.27,
+  "zipfRaw": 3.27,
+  "zipfVia": "injure",
+  "cefrj": [
+   {
+    "pos": "verb",
+    "cefr": "A2",
+    "headword": "injure"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "merciful",
+  "w": "merciful",
+  "zipf": 3.27,
+  "zipfRaw": 3.27,
+  "zipfVia": "merciful",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "sob",
+  "w": "sob",
+  "zipf": 3.27,
+  "zipfRaw": 3.27,
+  "zipfVia": "sob",
+  "cefrj": [
+   {
+    "pos": "verb",
+    "cefr": "B2",
+    "headword": "sob"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "receptionist",
+  "w": "receptionist",
+  "zipf": 3.26,
+  "zipfRaw": 3.26,
+  "zipfVia": "receptionist",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "receptionist"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "stair",
+  "w": "stair",
+  "zipf": 3.26,
+  "zipfRaw": 3.26,
+  "zipfVia": "stair",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "stair"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "tortoise",
+  "w": "tortoise",
+  "zipf": 3.26,
+  "zipfRaw": 3.26,
+  "zipfVia": "tortoise",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "typewriter",
+  "w": "typewriter",
+  "zipf": 3.26,
+  "zipfRaw": 3.26,
+  "zipfVia": "typewriter",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "headmaster",
+  "w": "headmaster",
+  "zipf": 3.25,
+  "zipfRaw": 3.25,
+  "zipfVia": "headmaster",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "quilt",
+  "w": "quilt",
+  "zipf": 3.25,
+  "zipfRaw": 3.25,
+  "zipfVia": "quilt",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "thunderstorm",
+  "w": "thunderstorm",
+  "zipf": 3.25,
+  "zipfRaw": 3.25,
+  "zipfVia": "thunderstorm",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "thunderstorm"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "bandage",
+  "w": "bandage",
+  "zipf": 3.24,
+  "zipfRaw": 3.24,
+  "zipfVia": "bandage",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "bandage"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "moustache",
+  "w": "moustache",
+  "zipf": 3.24,
+  "zipfRaw": 3.24,
+  "zipfVia": "moustache",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "moustache"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "rectangle",
+  "w": "rectangle",
+  "zipf": 3.24,
+  "zipfRaw": 3.24,
+  "zipfVia": "rectangle",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "rewind",
+  "w": "rewind",
+  "zipf": 3.24,
+  "zipfRaw": 3.24,
+  "zipfVia": "rewind",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "bathe",
+  "w": "bathe",
+  "zipf": 3.22,
+  "zipfRaw": 3.22,
+  "zipfVia": "bathe",
+  "cefrj": [
+   {
+    "pos": "verb",
+    "cefr": "B1",
+    "headword": "bathe"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "seaweed",
+  "w": "seaweed",
+  "zipf": 3.22,
+  "zipfRaw": 3.22,
+  "zipfVia": "seaweed",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "seaweed"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "armchair",
+  "w": "armchair",
+  "zipf": 3.21,
+  "zipfRaw": 3.21,
+  "zipfVia": "armchair",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "armchair"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "drawback",
+  "w": "drawback",
+  "zipf": 3.21,
+  "zipfRaw": 3.21,
+  "zipfVia": "drawback",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "fragrant",
+  "w": "fragrant",
+  "zipf": 3.21,
+  "zipfRaw": 3.21,
+  "zipfVia": "fragrant",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "kilometre",
+  "w": "kilometre",
+  "zipf": 3.21,
+  "zipfRaw": 3.21,
+  "zipfVia": "kilometre",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "kilometre"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "lorry",
+  "w": "lorry",
+  "zipf": 3.21,
+  "zipfRaw": 3.21,
+  "zipfVia": "lorry",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "lorry"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "schoolboy",
+  "w": "schoolboy",
+  "zipf": 3.21,
+  "zipfRaw": 3.21,
+  "zipfVia": "schoolboy",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "skateboard",
+  "w": "skateboard",
+  "zipf": 3.21,
+  "zipfRaw": 3.21,
+  "zipfVia": "skateboard",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "skateboard"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "anecdote",
+  "w": "anecdote",
+  "zipf": 3.2,
+  "zipfRaw": 3.2,
+  "zipfVia": "anecdote",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "enlarge",
+  "w": "enlarge",
+  "zipf": 3.2,
+  "zipfRaw": 3.2,
+  "zipfVia": "enlarge",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "skyscraper",
+  "w": "skyscraper",
+  "zipf": 3.2,
+  "zipfRaw": 3.2,
+  "zipfVia": "skyscraper",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "skyscraper"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "breathless",
+  "w": "breathless",
+  "zipf": 3.19,
+  "zipfRaw": 3.19,
+  "zipfVia": "breathless",
+  "cefrj": [
+   {
+    "pos": "adjective",
+    "cefr": "B1",
+    "headword": "breathless"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "foggy",
+  "w": "foggy",
+  "zipf": 3.19,
+  "zipfRaw": 3.19,
+  "zipfVia": "foggy",
+  "cefrj": [
+   {
+    "pos": "adjective",
+    "cefr": "A1",
+    "headword": "foggy"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "gymnasium",
+  "w": "gymnasium",
+  "zipf": 3.19,
+  "zipfRaw": 3.19,
+  "zipfVia": "gymnasium",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "kilometer",
+  "w": "kilometer",
+  "zipf": 3.19,
+  "zipfRaw": 3.19,
+  "zipfVia": "kilometer",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "kilometer"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "sneeze",
+  "w": "sneeze",
+  "zipf": 3.19,
+  "zipfRaw": 3.19,
+  "zipfVia": "sneeze",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "sneeze"
+   },
+   {
+    "pos": "verb",
+    "cefr": "B2",
+    "headword": "sneeze"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "foresee",
+  "w": "foresee",
+  "zipf": 3.18,
+  "zipfRaw": 3.18,
+  "zipfVia": "foresee",
+  "cefrj": [
+   {
+    "pos": "verb",
+    "cefr": "B2",
+    "headword": "foresee"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "handkerchief",
+  "w": "handkerchief",
+  "zipf": 3.18,
+  "zipfRaw": 3.18,
+  "zipfVia": "handkerchief",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "handkerchief"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "howl",
+  "w": "howl",
+  "zipf": 3.18,
+  "zipfRaw": 3.18,
+  "zipfVia": "howl",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "canteen",
+  "w": "canteen",
+  "zipf": 3.17,
+  "zipfRaw": 3.17,
+  "zipfVia": "canteen",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "canteen"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "circulate",
+  "w": "circulate",
+  "zipf": 3.17,
+  "zipfRaw": 3.17,
+  "zipfVia": "circulate",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "passer-by",
+  "w": "passer-by",
+  "zipf": 3.17,
+  "zipfRaw": 3.17,
+  "zipfVia": "passer-by",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "astronomer",
+  "w": "astronomer",
+  "zipf": 3.16,
+  "zipfRaw": 3.16,
+  "zipfVia": "astronomer",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "astronomer"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "misunderstand",
+  "w": "misunderstand",
+  "zipf": 3.15,
+  "zipfRaw": 3.15,
+  "zipfVia": "misunderstand",
+  "cefrj": [
+   {
+    "pos": "verb",
+    "cefr": "B2",
+    "headword": "misunderstand"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "settler",
+  "w": "settler",
+  "zipf": 3.15,
+  "zipfRaw": 3.15,
+  "zipfVia": "settler",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "settler"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "sharpen",
+  "w": "sharpen",
+  "zipf": 3.15,
+  "zipfRaw": 3.15,
+  "zipfVia": "sharpen",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "sightseeing",
+  "w": "sightseeing",
+  "zipf": 3.14,
+  "zipfRaw": 3.14,
+  "zipfVia": "sightseeing",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "sightseeing"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "grandchild",
+  "w": "grandchild",
+  "zipf": 3.13,
+  "zipfRaw": 3.13,
+  "zipfVia": "grandchild",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "grandchild"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "kilo",
+  "w": "kilo",
+  "zipf": 3.13,
+  "zipfRaw": 3.13,
+  "zipfVia": "kilo",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "kilo"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "millimeter",
+  "w": "millimeter",
+  "zipf": 3.13,
+  "zipfRaw": 3.13,
+  "zipfVia": "millimeter",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "millimeter"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "skillful",
+  "w": "skillful",
+  "zipf": 3.13,
+  "zipfRaw": 3.13,
+  "zipfVia": "skillful",
+  "cefrj": [
+   {
+    "pos": "adjective",
+    "cefr": "B2",
+    "headword": "skillful"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "amuse",
+  "w": "amuse",
+  "zipf": 3.12,
+  "zipfRaw": 3.12,
+  "zipfVia": "amuse",
+  "cefrj": [
+   {
+    "pos": "verb",
+    "cefr": "B2",
+    "headword": "amuse"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "dormitory",
+  "w": "dormitory",
+  "zipf": 3.12,
+  "zipfRaw": 3.12,
+  "zipfVia": "dormitory",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "dormitory"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "spokeswoman",
+  "w": "spokeswoman",
+  "zipf": 3.12,
+  "zipfRaw": 3.12,
+  "zipfVia": "spokeswoman",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "spokeswoman"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "wrinkle",
+  "w": "wrinkle",
+  "zipf": 3.12,
+  "zipfRaw": 3.12,
+  "zipfVia": "wrinkle",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "franc",
+  "w": "franc",
+  "zipf": 3.11,
+  "zipfRaw": 3.11,
+  "zipfVia": "franc",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "porridge",
+  "w": "porridge",
+  "zipf": 3.11,
+  "zipfRaw": 3.11,
+  "zipfVia": "porridge",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "postman",
+  "w": "postman",
+  "zipf": 3.1,
+  "zipfRaw": 3.1,
+  "zipfVia": "postman",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "postman"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "schoolgirl",
+  "w": "schoolgirl",
+  "zipf": 3.1,
+  "zipfRaw": 3.1,
+  "zipfVia": "schoolgirl",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "schoolgirl"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "violinist",
+  "w": "violinist",
+  "zipf": 3.1,
+  "zipfRaw": 3.1,
+  "zipfVia": "violinist",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "sceptical",
+  "w": "sceptical",
+  "zipf": 3.09,
+  "zipfRaw": 3.09,
+  "zipfVia": "sceptical",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "frighten",
+  "w": "frighten",
+  "zipf": 3.08,
+  "zipfRaw": 3.08,
+  "zipfVia": "frighten",
+  "cefrj": [
+   {
+    "pos": "verb",
+    "cefr": "A2",
+    "headword": "frighten"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "housework",
+  "w": "housework",
+  "zipf": 3.08,
+  "zipfRaw": 3.08,
+  "zipfVia": "housework",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "housework"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "tiresome",
+  "w": "tiresome",
+  "zipf": 3.08,
+  "zipfRaw": 3.08,
+  "zipfVia": "tiresome",
+  "cefrj": [
+   {
+    "pos": "adjective",
+    "cefr": "B2",
+    "headword": "tiresome"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "yawn",
+  "w": "yawn",
+  "zipf": 3.07,
+  "zipfRaw": 3.07,
+  "zipfVia": "yawn",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "yawn"
+   },
+   {
+    "pos": "verb",
+    "cefr": "B2",
+    "headword": "yawn"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "saucer",
+  "w": "saucer",
+  "zipf": 3.06,
+  "zipfRaw": 3.06,
+  "zipfVia": "saucer",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "saucer"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "bacterium",
+  "w": "bacterium",
+  "zipf": 3.05,
+  "zipfRaw": 3.05,
+  "zipfVia": "bacterium",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "crayon",
+  "w": "crayon",
+  "zipf": 3.05,
+  "zipfRaw": 3.05,
+  "zipfVia": "crayon",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "motherland",
+  "w": "motherland",
+  "zipf": 3.05,
+  "zipfRaw": 3.05,
+  "zipfVia": "motherland",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "motherland"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "smog",
+  "w": "smog",
+  "zipf": 3.05,
+  "zipfRaw": 3.05,
+  "zipfVia": "smog",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "tremble",
+  "w": "tremble",
+  "zipf": 3.04,
+  "zipfRaw": 3.04,
+  "zipfVia": "tremble",
+  "cefrj": [
+   {
+    "pos": "verb",
+    "cefr": "B1",
+    "headword": "tremble"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "tasteless",
+  "w": "tasteless",
+  "zipf": 3.03,
+  "zipfRaw": 3.03,
+  "zipfVia": "tasteless",
+  "cefrj": [
+   {
+    "pos": "adjective",
+    "cefr": "B1",
+    "headword": "tasteless"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "wag",
+  "w": "wag",
+  "zipf": 3.03,
+  "zipfRaw": 3.03,
+  "zipfVia": "wag",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "blackboard",
+  "w": "blackboard",
+  "zipf": 3.02,
+  "zipfRaw": 3.02,
+  "zipfVia": "blackboard",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "blackboard"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "fluency",
+  "w": "fluency",
+  "zipf": 3.02,
+  "zipfRaw": 3.02,
+  "zipfVia": "fluency",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "fluency"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "seagull",
+  "w": "seagull",
+  "zipf": 3.02,
+  "zipfRaw": 3.02,
+  "zipfVia": "seagull",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "eggplant",
+  "w": "eggplant",
+  "zipf": 3.01,
+  "zipfRaw": 3.01,
+  "zipfVia": "eggplant",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "grocer",
+  "w": "grocer",
+  "zipf": 3.01,
+  "zipfRaw": 3.01,
+  "zipfVia": "grocer",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "kilogram",
+  "w": "kilogram",
+  "zipf": 3.01,
+  "zipfRaw": 3.01,
+  "zipfVia": "kilogram",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "kilogram"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "mutton",
+  "w": "mutton",
+  "zipf": 3.01,
+  "zipfRaw": 3.01,
+  "zipfVia": "mutton",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "mutton"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "sneaker",
+  "w": "sneaker",
+  "zipf": 3.01,
+  "zipfRaw": 3.01,
+  "zipfVia": "sneaker",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "yoghurt",
+  "w": "yoghurt",
+  "zipf": 3.01,
+  "zipfRaw": 3.01,
+  "zipfVia": "yoghurt",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "A1",
+    "headword": "yoghurt"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "postcode",
+  "w": "postcode",
+  "zipf": 3.0,
+  "zipfRaw": 3.0,
+  "zipfVia": "postcode",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "barbershop",
+  "w": "barbershop",
+  "zipf": 2.99,
+  "zipfRaw": 2.99,
+  "zipfVia": "barbershop",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "barbershop"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "oceania",
+  "w": "Oceania",
+  "zipf": 2.99,
+  "zipfRaw": 2.99,
+  "zipfVia": "oceania",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "outwards",
+  "w": "outwards",
+  "zipf": 2.99,
+  "zipfRaw": 2.99,
+  "zipfVia": "outwards",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "fasten",
+  "w": "fasten",
+  "zipf": 2.98,
+  "zipfRaw": 2.98,
+  "zipfVia": "fasten",
+  "cefrj": [
+   {
+    "pos": "verb",
+    "cefr": "B1",
+    "headword": "fasten"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "underline",
+  "w": "underline",
+  "zipf": 2.98,
+  "zipfRaw": 2.98,
+  "zipfVia": "underline",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "A1",
+    "headword": "underline"
+   },
+   {
+    "pos": "verb",
+    "cefr": "B1",
+    "headword": "underline"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "erupt",
+  "w": "erupt",
+  "zipf": 2.97,
+  "zipfRaw": 2.97,
+  "zipfVia": "erupt",
+  "cefrj": [
+   {
+    "pos": "verb",
+    "cefr": "B2",
+    "headword": "erupt"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "idiom",
+  "w": "idiom",
+  "zipf": 2.97,
+  "zipfRaw": 2.97,
+  "zipfVia": "idiom",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "idiom"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "firework",
+  "w": "firework",
+  "zipf": 2.96,
+  "zipfRaw": 2.96,
+  "zipfVia": "firework",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "firework"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "businesswoman",
+  "w": "businesswoman",
+  "zipf": 2.95,
+  "zipfRaw": 2.95,
+  "zipfVia": "businesswoman",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "businesswoman"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "eraser",
+  "w": "eraser",
+  "zipf": 2.94,
+  "zipfRaw": 2.94,
+  "zipfVia": "eraser",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "chopsticks",
+  "w": "chopsticks",
+  "zipf": 2.93,
+  "zipfRaw": 2.93,
+  "zipfVia": "chopsticks",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "skilful",
+  "w": "skilful",
+  "zipf": 2.91,
+  "zipfRaw": 2.91,
+  "zipfVia": "skilful",
+  "cefrj": [
+   {
+    "pos": "adjective",
+    "cefr": "B2",
+    "headword": "skilful"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "teapot",
+  "w": "teapot",
+  "zipf": 2.91,
+  "zipfRaw": 2.91,
+  "zipfVia": "teapot",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "villager",
+  "w": "villager",
+  "zipf": 2.9,
+  "zipfRaw": 2.9,
+  "zipfVia": "villager",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "villager"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "centimeter",
+  "w": "centimeter",
+  "zipf": 2.89,
+  "zipfRaw": 2.89,
+  "zipfVia": "centimeter",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "centimeter"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "chairwoman",
+  "w": "chairwoman",
+  "zipf": 2.89,
+  "zipfRaw": 2.89,
+  "zipfVia": "chairwoman",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "bean-curd",
+  "w": "bean curd",
+  "zipf": 2.88,
+  "zipfRaw": 2.88,
+  "zipfVia": "bean curd",
+  "cefrj": [],
+  "cefrj_via": null
+ }
+]
