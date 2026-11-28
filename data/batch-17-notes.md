@@ -107,7 +107,31 @@ hamburger, quake, stout, lemonade, betray, broom, noodle, bedding, bureaucratic,
 
 新词的两条例句都用本地 Kokoro `af_heart`、美式、语速 1.0 录。已经挂在旧卡上的例句录音没有重录。同 id 上未挂到旧卡的上游例句文件换成了新句子，共 148 个路径，否则新卡会播错句子。稿和 SHA-256 在 `data/batch-17-sentence-audio.json`。时长没有超出中位数 0.65–2.2 倍的离群句。`data/sentence-audio-provenance.json` 只为这 200 张新卡追加了核对脚本。开屏「欢迎打开高考词图」没有重录。
 
+## 复核修订
+
+独立复核要求先停在这一提交上改提示，不重录、不改英文例句、不改已有 3197 张卡。只动了下面这些第十七批新卡的中文。英文例句、`cefr`、近义、反义和词族都没动，录音文件也没动。
+
+六处截断或重复的提示改成完整的句子：
+
+- `weep`：情绪要庄重，不要写成玩笑。
+- `airspace`：这是地理或新闻阅读词，不要写成军事行动说明。
+- `bathe`：第二句写用清水浸洗小擦伤。句末改成句号。
+- `spokeswoman`：本词仍是考纲词，与 spokesperson 分开记。
+- `bacterium`：这是生物课词，只谈课堂观察。
+- `spade`：扑克牌里的黑桃也叫 spade。删掉重复的那一句。
+
+另外六处中文不顺或说错了考纲，也只改了提示或中文译文：
+
+- `millimeter`：英式 millimetre 不在这份考纲词表里，提示不再说「本批不另开英式词头」。
+- `giraffe`：提示改成复数 giraffes，长脖子是辨认特征。
+- `stair`：提示说明一整跑是 stairs，staircase 指整段楼梯。
+- `sharpen`：提示写清削铅笔、使判断敏锐，以及反义 blunt。
+- `tasteless`：提示写清食物用 tasty、言语用 tasteful，近义记 bland。
+- `grandchild`：单数例句和搭配里的「孙辈」改成「孙子或孙女」。英文例句没改。`skillful` 的提示本来就是完整的，没有改。
+
 ## 校验
+
+复核修订之后又跑了一遍：
 
 - `npm test`：28 项通过。
 - `npm run check:atlas`：3397 词，6787 条例句，illustrated 3063，英音 3235，美音 3235，例句录音 3397，第二条例句录音 3390，verified 与例句一致，withheld 0，errors 0。`oneExample` 警告仍是 7，是原先只有一条例句的卡。`headwordNotInExample` 和 `missingIpa` 都是 0。

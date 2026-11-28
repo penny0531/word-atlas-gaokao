@@ -141,7 +141,7 @@ CARDS_C = [
         ["a broken stair｜一级坏了的楼梯", "the top stair｜最上面一级"],
         ["stairs (n. 楼梯)", "staircase (n. 楼梯)"],
         ["step（台阶）"],
-        tip="一级是 a stair，整跑常说 stairs。整跑楼梯不要只写成 staircase。",
+        tip="一级是 a stair，一整跑常说 stairs。staircase 指整段楼梯。",
     ),
     C(
         "tortoise",
@@ -266,7 +266,7 @@ CARDS_C = [
         ["bathe before bed｜睡前洗澡", "bathe a scrape｜用液体浸洗擦伤"],
         ["bath (n. 洗澡)", "bather (n. 洗澡的人)"],
         ["wash（洗）"],
-        tip="美式 bathe 多指洗澡。英式有时指在海水里游泳。第一句写洗澡，第二句写用清水浸洗小擦伤，",
+        tip="美式 bathe 多指洗澡。英式有时指在海水里游泳。第一句写洗澡，第二句写用清水浸洗小擦伤。",
     ),
     C(
         "seaweed",
@@ -594,7 +594,7 @@ CARDS_C = [
         ["sharp (adj. 尖锐的)", "sharpener (n. 卷笔刀)"],
         [],
         ["blunt（使变钝）"],
-        tip="sharpen a pencil。反义动词 blunt 第一句写削铅笔，第二句写让判断更敏锐。",
+        tip="sharpen a pencil 是削尖铅笔，也可以让判断更敏锐。使变钝是 blunt。",
     ),
     C(
         "sightseeing",
@@ -613,10 +613,10 @@ CARDS_C = [
         "society",
         [("n.", "孙子；孙女", "the child of one's son or daughter")],
         [
-            ("Her grandchild visits every Sunday after lunch.", "她的孙辈每个星期天午饭后来看她。"),
-            ("Kara read a story to her grandchild before bed, and the child chose the book about boats on the river.", "睡前 Kara 给她的孙辈读故事，孩子选了那本讲河上小船的书。"),
+            ("Her grandchild visits every Sunday after lunch.", "她的孙子或孙女每个星期天午饭后来看她。"),
+            ("Kara read a story to her grandchild before bed, and the child chose the book about boats on the river.", "睡前 Kara 给她的孙子或孙女读故事，孩子选了那本讲河上小船的书。"),
         ],
-        ["one's grandchild｜某人的孙辈", "a grandchild's visit｜孙辈的一次来访"],
+        ["one's grandchild｜某人的孙子或孙女", "a grandchild's visit｜孙子或孙女的一次来访"],
         ["grandson (n. 孙子)", "granddaughter (n. 孙女)", "grandparent (n. 祖父母)"],
         tip="grandchild 不分性别。复数是 grandchildren。",
     ),
@@ -643,6 +643,6 @@ CARDS_C = [
         ],
         ["one millimeter｜一毫米", "in millimeters｜以毫米为单位"],
         ["meter (n. 米)", "centimeter (n. 厘米)"],
-        tip="millimeter 是美式，英式是 millimetre。本批不另开英式词头。一厘米是十毫米。",
+        tip="millimeter 是美式。英式常写 millimetre，但这份考纲词表没有 millimetre 这个词头。一厘米是十毫米。",
     ),
 ]

@@ -177,7 +177,7 @@ CARDS_B = [
         ["weep for a friend｜为朋友哭泣", "begin to weep｜哭起来"],
         ["weeping (n. 哭泣)"],
         ["cry（哭）"],
-        tip="weep 比 cry 更文。过去式 wept。情绪要庄重，",
+        tip="weep 比 cry 更文。过去式 wept。情绪要庄重，不要写成玩笑。",
     ),
     C(
         "adolescence",
@@ -445,7 +445,7 @@ CARDS_B = [
         ],
         ["a garden spade｜园艺锹", "dig with a spade｜用锹挖土"],
         syn=["shovel（铲子）"],
-        tip="挖土用 spade。扑克牌里的黑桃也叫 spade，扑克里的黑桃也叫 spade。",
+        tip="挖土用 spade。扑克牌里的黑桃也叫 spade。",
     ),
     C(
         "giraffe",
@@ -456,7 +456,7 @@ CARDS_B = [
             ("During the zoo visit, children saw a giraffe reach the leaves, and the guide asked them not to tap the glass.", "参观动物园时，孩子们看见一头长颈鹿够到树叶，导游请他们不要敲玻璃。"),
         ],
         ["a tall giraffe｜一头高大的长颈鹿", "feed a giraffe｜给长颈鹿喂食"],
-        tip="复数 giraffes。不要把颈子写错动物。",
+        tip="复数是 giraffes。长脖子是它的辨认特征。",
     ),
     C(
         "melon",
@@ -655,6 +655,6 @@ CARDS_B = [
         ],
         ["enter a country's airspace｜进入一国领空", "national airspace｜国家领空"],
         ["air (n. 空气)", "space (n. 空间)"],
-        tip="enter a country's airspace。这是地理或新闻阅读词，",
+        tip="enter a country's airspace。这是地理或新闻阅读词，不要写成军事行动说明。",
     ),
 ]

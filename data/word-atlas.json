@@ -7412,16 +7412,16 @@
   "ex": [
    {
     "en": "Her grandchild visits every Sunday after lunch.",
-    "zh": "她的孙辈每个星期天午饭后来看她。"
+    "zh": "她的孙子或孙女每个星期天午饭后来看她。"
    },
    {
     "en": "Kara read a story to her grandchild before bed, and the child chose the book about boats on the river.",
-    "zh": "睡前 Kara 给她的孙辈读故事，孩子选了那本讲河上小船的书。"
+    "zh": "睡前 Kara 给她的孙子或孙女读故事，孩子选了那本讲河上小船的书。"
    }
   ],
   "col": [
-   "one's grandchild｜某人的孙辈",
-   "a grandchild's visit｜孙辈的一次来访"
+   "one's grandchild｜某人的孙子或孙女",
+   "a grandchild's visit｜孙子或孙女的一次来访"
   ],
   "fam": [
    "grandson (n. 孙子)",
@@ -14186,7 +14186,7 @@
    "step（台阶）"
   ],
   "ant": [],
-  "tip": "一级是 a stair，整跑常说 stairs。整跑楼梯不要只写成 staircase。",
+  "tip": "一级是 a stair，一整跑常说 stairs。staircase 指整段楼梯。",
   "cefr": "A2",
   "topic": "daily",
   "note": "",
@@ -113067,7 +113067,7 @@
    "wash（洗）"
   ],
   "ant": [],
-  "tip": "美式 bathe 多指洗澡。英式有时指在海水里游泳。第一句写洗澡，第二句写用清水浸洗小擦伤，",
+  "tip": "美式 bathe 多指洗澡。英式有时指在海水里游泳。第一句写洗澡，第二句写用清水浸洗小擦伤。",
   "cefr": "B1",
   "topic": "daily",
   "note": "",
@@ -126798,7 +126798,7 @@
    "tasty（美味的）",
    "tasteful（得体的）"
   ],
-  "tip": "第一句写食物没味，反义是 tasty。第二句写言语不得体，反义是 tasteful。两个反义都，近义只留 bland。",
+  "tip": "食物没味时，反义是 tasty。言语不得体时，反义是 tasteful。近义记 bland。",
   "cefr": "B1",
   "topic": "daily",
   "note": "",
@@ -129462,7 +129462,7 @@
   "fam": [],
   "syn": [],
   "ant": [],
-  "tip": "复数 giraffes。不要把颈子写错动物。",
+  "tip": "复数是 giraffes。长脖子是它的辨认特征。",
   "cefr": "B1",
   "topic": "nature",
   "note": "",
@@ -134297,7 +134297,7 @@
   ],
   "syn": [],
   "ant": [],
-  "tip": "millimeter 是美式，英式是 millimetre。本批不另开英式词头。一厘米是十毫米。",
+  "tip": "millimeter 是美式。英式常写 millimetre，但这份考纲词表没有 millimetre 这个词头。一厘米是十毫米。",
   "cefr": "B2",
   "topic": "science",
   "note": "",
@@ -134805,7 +134805,7 @@
   ],
   "syn": [],
   "ant": [],
-  "tip": "现在更常用中性的 spokesperson。本词仍是考纲词，",
+  "tip": "现在更常用中性的 spokesperson。本词仍是考纲词，与 spokesperson 分开记。",
   "cefr": "B2",
   "topic": "media",
   "note": "",
@@ -151111,7 +151111,7 @@
   "ant": [
    "blunt（使变钝）"
   ],
-  "tip": "sharpen a pencil。反义动词 blunt 第一句写削铅笔，第二句写让判断更敏锐。",
+  "tip": "sharpen a pencil 是削尖铅笔，也可以让判断更敏锐。使变钝是 blunt。",
   "cefr": "C1",
   "topic": "daily",
   "note": "",
@@ -151338,7 +151338,7 @@
    "cry（哭）"
   ],
   "ant": [],
-  "tip": "weep 比 cry 更文。过去式 wept。情绪要庄重，",
+  "tip": "weep 比 cry 更文。过去式 wept。情绪要庄重，不要写成玩笑。",
   "cefr": "C1",
   "topic": "emotion",
   "note": "",
@@ -151382,7 +151382,7 @@
    "shovel（铲子）"
   ],
   "ant": [],
-  "tip": "挖土用 spade。扑克牌里的黑桃也叫 spade，扑克里的黑桃也叫 spade。",
+  "tip": "挖土用 spade。扑克牌里的黑桃也叫 spade。",
   "cefr": "C1",
   "topic": "daily",
   "note": "",
@@ -152756,7 +152756,7 @@
   ],
   "syn": [],
   "ant": [],
-  "tip": "enter a country's airspace。这是地理或新闻阅读词，",
+  "tip": "enter a country's airspace。这是地理或新闻阅读词，不要写成军事行动说明。",
   "cefr": "C1",
   "topic": "government",
   "note": "",
@@ -153070,7 +153070,7 @@
   ],
   "syn": [],
   "ant": [],
-  "tip": "单数 bacterium，复数 bacteria。这是生物课词，",
+  "tip": "单数 bacterium，复数 bacteria。这是生物课词，只谈课堂观察。",
   "cefr": "C1",
   "topic": "science",
   "note": "",

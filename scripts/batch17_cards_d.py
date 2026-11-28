@@ -67,7 +67,7 @@ CARDS_D = [
         ],
         ["a club spokeswoman｜社团女发言人", "the team spokeswoman｜球队女发言人"],
         ["spokesman (n. 男发言人)", "spokesperson (n. 发言人)"],
-        tip="现在更常用中性的 spokesperson。本词仍是考纲词，",
+        tip="现在更常用中性的 spokesperson。本词仍是考纲词，与 spokesperson 分开记。",
     ),
     C(
         "wrinkle",
@@ -234,7 +234,7 @@ CARDS_D = [
         ],
         ["one bacterium｜一个细菌", "a single bacterium｜单个细菌"],
         ["bacteria (n. 细菌，复数)", "bacterial (adj. 细菌的)"],
-        tip="单数 bacterium，复数 bacteria。这是生物课词，",
+        tip="单数 bacterium，复数 bacteria。这是生物课词，只谈课堂观察。",
     ),
     C(
         "crayon",
@@ -300,7 +300,7 @@ CARDS_D = [
         ["taste (n. 味道；品位)", "tastelessly (adv. 不得体地)"],
         ["bland（淡而无味的）"],
         ["tasty（美味的）", "tasteful（得体的）"],
-        tip="第一句写食物没味，反义是 tasty。第二句写言语不得体，反义是 tasteful。两个反义都，近义只留 bland。",
+        tip="食物没味时，反义是 tasty。言语不得体时，反义是 tasteful。近义记 bland。",
     ),
     C(
         "wag",
