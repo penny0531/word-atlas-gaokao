@@ -63,6 +63,8 @@ curl -L -o .local/kokoro/models/voices-v1.0.bin \
 
 第十六批的 44 个缺词头 id，连同 400 条新例句，用 `scripts/atlas/gen_kokoro_batch16_audio.py` 另录。声音、语速和边界与第十五批相同。没有同 id 插画的 44 个词继续留空，不调用付费图像接口。
 
+第十七批的 64 个缺词头 id，连同 400 条新例句，用 `scripts/atlas/gen_kokoro_batch17_audio.py` 另录。声音、语速和边界与第十六批相同。没有同 id 插画的 64 个词继续留空，不调用付费图像接口。
+
 ## 质量边界
 
 自动校验覆盖结构、字段、顺序和文件，不覆盖语义正确性。插画和例句没有逐条人工审校；发现问题请提 Issue 或 PR。例句录音另有音素覆盖、时长和 mp3 整文件解码检查，见 `data/kokoro-sentence-audio-manifest.json`。抽查 ASR 只在生成机器上运行，网站不下载语音模型。

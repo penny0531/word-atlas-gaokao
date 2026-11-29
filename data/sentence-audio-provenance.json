@@ -1,5 +1,5 @@
 {
-  "source": "A sentence file may play only when the current example normalizes to verified[id][index]. Kokoro slots were synthesized locally from that exact text with kokoro-onnx 0.6.1, voice af_heart, lang en-us, speed 1.0. Retained slots are upstream recordings whose script still matches; they were not regenerated. verified clips are US English unless clipAccent says otherwise. high/0 remains the British ElevenLabs everyday clip. Retained second examples remain US ElevenLabs. Kokoro clips are US af_heart and must not be described as British. A later text edit that does not update this script fails validation and withholds playback. Batch 15 added 400 new-card examples with the same Kokoro voice, language, and speed. Older verified scripts were not regenerated. Batch 16 added 400 new-card examples with the same Kokoro voice, language, and speed. Older verified scripts were not regenerated.",
+  "source": "A sentence file may play only when the current example normalizes to verified[id][index]. Kokoro slots were synthesized locally from that exact text with kokoro-onnx 0.6.1, voice af_heart, lang en-us, speed 1.0. Retained slots are upstream recordings whose script still matches; they were not regenerated. verified clips are US English unless clipAccent says otherwise. high/0 remains the British ElevenLabs everyday clip. Retained second examples remain US ElevenLabs. Kokoro clips are US af_heart and must not be described as British. A later text edit that does not update this script fails validation and withholds playback. Batch 15 added 400 new-card examples with the same Kokoro voice, language, and speed. Older verified scripts were not regenerated. Batch 16 added 400 new-card examples with the same Kokoro voice, language, and speed. Older verified scripts were not regenerated. Batch 17 added 400 new-card examples with the same Kokoro voice, language, and speed. Older verified scripts were not regenerated.",
   "generator": {
     "engine": "kokoro-onnx",
     "engineVersion": "0.6.1",
@@ -18389,6 +18389,806 @@
     "annoy": {
       "0": "loud chewing can annoy people nearby.",
       "1": "it will annoy the librarian if phones ring, so we silence them before the doors open."
+    },
+    "applaud": {
+      "0": "students applaud when the choir finishes the song.",
+      "1": "after the science fair, teachers applaud lin for a clear model of the river, and classmates join in with warm cheers."
+    },
+    "brunch": {
+      "0": "sunday brunch brought mei and omar to the cafe.",
+      "1": "because the lab finished late, priya suggested brunch at the corner cafe, and kenji ordered eggs with fruit instead of a full lunch."
+    },
+    "criterion": {
+      "0": "judges apply one clear criterion to every speech.",
+      "1": "before anyone scores the speech, chen writes the criterion on the board so every judge uses the same test."
+    },
+    "dialog": {
+      "0": "printed dialog fills two columns in this book.",
+      "1": "while jonah listens, rosa reads one part of the dialog and leaves a natural pause between the spoken lines."
+    },
+    "flashlight": {
+      "0": "hana packed a flashlight for the camp.",
+      "1": "when the corridor lights failed, yusuf used a flashlight to find the switch, and nobody needed to walk in the dark."
+    },
+    "liter": {
+      "0": "measure one liter of clean water now.",
+      "1": "salt water rose in the tank after priya poured a liter, and she recorded how far the marked line moved."
+    },
+    "simplify": {
+      "0": "can you simplify this long word problem?",
+      "1": "if the chart confuses the class, lin can simplify the labels, and then every group can follow the same steps."
+    },
+    "snowy": {
+      "0": "snowy weather closed the hill path early.",
+      "1": "from the dorm window, kenji watched a snowy field turn the sports track white before first class even began."
+    },
+    "statesman": {
+      "0": "history class studied one statesman from the 1950s.",
+      "1": "reading the passage, we meet a statesman who urges both sides to talk, and the notes praise patience rather than loud speeches."
+    },
+    "tram": {
+      "0": "we take a tram across the old town.",
+      "1": "crowded roads make hana travel by tram toward the city museum, since the rails keep the ride steady and cheap."
+    },
+    "bathtub": {
+      "0": "rosa scrubbed the bathtub after the trip.",
+      "1": "before the guests arrive, mei wipes the bathtub and leaves dry towels beside it so the bathroom looks ready."
+    },
+    "biscuit": {
+      "0": "jonah's pencil case hid one biscuit until the morning break.",
+      "1": "chen shared a biscuit with priya at morning break, though the crumbs still stuck to the open workbook."
+    },
+    "hamburger": {
+      "0": "omar ordered a hamburger without extra sauce.",
+      "1": "yusuf bought a hamburger at the stand once practice ended, then sat on the bench until the match notes were finished."
+    },
+    "quake": {
+      "0": "news of a small quake reached our town.",
+      "1": "during the drill, some students quake at the sudden alarm, yet the teacher keeps her voice calm and counts slowly."
+    },
+    "sew": {
+      "0": "tonight mei will sew the loose coat button.",
+      "1": "rosa learned to sew a torn sleeve in the costume room, while hana held the cloth so the needle could pass straight."
+    },
+    "steward": {
+      "0": "jonah thanked the steward for the extra blanket.",
+      "1": "readers of the old novel meet a steward who looks after the hall and locks every door at night."
+    },
+    "stout": {
+      "0": "these stout boots survived the muddy trail.",
+      "1": "for the mountain walk, chen chose a stout walking stick, because a thin one might snap on the rocky path."
+    },
+    "tentative": {
+      "0": "we still lack a date for the tentative plan.",
+      "1": "lin offered a tentative answer in class, then changed it after checking the map with the geography teacher."
+    },
+    "cafeteria": {
+      "0": "students carry their trays through the cafeteria.",
+      "1": "at noon, omar lines up in the cafeteria, chooses soup and rice, and finds a quiet table near the window."
+    },
+    "clumsy": {
+      "0": "jonah took a clumsy step and dropped his pen.",
+      "1": "feeling clumsy on the ice, jonah held the rail and let faster skaters pass on the outside lane."
+    },
+    "cupboard": {
+      "0": "spare plates stay inside that tall cupboard.",
+      "1": "mei opened the kitchen cupboard, took out two bowls, and closed the door before the cat could climb in."
+    },
+    "dusk": {
+      "0": "garden birds grow quiet at early dusk.",
+      "1": "by dusk, the park lamps were on, and yusuf walked home along the river before the path became hard to see."
+    },
+    "lemonade": {
+      "0": "priya poured a cold glass of lemonade.",
+      "1": "everyone took a glass of cold lemonade made from fresh lemons once the long choir rehearsal finally ended."
+    },
+    "postcard": {
+      "0": "kenji sent hana a postcard from kyoto.",
+      "1": "on the trip, lin wrote a postcard to his parents, using the small space to say he was safe and happy."
+    },
+    "questionnaire": {
+      "0": "fill in this short health questionnaire today.",
+      "1": "every visitor received a questionnaire about hobbies at the club fair, and mei collected the papers at the door."
+    },
+    "riddle": {
+      "0": "can anyone solve this old river riddle?",
+      "1": "omar read a riddle about a key at the party, and the room stayed quiet until rosa guessed the answer."
+    },
+    "sniff": {
+      "0": "dogs sniff the grass near the gate.",
+      "1": "with a cold, jonah had to sniff through the whole recitation, so he paused and asked for a tissue."
+    },
+    "timetable": {
+      "0": "check the train timetable before you leave.",
+      "1": "our class timetable puts chemistry on monday, and priya copies it into her notebook so she never misses the lab."
+    },
+    "ache": {
+      "0": "mei woke with a dull ache in her wrist.",
+      "1": "yusuf's feet ache after the long hike, so he rests them on a chair until the soreness slowly eases."
+    },
+    "dizzy": {
+      "0": "if you feel dizzy, sit and tell someone.",
+      "1": "heat in the gym made hana dizzy, so she sat on the bench and asked a teacher to call her parents."
+    },
+    "mourn": {
+      "0": "many students quietly mourn a kind teacher.",
+      "1": "gathered in a quiet assembly, the class came to mourn for their coach, and the hall stayed still until the bell."
+    },
+    "betray": {
+      "0": "in that play, a friend betrays the hero.",
+      "1": "a trembling voice can betray fear, even when rosa tries to smile and say that the exam was fine."
+    },
+    "broom": {
+      "0": "leave the broom beside the back door.",
+      "1": "kenji swept every loose paper scrap with a broom so classmates could walk across the art floor safely."
+    },
+    "handbag": {
+      "0": "hana left her handbag on the chair.",
+      "1": "checking her handbag, mei found a pen, an identity card, and the notes she had revised for the interview."
+    },
+    "noodle": {
+      "0": "this noodle soup needs a little salt.",
+      "1": "vegetables go into the noodles chen cooks on cold evenings, and his sister sets bowls before the water boils."
+    },
+    "physicist": {
+      "0": "tomorrow's guest speaker works as a physicist.",
+      "1": "during the lecture, the physicist explained light with a simple lamp, and students asked how physics names that effect."
+    },
+    "carve": {
+      "0": "lin can carve a bird out of wood.",
+      "1": "grandfather began to carve the chicken at the family dinner, giving each person a slice before the rice was served."
+    },
+    "embarrass": {
+      "0": "loud praise can embarrass a shy student.",
+      "1": "please do not embarrass mei by reading her draft aloud, because she asked to revise it in private first."
+    },
+    "enquiry": {
+      "0": "i made an enquiry about the course.",
+      "1": "staff opened an enquiry into the missing books, and students were asked only to share what they had seen."
+    },
+    "fortnight": {
+      "0": "this art project runs for a fortnight.",
+      "1": "priya will stay with her grandparents for a fortnight, returning to school only after those fourteen days end."
+    },
+    "arithmetic": {
+      "0": "quick mental arithmetic helps in the market.",
+      "1": "chen practices arithmetic every evening, adding and dividing shop prices, while his maths homework covers graphs as well."
+    },
+    "bedding": {
+      "0": "fresh bedding makes the dorm feel new.",
+      "1": "on friday night, rosa laid out a set of bedding, including sheets, a quilt, and one spare pillow for the guest."
+    },
+    "bureaucratic": {
+      "0": "those extra forms made the approval bureaucratic.",
+      "1": "club students faced a bureaucratic delay, waiting at three different offices before anyone would sign the trip paper."
+    },
+    "cassette": {
+      "0": "grandfather still owns one old cassette tape.",
+      "1": "history homework asked students to compare a cassette that held an old speech with a modern audio file."
+    },
+    "housewife": {
+      "0": "an old text uses the word housewife.",
+      "1": "our passage describes a housewife who also runs a small shop, so the class discusses work beyond that single label."
+    },
+    "insure": {
+      "0": "parents asked the school to insure the lab against fire.",
+      "1": "anyone may insure a camera against loss ahead of the trip, and the form must be signed at the office."
+    },
+    "modem": {
+      "0": "an old modem blinked beside the computer.",
+      "1": "when the modem lost its signal, omar checked the cable, because the computer itself was still switched on."
+    },
+    "zebra": {
+      "0": "one zebra stood in the afternoon shade.",
+      "1": "two zebras walked near the fence at the wildlife park, and lin sketched their black and white stripes."
+    },
+    "classify": {
+      "0": "classify these rocks into three clear groups.",
+      "1": "biology students classify leaves as simple or compound, then write a short reason beside each finished leaf drawing."
+    },
+    "mop": {
+      "0": "that wet mop belongs in the closet.",
+      "1": "after the spill, jonah will mop the floor, and he will put out a sign so nobody slips on the wet tiles."
+    },
+    "troublesome": {
+      "0": "a troublesome guest delayed the whole lunch queue.",
+      "1": "because a loose hinge kept sticking, the classroom door became troublesome, and diego asked the janitor to fix it before monday."
+    },
+    "versatile-compact-disk": {
+      "0": "farah borrowed one versatile compact disk yesterday.",
+      "1": "once the library labelled every versatile compact disk, students could find the old science programme without searching three separate shelves."
+    },
+    "abrupt": {
+      "0": "george's train made an abrupt stop this morning.",
+      "1": "although the news was true, nadia's abrupt remark embarrassed the speaker, so she apologised before the meeting continued."
+    },
+    "blouse": {
+      "0": "ines chose a pale blouse for the assembly.",
+      "1": "after the art trip, farah folded her blouse carefully, because paint had spotted one sleeve and the cotton still looked new."
+    },
+    "botany": {
+      "0": "leo studies botany on thursday afternoons now.",
+      "1": "while the class walked through the greenhouse, botany felt concrete, because each label named a plant they could actually touch."
+    },
+    "mountainous": {
+      "0": "pavel grew up in a mountainous county.",
+      "1": "if the bus route crosses mountainous land, the journey takes longer, and passengers should keep their bags off the aisle."
+    },
+    "sow": {
+      "0": "farmers sow wheat before the first frost.",
+      "1": "when the soil is warm enough, nadia will sow beans along the fence, then water the row so the seeds stay damp."
+    },
+    "toothbrush": {
+      "0": "samir packed a spare toothbrush for camp.",
+      "1": "before lights-out, ruth rinsed her toothbrush and left it on the rack, where it could dry well before morning."
+    },
+    "birthplace": {
+      "0": "ines wrote her birthplace clearly on the form.",
+      "1": "because the form asked for a birthplace, pavel checked his identity card, then copied the city name in clear letters."
+    },
+    "brochure": {
+      "0": "leo picked up a colourful travel brochure.",
+      "1": "while waiting for the museum door to open, farah read a brochure about the galleries, then marked two rooms she hoped to visit."
+    },
+    "smoker": {
+      "0": "a smoker must stay outside the school gate.",
+      "1": "if a smoker brings tobacco near the lab, the teacher stops the class and explains why the school forbids it."
+    },
+    "toothpaste": {
+      "0": "amina squeezed out far too much toothpaste.",
+      "1": "once the cap was back on, leo put the toothpaste in the shared cupboard, so the next person could find it easily."
+    },
+    "weep": {
+      "0": "ruth began to weep during the quiet farewell.",
+      "1": "when the choir sang the old farewell, george felt ready to weep, yet he stayed with his friends until the song ended."
+    },
+    "adolescence": {
+      "0": "adolescence brings rapid physical change for many.",
+      "1": "although adolescence can feel confusing, nadia kept a calm diary, and her teacher treated those questions with respect."
+    },
+    "apron": {
+      "0": "diego tied a clean apron before cooking noodles.",
+      "1": "before the noodles boiled, ines wiped her apron, because flour had covered the front and the cloth needed a quick rinse."
+    },
+    "biochemistry": {
+      "0": "farah chose biochemistry as her science elective.",
+      "1": "while students copied notes for biochemistry, the teacher kept every task inside a supervised school laboratory that same afternoon."
+    },
+    "decorate": {
+      "0": "samir will decorate the notice board tonight.",
+      "1": "after the concert, pavel helped decorate the hall with paper flowers, which the class removed before the next morning's exam."
+    },
+    "glare": {
+      "0": "afternoon glare hurt leo's eyes quite badly.",
+      "1": "although she was annoyed, ruth did not glare at her partner, and they solved the mistake with quiet words."
+    },
+    "souvenir": {
+      "0": "amina kept one souvenir from the old temple.",
+      "1": "when the ferry reached the harbour, diego chose a souvenir of the island, a shell he could show his cousins later."
+    },
+    "spaceship": {
+      "0": "ines drew a spaceship during science class.",
+      "1": "because the story needed a vehicle, george called it a spaceship, while the textbook used a more formal name."
+    },
+    "contradict": {
+      "0": "please do not contradict the witness yet.",
+      "1": "if these two dates contradict each other, nadia should check the source, then correct the timeline before she submits it."
+    },
+    "hostess": {
+      "0": "farah was the hostess at dinner tonight.",
+      "1": "once the evening programme began, the hostess welcomed every guest by name, then introduced each speaker without rushing their applause."
+    },
+    "outspoken": {
+      "0": "pavel is an outspoken critic of waste.",
+      "1": "although she is outspoken in debate, amina still listens, and she never turns a sharp point into an insult."
+    },
+    "pancake": {
+      "0": "leo flipped one pancake far too early.",
+      "1": "before breakfast ended, samir shared a pancake with honey, and he saved another one for his sister at home."
+    },
+    "recycle": {
+      "0": "please recycle these bottles after lunch today.",
+      "1": "if the class can recycle paper every friday, the bins stay clearer, and the school report shows a smaller waste pile."
+    },
+    "watermelon": {
+      "0": "nadia cut a cold slice of watermelon.",
+      "1": "after the match, george offered watermelon to both teams, and the red slices disappeared before the cups were stacked."
+    },
+    "westward": {
+      "0": "ships sail westward from this small harbour.",
+      "1": "because the map showed a westward road, ines followed it until the river, then checked the sign once again."
+    },
+    "bungalow": {
+      "0": "ruth rents a quiet bungalow near school.",
+      "1": "while house-hunting with his uncle, leo preferred a bungalow, since one storey meant no steep stairs for his grandmother."
+    },
+    "burglar": {
+      "0": "neighbours reported a burglar late last night.",
+      "1": "after the alarm sounded, farah locked the door and called the police, as the reading passage says a burglar had already fled."
+    },
+    "classmate": {
+      "0": "diego is a classmate of mine this year.",
+      "1": "when the project pairs were announced, my classmate samir offered to share notes, and we met in the library at four."
+    },
+    "cooker": {
+      "0": "our old gas cooker needs a new hose.",
+      "1": "before she boiled the soup, amina checked the cooker, because a clean hob makes the kitchen safer for everyone nearby."
+    },
+    "mend": {
+      "0": "pavel can mend a torn sleeve today.",
+      "1": "if the button falls off, ruth will mend the coat at home, using thread that matches the dark blue cloth."
+    },
+    "roundabout": {
+      "0": "this roundabout slows cars near our school.",
+      "1": "although his roundabout answer avoided blame, the coach asked again for a direct account of the missed training."
+    },
+    "spade": {
+      "0": "george left the spade beside the garden shed.",
+      "1": "once the bed was marked, ines used a spade to turn the soil, then raked it smooth before sowing seeds."
+    },
+    "giraffe": {
+      "0": "a giraffe needs a very tall fence.",
+      "1": "during the zoo visit, children saw a giraffe reach the leaves, and the guide asked them not to tap the glass."
+    },
+    "melon": {
+      "0": "farah bought a ripe melon at the market.",
+      "1": "after lunch, leo chilled the melon in the fridge, then cut even pieces so each guest received a share."
+    },
+    "allocate": {
+      "0": "teachers allocate seats before the oral exam.",
+      "1": "because funds are limited, the office will allocate money for library books, and the public list goes up tomorrow."
+    },
+    "cosy": {
+      "0": "this little reading nook feels truly cosy.",
+      "1": "when rain hit the windows, nadia's cosy room stayed bright, because a small lamp and a thick blanket were enough."
+    },
+    "instruct": {
+      "0": "managers instruct staff to file weekly reports.",
+      "1": "once the coach began to instruct them, diego learned the safe stretch, and he repeated it slowly beside the mat."
+    },
+    "mailbox": {
+      "0": "samir checked the street mailbox after school.",
+      "1": "if the mailbox fills with unread mail, farah should sort the messages, then reply to the teacher before friday."
+    },
+    "quarrel": {
+      "0": "a small quarrel ended before the bell rang.",
+      "1": "when classmates quarrel about a spare seat, they should stop, explain the problem clearly, and let the monitor help."
+    },
+    "rooster": {
+      "0": "one loud rooster crowed well before sunrise.",
+      "1": "because the farm visit started early, the rooster woke the group, and the guide compared it with a hen."
+    },
+    "weekday": {
+      "0": "libraries stay open on every weekday here.",
+      "1": "if a match falls on a weekday, pavel finishes homework first, then leaves only after the teacher signs the note."
+    },
+    "considerate": {
+      "0": "it is considerate of ines to wait quietly.",
+      "1": "because the dorm was finally quiet, a considerate student lowered the music, so others could finish their reading."
+    },
+    "jog": {
+      "0": "nadia likes to jog before school breakfast.",
+      "1": "after school, samir went for a jog around the track, and he stopped when his knee began to ache."
+    },
+    "zipper": {
+      "0": "leo's coat zipper stuck early this morning.",
+      "1": "before the trip, ruth tested the zipper on her bag, then packed a spare pull in case the teeth failed."
+    },
+    "excite": {
+      "0": "old city maps still excite pavel greatly.",
+      "1": "if a fair experiment can excite the class, george will let them predict the result before he reveals the answer."
+    },
+    "hardworking": {
+      "0": "amina is hardworking and almost never late.",
+      "1": "although the task was dull, the hardworking team finished every table, and the teacher praised their steady careful effort."
+    },
+    "punctuation": {
+      "0": "check your punctuation before you hand work in.",
+      "1": "when nadia revised the paragraph, weak punctuation made one sentence unclear, so she added a comma and a full stop."
+    },
+    "airspace": {
+      "0": "planes must request permission to enter airspace.",
+      "1": "because the storm closed that airspace, the evening news said several flights would wait until the weather finally cleared."
+    },
+    "badminton": {
+      "0": "bo plays badminton after school on tuesdays.",
+      "1": "clara said the club owns extra rackets, so a new student can try badminton before buying a shuttlecock."
+    },
+    "eyesight": {
+      "0": "poor eyesight kept denis off the back row.",
+      "1": "eun had her eyesight tested after street signs grew blurry, and the clinic booked a second check for spring."
+    },
+    "ping-pong": {
+      "0": "felix prefers ping-pong to games on the grass.",
+      "1": "grace said ping-pong is the informal name, while the scoreboard in the hall uses table tennis for the same match."
+    },
+    "recite": {
+      "0": "hiro can recite the short poem from memory.",
+      "1": "imani will recite the opening lines at assembly, and the teacher asked her not to rush the last stanza."
+    },
+    "shabby": {
+      "0": "those shabby curtains let in a cold draft.",
+      "1": "jules found a shabby coat in the spare room, yet the pockets were clean and the buttons still held."
+    },
+    "injure": {
+      "0": "bo might injure his ankle on those wet steps.",
+      "1": "kara injured her wrist in a fall during practice, so the nurse sent her home with ice and a note for her parents."
+    },
+    "merciful": {
+      "0": "judges can be merciful when the fine is small.",
+      "1": "clara asked the captain to be merciful to the late runner, because a delay was posted at the gate."
+    },
+    "sob": {
+      "0": "felix began to sob after the final whistle.",
+      "1": "one sob escaped grace before she could speak, and the quiet room let that sound fade without anyone laughing."
+    },
+    "receptionist": {
+      "0": "ask the hotel receptionist for a city map.",
+      "1": "hiro thanked the receptionist at the front desk, and she wrote the room number on a card he could keep."
+    },
+    "stair": {
+      "0": "this stair creaks when denis steps on it.",
+      "1": "each stair was wiped after the rain, because wet shoes had left a dark line along the middle."
+    },
+    "tortoise": {
+      "0": "our class watched a tortoise cross the garden path.",
+      "1": "jules watched the tortoise pull into its shell, and nobody tried to hurry an animal that lives on land."
+    },
+    "typewriter": {
+      "0": "grandfather's typewriter still sits in the museum.",
+      "1": "kara tried the typewriter on her grandmother's desk, and each metal key struck the paper with a sharp click."
+    },
+    "headmaster": {
+      "0": "our headmaster spoke at the morning assembly.",
+      "1": "bo wrote to the headmaster about the library hours, and the reply came on school paper the next day."
+    },
+    "quilt": {
+      "0": "clara folded the quilt at the foot of the bed.",
+      "1": "in winter grace pulls the quilt up to her chin, while the thin sheet stays on even in warm weather."
+    },
+    "thunderstorm": {
+      "0": "sudden rain became a thunderstorm over the field.",
+      "1": "during the thunderstorm, denis stayed away from the tall tree, and the class waited until the sky grew quiet."
+    },
+    "bandage": {
+      "0": "someone left a clean bandage on the small cut.",
+      "1": "eun asked the coach to bandage a cut on her knee, and she sat out the rest of the game."
+    },
+    "moustache": {
+      "0": "his moustache is grey at the edges.",
+      "1": "felix grew a moustache over the summer, and his sister needed a moment to recognise him at the station."
+    },
+    "rectangle": {
+      "0": "draw a rectangle around the correct word.",
+      "1": "hiro measured the rectangle on the map, and the opposite sides matched even though the shape looked slightly tilted."
+    },
+    "rewind": {
+      "0": "rewind that tape before you leave the booth.",
+      "1": "imani rewinds the story to the first clue, so the class can see which detail they skipped on monday."
+    },
+    "bathe": {
+      "0": "children bathe before dinner on school nights.",
+      "1": "after football, jules will bathe a small scrape with clean water and leave the deeper care to the nurse."
+    },
+    "seaweed": {
+      "0": "dried seaweed comes with this bowl of rice.",
+      "1": "kara buys seaweed at the market for soup, and the teacher said students should not taste wild seaweed on the rocks."
+    },
+    "armchair": {
+      "0": "there is an armchair by the sunny window.",
+      "1": "bo sank into the armchair with a book, and the wooden arms were wide enough for a cup of tea."
+    },
+    "drawback": {
+      "0": "cost is the drawback of this winter plan.",
+      "1": "clara named one drawback to the new timetable, and the group still voted for the longer lunch break."
+    },
+    "fragrant": {
+      "0": "these fragrant flowers fill the whole stairwell.",
+      "1": "when the tea is fragrant, grace pours it slowly, and she keeps the tin closed so the smell stays inside."
+    },
+    "kilometre": {
+      "0": "walkers need one kilometre to circle this lake.",
+      "1": "felix ran a kilometre before breakfast, and the sign by the gate gives that same distance in metres as well."
+    },
+    "lorry": {
+      "0": "heavy rain slowed a lorry on the market street.",
+      "1": "denis watched a lorry unload rice at the market, and traffic waited until the ramp was folded away."
+    },
+    "schoolboy": {
+      "0": "that schoolboy carries a violin on fridays.",
+      "1": "once, a schoolboy in the story helped carry chairs, and the writer did not treat that help as a boy's duty."
+    },
+    "skateboard": {
+      "0": "her skateboard leans against the garage wall.",
+      "1": "felix will skateboard only if he wears a helmet, and he stays in the park where the path is smooth."
+    },
+    "anecdote": {
+      "0": "she told an anecdote about her uncle.",
+      "1": "grace opened with an anecdote about a real neighbour, and she warned the class that one story is not proof."
+    },
+    "enlarge": {
+      "0": "please enlarge the photo so the street name shows.",
+      "1": "hiro enlarged on his point about the river bend, adding why the map changes, until the bell stopped him."
+    },
+    "skyscraper": {
+      "0": "that glass skyscraper blocks the evening sun.",
+      "1": "from the bridge, imani counted one skyscraper after another, and lights were already on near the top floors."
+    },
+    "breathless": {
+      "0": "she was breathless from running up the hill.",
+      "1": "jules arrived breathless from running, and the coach said chest pain should be told to an adult at once."
+    },
+    "foggy": {
+      "0": "foggy weather delayed the early river ferry.",
+      "1": "because the road was foggy, kara walked instead of cycling, and she could barely see the shop on the corner."
+    },
+    "gymnasium": {
+      "0": "our gymnasium hosts indoor matches on fridays.",
+      "1": "students meet in the gymnasium for volleyball, and a sign on the door uses the shorter word gym."
+    },
+    "kilometer": {
+      "0": "one sign says the bridge is one kilometer ahead.",
+      "1": "bo ran three kilometers along the river, and the american map in his hand marked each kilometer with a dot."
+    },
+    "sneeze": {
+      "0": "please sneeze into a tissue, not your hand.",
+      "1": "one sudden sneeze made clara pause, and she covered her nose with a tissue before she picked up the pencil."
+    },
+    "foresee": {
+      "0": "few students foresee the result of that choice.",
+      "1": "denis foresees trouble if the team skips warm-up, so he asks everyone to stretch before the first drill."
+    },
+    "handkerchief": {
+      "0": "eun keeps a handkerchief in her coat pocket.",
+      "1": "grace lent felix a handkerchief when his hands were dusty, and she asked him to wash it before giving it back."
+    },
+    "howl": {
+      "0": "wolves howl when the wind rises on the ridge.",
+      "1": "one long howl carried across the snow, and hiro could not tell whether it came from a wolf or from the wind."
+    },
+    "canteen": {
+      "0": "lunch in the school canteen costs very little.",
+      "1": "imani queued in the canteen for noodles, and a notice says the hot dishes remain until one o'clock."
+    },
+    "circulate": {
+      "0": "warm air will circulate if you open both windows.",
+      "1": "one notice began to circulate around the class, and jules read it before passing the sheet to the next desk."
+    },
+    "passer-by": {
+      "0": "one passer-by pointed clara towards the museum gate.",
+      "1": "when a passer-by offered directions, bo repeated them aloud, and another passer-by confirmed the turn by the bookshop."
+    },
+    "astronomer": {
+      "0": "only an astronomer could explain that photo of mars.",
+      "1": "kara interviewed an astronomer who studies planets, and the scientist reminded her that the subject is called astronomy."
+    },
+    "misunderstand": {
+      "0": "do not misunderstand a quiet answer as anger.",
+      "1": "felix misunderstands the instructions when he skips the example, so grace reads the first line aloud with him."
+    },
+    "settler": {
+      "0": "each settler in that chapter arrived with tools.",
+      "1": "hiro read about a settler who built a cabin, and the text also named the people who already lived on that land."
+    },
+    "sharpen": {
+      "0": "please sharpen this pencil before the test begins.",
+      "1": "debate can sharpen your judgment if you listen, and imani wrote down the point that changed her mind."
+    },
+    "sightseeing": {
+      "0": "we go sightseeing when the weather stays dry.",
+      "1": "jules spent the morning sightseeing around the old city, and he kept every ticket instead of buying extra souvenirs."
+    },
+    "grandchild": {
+      "0": "her grandchild visits every sunday after lunch.",
+      "1": "kara read a story to her grandchild before bed, and the child chose the book about boats on the river."
+    },
+    "kilo": {
+      "0": "please buy a kilo of rice on the way home.",
+      "1": "felix asked for two kilos of apples, and the stall holder weighed them before writing the price on the bag."
+    },
+    "millimeter": {
+      "0": "this scratch is only one millimeter deep.",
+      "1": "imani measured the gap in millimeters, and ten of those small units made one centimeter on her ruler."
+    },
+    "skillful": {
+      "0": "in art class, quinn is skillful at shading.",
+      "1": "after two short demonstrations, quinn grew skillful at portraits and saved both sketches for the quiet art room."
+    },
+    "amuse": {
+      "0": "during a long lunch, marco's joke can amuse everyone.",
+      "1": "to amuse her little cousin, pia folded paper birds and told a silly story about a singing kettle."
+    },
+    "dormitory": {
+      "0": "after evening study, noor returned to the dormitory.",
+      "1": "before the exam week, noor moved into the school dormitory so she could study with friends after dinner."
+    },
+    "spokeswoman": {
+      "0": "at the morning briefing, uma spoke as spokeswoman.",
+      "1": "before the match, uma answered questions as the team spokeswoman and kept every reply short, clear, and calm."
+    },
+    "wrinkle": {
+      "0": "owen noticed a deep wrinkle on his sleeve.",
+      "1": "when the cotton shirt looked messy, suki would wrinkle her nose, then iron the sleeve before leaving home."
+    },
+    "franc": {
+      "0": "in that old ledger, one franc still remained.",
+      "1": "while reading a history chapter, tomas saw prices listed in the franc and copied each figure into his notes."
+    },
+    "porridge": {
+      "0": "before morning practice, vera eats warm porridge.",
+      "1": "on cold mornings, wen heats a bowl of porridge and eats it slowly before walking to the bus stop."
+    },
+    "postman": {
+      "0": "at noon, the postman left a small parcel.",
+      "1": "after the rain stopped, the postman reached our lane and handed ravi a letter from his uncle abroad."
+    },
+    "schoolgirl": {
+      "0": "this year lila, a schoolgirl, joined the chess club.",
+      "1": "during science week, the schoolgirl lila built a small wooden bridge model and explained every joint to visitors."
+    },
+    "violinist": {
+      "0": "before the curtain rose, violinist marco tuned quietly.",
+      "1": "to keep the pitch steady, violinist marco warmed his hands and played the opening bars twice for noor."
+    },
+    "sceptical": {
+      "0": "in the meeting, owen stayed sceptical of the rumour.",
+      "1": "after checking three sources, owen remained sceptical about the claim and asked the editor to print the dates."
+    },
+    "frighten": {
+      "0": "at night, sudden thunder can frighten horses.",
+      "1": "before the storm reached the valley, loud thunder began to frighten the horses, so pia led them into the barn."
+    },
+    "housework": {
+      "0": "on saturdays, wen shares the housework fairly.",
+      "1": "after breakfast, wen and his uncle split the housework, one washing dishes while the other swept the hall."
+    },
+    "tiresome": {
+      "0": "copying those long tables by hand is tiresome work.",
+      "1": "by the third hour, the tiresome task of labelling jars made quinn stretch and walk once around the lab."
+    },
+    "yawn": {
+      "0": "during the warm lecture, ravi yawned twice.",
+      "1": "after the late film, uma could not hide a yawn, so she opened a window and drank some water."
+    },
+    "saucer": {
+      "0": "pia set the full cup on its saucer.",
+      "1": "before pouring tea, tomas wiped the saucer and checked that the cup would not slide on the tray."
+    },
+    "bacterium": {
+      "0": "under the classroom lens, one bacterium looked oval.",
+      "1": "in the diagram, a single bacterium sat beside a larger cell, and vera labelled only the outer wall."
+    },
+    "crayon": {
+      "0": "suki drew the morning sun with a crayon.",
+      "1": "to finish the map key, suki used a red crayon for roads and a blue crayon for the river."
+    },
+    "motherland": {
+      "0": "reading that short passage, wen missed his motherland.",
+      "1": "in a calm paragraph, wen described his motherland as the place of his childhood streets and winter kitchens."
+    },
+    "smog": {
+      "0": "by monday noon, thick smog hid the bridge.",
+      "1": "because smog covered the street, noor wore a mask and chose the indoor track instead of the road."
+    },
+    "tremble": {
+      "0": "in the wind, vera's hands tremble with cold.",
+      "1": "before the results appeared, marco felt his hands tremble with excitement, then he read the score line twice."
+    },
+    "tasteless": {
+      "0": "without salt, the soup tasted quite tasteless.",
+      "1": "during the dinner, his tasteless remark about the host's cooking made the whole table go quiet at once."
+    },
+    "wag": {
+      "0": "our old dog wags its tail at quinn.",
+      "1": "whenever quinn comes home from school, that dog wags its tail and circles her shoes until she sits."
+    },
+    "blackboard": {
+      "0": "before class, ravi cleaned the main blackboard.",
+      "1": "with fresh chalk, owen filled the side blackboard with the week's plan and left space for student questions."
+    },
+    "fluency": {
+      "0": "in spoken spanish, pia's fluency surprised the class.",
+      "1": "through daily reading aloud, pia built fluency in spanish and could tell a short story without long pauses."
+    },
+    "seagull": {
+      "0": "near the pier, a seagull landed beside tomas.",
+      "1": "while the class sketched the harbour, a seagull circled once and settled on a post far from the food."
+    },
+    "eggplant": {
+      "0": "ravi roasted eggplant with garlic, oil, and salt.",
+      "1": "for the family dinner, ravi sliced an eggplant, brushed it with oil, and roasted it until the middle softened."
+    },
+    "grocer": {
+      "0": "at the corner shop, the grocer weighed apples.",
+      "1": "before closing time, the grocer checked the rice sacks and set aside a small bag for uma's mother."
+    },
+    "kilogram": {
+      "0": "on the scale, the melon weighs one kilogram.",
+      "1": "at the market stall, lila bought a pumpkin that weighed about one kilogram and carried it home in a bag."
+    },
+    "mutton": {
+      "0": "wen ordered stewed mutton with onions and rice.",
+      "1": "after the long hike, the hostel cook served mutton in a deep bowl, with bread on the side for wen."
+    },
+    "sneaker": {
+      "0": "quinn left one wet sneaker under the bench.",
+      "1": "after the muddy game, quinn washed both sneakers and set them by the open window to dry overnight."
+    },
+    "yoghurt": {
+      "0": "for breakfast, noor stirs honey into plain yoghurt.",
+      "1": "before the morning run, noor ate yoghurt with oats and packed another cup for the break at school."
+    },
+    "postcode": {
+      "0": "owen copied the postcode onto the parcel label.",
+      "1": "on the parcel label, owen printed the postcode in clear capitals so the sorting office could read it quickly."
+    },
+    "barbershop": {
+      "0": "on saturday morning, marco waited outside the barbershop.",
+      "1": "before the photo day, marco visited the barbershop, asked for a tidy trim, and kept the fringe off his eyes."
+    },
+    "oceania": {
+      "0": "travel books often colour oceania in pale blue.",
+      "1": "on the classroom wall map, pia found oceania across the pacific and marked australia with a small star."
+    },
+    "outwards": {
+      "0": "this side door opens outwards into the lane.",
+      "1": "in a fire drill, students push the hall doors outwards and walk to the field without stopping for bags."
+    },
+    "fasten": {
+      "0": "before takeoff, every passenger must fasten a seat belt.",
+      "1": "to keep the map from blowing away, suki had to fasten it with two clips before the wind grew stronger."
+    },
+    "underline": {
+      "0": "with a pencil, lila underlined the new word.",
+      "1": "in her speech, the coach used a pause to underline the need for rest before the final match."
+    },
+    "erupt": {
+      "0": "that island volcano can erupt without much warning.",
+      "1": "when the final whistle blew, cheers seemed to erupt around the field and the band started the school song."
+    },
+    "idiom": {
+      "0": "this idiom does not mean what it says.",
+      "1": "to explain the idiom, vera told a short scene instead of adding the separate meanings of each word."
+    },
+    "firework": {
+      "0": "we watched one bright firework from the hill.",
+      "1": "from a safe distance, the class watched each firework bloom over the lake and clapped only after the sparks faded."
+    },
+    "businesswoman": {
+      "0": "last spring, uma, a businesswoman, opened a bookshop.",
+      "1": "at the monday career talk, businesswoman uma described hiring staff and answered every question from two part-time students."
+    },
+    "eraser": {
+      "0": "during the test, ravi lent me his eraser.",
+      "1": "to fix a smudged graph, ravi used an eraser lightly and redrew the line without tearing the page."
+    },
+    "chopsticks": {
+      "0": "wen asked for chopsticks and set them beside the bowl.",
+      "1": "at the noodle shop, wen held the chopsticks level and showed pia how to lift the noodles without a splash."
+    },
+    "skilful": {
+      "0": "tomas is skilful in mending old clocks.",
+      "1": "after years beside his uncle, tomas grew skilful at repairing bicycles and could fix a wheel before lunch."
+    },
+    "teapot": {
+      "0": "uma warmed the teapot before the guests arrived.",
+      "1": "to serve everyone fairly, uma filled the teapot with brewed tea, waited a minute, and poured without spilling."
+    },
+    "villager": {
+      "0": "a villager waved to us from the front gate.",
+      "1": "during the harvest visit, a villager showed us the stone well and explained how the families share the water."
+    },
+    "centimeter": {
+      "0": "this pencil line is about one centimeter long.",
+      "1": "using a ruler, noor measured the crack as one centimeter wide and recorded the number in her lab book."
+    },
+    "chairwoman": {
+      "0": "vera served as chairwoman of the budget meeting.",
+      "1": "as chairwoman, vera opened the meeting, listed three items, and gave each speaker two quiet minutes to reply."
+    },
+    "bean-curd": {
+      "0": "for lunch, lila fried bean curd with greens.",
+      "1": "in the home kitchen, lila cubed bean curd, warmed it in a light soup, and added spinach at the end."
     }
   }
 }
