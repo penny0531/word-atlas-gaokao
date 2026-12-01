@@ -1174,6 +1174,51 @@
   }
  },
  {
+  "id": "grandparent",
+  "w": "grandparent",
+  "uk": "/ˈɡrænˌpeərənt/",
+  "us": "/ˈɡrændˌperənt/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "祖父或祖母",
+    "en": "the parent of your father or mother"
+   }
+  ],
+  "ex": [
+   {
+    "en": "Only one grandparent still lives on that farm.",
+    "zh": "只有一位祖父或祖母还住在那个农场里。"
+   },
+   {
+    "en": "On quiet Sundays, Leila video-calls a grandparent, asks about the pear trees, and copies any family story into her notebook.",
+    "zh": "安静的周日，Leila 和祖父或祖母中的一位视频通话，问起梨树，并把听到的家事抄进笔记本。"
+   }
+  ],
+  "col": [
+   "a grandparent on the farm｜住在农场的祖父或祖母",
+   "become a grandparent｜当上祖父或祖母"
+  ],
+  "fam": [
+   "parent (n. 父或母)",
+   "grandparents (n. 祖父母)"
+  ],
+  "syn": [],
+  "ant": [],
+  "tip": "grandparent 单数不说明是祖父还是祖母。祖父和祖母合在一起说 grandparents。parent 已在库里。",
+  "cefr": "A1",
+  "topic": "daily",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 2.83,
+   "ipaSource": "espeak-ng+override",
+   "mediaReuseCandidate": true
+  }
+ },
+ {
   "id": "trousers",
   "w": "trousers",
   "uk": "/ˈtraʊsəz/",
@@ -5288,6 +5333,52 @@
   }
  },
  {
+  "id": "policewoman",
+  "w": "policewoman",
+  "uk": "/pəˈliːswʊmən/",
+  "us": "/pəˈliːswʊmən/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "女警察",
+    "en": "a woman who is a member of the police"
+   }
+  ],
+  "ex": [
+   {
+    "en": "A policewoman directed cars at the flooded crossing.",
+    "zh": "一位女警察在被水淹的路口指挥车辆。"
+   },
+   {
+    "en": "The policewoman asked witnesses to wait by the bakery, wrote down the plate number, and called another officer for help.",
+    "zh": "女警察请目击者在面包店旁等候，记下车牌，并打电话请另一位警察来帮忙。"
+   }
+  ],
+  "col": [
+   "a traffic policewoman｜一位女交警",
+   "the duty policewoman｜值班的女警察"
+  ],
+  "fam": [
+   "police (n. 警察)",
+   "policeman (n. 男警察)",
+   "police officer (n. 警察)"
+  ],
+  "syn": [],
+  "ant": [],
+  "tip": "policewoman 指女警察。现在更常说 police officer，不强调性别。policeman 已在库里。本词仍是考纲词，分开记。复数常用 policewomen。",
+  "cefr": "A2",
+  "topic": "society",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 2.54,
+   "ipaSource": "espeak-ng",
+   "mediaReuseCandidate": false
+  }
+ },
+ {
   "id": "energetic",
   "w": "energetic",
   "uk": "/ˌɛnəˈdʒɛtɪk/",
@@ -8396,6 +8487,51 @@
   }
  },
  {
+  "id": "raincoat",
+  "w": "raincoat",
+  "uk": "/ˈreɪŋkəʊt/",
+  "us": "/ˈreɪŋkoʊt/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "雨衣",
+    "en": "a coat that keeps rain off"
+   }
+  ],
+  "ex": [
+   {
+    "en": "Bring a raincoat if those clouds stay low.",
+    "zh": "如果那些云压得很低，就带一件雨衣。"
+   },
+   {
+    "en": "Willa folded the raincoat into her schoolbag, because the walk from the station has no shelter when the rain starts.",
+    "zh": "Willa 把雨衣折进书包，因为从车站走过来的那段路，一下雨就没有地方躲。"
+   }
+  ],
+  "col": [
+   "a yellow raincoat｜一件黄雨衣",
+   "wear a raincoat｜穿着雨衣"
+  ],
+  "fam": [
+   "rain (n. 雨)",
+   "coat (n. 外套)"
+  ],
+  "syn": [],
+  "ant": [],
+  "tip": "raincoat 是挡雨的外套。a raincoat 指一件。rain 和 coat 已在库里。",
+  "cefr": "A2",
+  "topic": "daily",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 2.68,
+   "ipaSource": "espeak-ng",
+   "mediaReuseCandidate": true
+  }
+ },
+ {
   "id": "diary",
   "w": "diary",
   "uk": "/ˈdaɪərɪ/",
@@ -10026,6 +10162,56 @@
   }
  },
  {
+  "id": "pollute",
+  "w": "pollute",
+  "uk": "/pəˈluːt/",
+  "us": "/pəˈluːt/",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "污染",
+    "en": "to make air, water, or land dirty and harmful"
+   }
+  ],
+  "ex": [
+   {
+    "en": "Dye waste can pollute this narrow stream.",
+    "zh": "染料废水会污染这条狭窄的小溪。"
+   },
+   {
+    "en": "After the water test, the science club showed how a cracked pipe could pollute the fish pond, then drafted a cleanup note for the town office.",
+    "zh": "水质检测之后，科学社团说明一条破裂的管子会怎样污染鱼塘，并给镇办事处起草了一份清理说明。"
+   }
+  ],
+  "col": [
+   "pollute a river｜污染河流",
+   "pollute the air｜污染空气"
+  ],
+  "fam": [
+   "pollution (n. 污染)",
+   "pollutant (n. 污染物)",
+   "polluted (adj. 被污染的)"
+  ],
+  "syn": [
+   "contaminate（污染）"
+  ],
+  "ant": [
+   "purify（净化）"
+  ],
+  "tip": "pollute 后面直接接被污染的空气、水或土地。名词 pollution 已在库里。这是环境课用词。",
+  "cefr": "A2",
+  "topic": "environment",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 2.86,
+   "ipaSource": "espeak-ng",
+   "mediaReuseCandidate": true
+  }
+ },
+ {
   "id": "accept",
   "w": "accept",
   "uk": "/əkˈsept/",
@@ -10786,6 +10972,51 @@
    "source": "gaokao-outline-3500+wordfreq-zipf",
    "zipf": 6.07,
    "mediaReuseCandidate": false
+  }
+ },
+ {
+  "id": "toothache",
+  "w": "toothache",
+  "uk": "/ˈtuːθeɪk/",
+  "us": "/ˈtuːθeɪk/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "牙痛",
+    "en": "a pain in a tooth"
+   }
+  ],
+  "ex": [
+   {
+    "en": "A toothache kept Nia awake after midnight.",
+    "zh": "牙痛让 Nia 过了午夜还睡不着。"
+   },
+   {
+    "en": "Nia told the school nurse about the toothache, skipped the hard apple at lunch, and booked a dentist for Thursday.",
+    "zh": "Nia 跟校医说了牙痛的事，午饭没吃硬苹果，并约了周四的牙医。"
+   }
+  ],
+  "col": [
+   "a bad toothache｜严重的牙痛",
+   "suffer from toothache｜受牙痛折磨"
+  ],
+  "fam": [
+   "tooth (n. 牙齿)",
+   "ache (n. 疼痛)"
+  ],
+  "syn": [],
+  "ant": [],
+  "tip": "toothache 常说 a toothache，也可以不带 a。牙疼要看牙医。tooth 和 ache 已在库里。",
+  "cefr": "A2",
+  "topic": "health",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 2.76,
+   "ipaSource": "espeak-ng",
+   "mediaReuseCandidate": true
   }
  },
  {
@@ -13817,6 +14048,57 @@
   "meta": {
    "gaokaoFreq": "high",
    "source": "gaokao-mvp+word-atlas-overlap",
+   "mediaReuseCandidate": true
+  }
+ },
+ {
+  "id": "terrify",
+  "w": "terrify",
+  "uk": "/ˈtɛrɪˌfaɪ/",
+  "us": "/ˈtɛrɪˌfaɪ/",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "使恐惧",
+    "en": "to frighten someone very much"
+   }
+  ],
+  "ex": [
+   {
+    "en": "Sudden thunder can terrify a small dog.",
+    "zh": "突来的雷声会把小狗吓坏。"
+   },
+   {
+    "en": "The storm documentary did not terrify the children, because the host named each cloud before the speakers grew loud.",
+    "zh": "这部风暴纪录片没有吓到孩子们，因为主持人先讲清每一种云，喇叭才变响。"
+   }
+  ],
+  "col": [
+   "terrify a child｜把孩子吓坏",
+   "be terrified of thunder｜非常怕打雷"
+  ],
+  "fam": [
+   "terror (n. 恐惧)",
+   "terrible (adj. 可怕的)",
+   "terrified (adj. 感到恐惧的)",
+   "terrifying (adj. 令人恐惧的)"
+  ],
+  "syn": [
+   "frighten（使害怕）"
+  ],
+  "ant": [
+   "reassure（使安心）"
+  ],
+  "tip": "terrify sb。感到害怕用 terrified，令人害怕用 terrifying。terrific 在现代英语里常指极好，不要当成可怕。名词 terror 已在库里。",
+  "cefr": "A2",
+  "topic": "emotion",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 2.8,
+   "ipaSource": "espeak-ng",
    "mediaReuseCandidate": true
   }
  },
@@ -43452,6 +43734,53 @@
   }
  },
  {
+  "id": "retell",
+  "w": "retell",
+  "uk": "/rɪˈtɛl/",
+  "us": "/rɪˈtɛl/",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "复述",
+    "en": "to tell a story again, often in your own words"
+   }
+  ],
+  "ex": [
+   {
+    "en": "Please retell the fable in your own words.",
+    "zh": "请用自己的话把这则寓言复述一遍。"
+   },
+   {
+    "en": "After hearing the folktale once, Oscar had to retell it without looking at the book, keeping the ending unchanged.",
+    "zh": "民间故事听过一遍之后，Oscar 必须不看书把它复述出来，而且结尾不能改。"
+   }
+  ],
+  "col": [
+   "retell a story｜复述一个故事",
+   "retell it in your own words｜用自己的话复述"
+  ],
+  "fam": [
+   "tell (v. 告诉)",
+   "retelling (n. 复述)"
+  ],
+  "syn": [
+   "recount（复述）"
+  ],
+  "ant": [],
+  "tip": "retell 是把故事再说一遍。过去式和过去分词是 retold，不是 retelled。动词 tell 已在库里。",
+  "cefr": "B1",
+  "topic": "education",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 2.24,
+   "ipaSource": "espeak-ng",
+   "mediaReuseCandidate": true
+  }
+ },
+ {
   "id": "list",
   "w": "list",
   "uk": "/lɪst/",
@@ -47153,6 +47482,52 @@
   }
  },
  {
+  "id": "schoolmate",
+  "w": "schoolmate",
+  "uk": "/ˈskuːlmeɪt/",
+  "us": "/ˈskuːlmeɪt/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "同学",
+    "en": "a person who goes to the same school as you"
+   }
+  ],
+  "ex": [
+   {
+    "en": "My schoolmate plays cello in the lunch hall.",
+    "zh": "我的同学在午餐时间的大厅里拉大提琴。"
+   },
+   {
+    "en": "A schoolmate from the year above helped Mei find the lost recorder, even though they were not in the same class.",
+    "zh": "高一年级的一位同学帮 Mei 找到了丢失的竖笛，尽管他们并不在同一个班。"
+   }
+  ],
+  "col": [
+   "an old schoolmate｜老同学",
+   "a schoolmate from another class｜另一个班的同学"
+  ],
+  "fam": [
+   "school (n. 学校)"
+  ],
+  "syn": [
+   "classmate（同班同学）"
+  ],
+  "ant": [],
+  "tip": "schoolmate 是同一所学校的同学，不一定同班。同班更精确的说法是 classmate，已在库里。",
+  "cefr": "B1",
+  "topic": "education",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 2.32,
+   "ipaSource": "espeak-ng",
+   "mediaReuseCandidate": false
+  }
+ },
+ {
   "id": "asleep",
   "w": "asleep",
   "uk": "/əˈsliːp/",
@@ -49654,6 +50029,54 @@
    "batch": 3,
    "zipf": 5.46,
    "ipaSource": "user-ref-uk",
+   "mediaReuseCandidate": true
+  }
+ },
+ {
+  "id": "scold",
+  "w": "scold",
+  "uk": "/ˈskəʊld/",
+  "us": "/ˈskoʊld/",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "责骂",
+    "en": "to speak angrily to someone because they did something wrong"
+   }
+  ],
+  "ex": [
+   {
+    "en": "Do not scold a child for asking a question.",
+    "zh": "不要因为孩子提问题就责骂他。"
+   },
+   {
+    "en": "Instead of shouting, the tutor refused to scold Amina in front of everyone and asked her to rewrite the paragraph after lunch.",
+    "zh": "导师没有当众大声责骂 Amina，而是请她午饭后把那段重写一遍。"
+   }
+  ],
+  "col": [
+   "scold someone for being late｜因迟到而责骂某人",
+   "scold a pupil quietly｜轻声责备学生"
+  ],
+  "fam": [
+   "scolding (n. 责骂)"
+  ],
+  "syn": [
+   "rebuke（斥责）"
+  ],
+  "ant": [
+   "praise（赞扬）"
+  ],
+  "tip": "scold sb for sth。这里只指口头责备。反义是 praise。不要写成辱骂或体罚。",
+  "cefr": "B1",
+  "topic": "education",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 2.81,
+   "ipaSource": "espeak-ng",
    "mediaReuseCandidate": true
   }
  },
@@ -54570,6 +54993,55 @@
    "zipf": 4.72,
    "ipaSource": "user-ref-uk",
    "mediaReuseCandidate": true
+  }
+ },
+ {
+  "id": "westwards",
+  "w": "westwards",
+  "uk": "/ˈwɛstwədz/",
+  "us": "/ˈwɛstwərdz/",
+  "senses": [
+   {
+    "pos": "adv.",
+    "zh": "向西",
+    "en": "towards the west"
+   }
+  ],
+  "ex": [
+   {
+    "en": "The river flows westwards toward the sea.",
+    "zh": "这条河向西流入大海。"
+   },
+   {
+    "en": "From the ridge, the path runs westwards for two kilometres, then drops into a valley of pine trees.",
+    "zh": "从山脊出发，这条小路向西延伸两公里，然后下到一片松树山谷。"
+   }
+  ],
+  "col": [
+   "flow westwards｜向西流",
+   "travel westwards｜向西行"
+  ],
+  "fam": [
+   "west (n. 西)",
+   "westward (adv. 向西)"
+  ],
+  "syn": [
+   "westward（向西）"
+  ],
+  "ant": [
+   "eastwards（向东）"
+  ],
+  "tip": "westwards 是英式，末尾多一个 s。美式 westward 已在库里。向东是 eastwards。两条拼写不要并成一个词头。",
+  "cefr": "B1",
+  "topic": "travel",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 2.51,
+   "ipaSource": "espeak-ng",
+   "mediaReuseCandidate": false
   }
  },
  {
@@ -83573,6 +84045,52 @@
    "source": "gaokao-outline-3500+wordfreq-zipf",
    "batch": 3,
    "zipf": 5.46,
+   "ipaSource": "espeak-ng",
+   "mediaReuseCandidate": true
+  }
+ },
+ {
+  "id": "dustbin",
+  "w": "dustbin",
+  "uk": "/ˈdʌstbɪn/",
+  "us": "/ˈdʌstbɪn/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "垃圾桶",
+    "en": "a container for rubbish, especially outside a British home"
+   }
+  ],
+  "ex": [
+   {
+    "en": "Please drop the peel into the dustbin.",
+    "zh": "请把果皮放进垃圾桶。"
+   },
+   {
+    "en": "After the picnic, volunteers wheeled the dustbin to the gate and sorted bottles before the truck arrived.",
+    "zh": "野餐结束后，志愿者把垃圾桶推到门口，并在卡车到来前把瓶子分好类。"
+   }
+  ],
+  "col": [
+   "an outdoor dustbin｜室外垃圾桶",
+   "empty the dustbin｜把垃圾桶倒空"
+  ],
+  "fam": [
+   "dust (n. 灰尘)"
+  ],
+  "syn": [
+   "trash can（垃圾桶，美式）"
+  ],
+  "ant": [],
+  "tip": "dustbin 是英式垃圾桶。美式常说 trash can 或 garbage can。rubbish 和 garbage 已在库里，指垃圾本身。",
+  "cefr": "B1",
+  "topic": "daily",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 2.56,
    "ipaSource": "espeak-ng",
    "mediaReuseCandidate": true
   }
@@ -133694,6 +134212,52 @@
   }
  },
  {
+  "id": "overcoat",
+  "w": "overcoat",
+  "uk": "/ˈəʊvəˌkəʊt/",
+  "us": "/ˈoʊvərˌkoʊt/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "大衣",
+    "en": "a long thick coat worn over other clothes"
+   }
+  ],
+  "ex": [
+   {
+    "en": "His overcoat was too warm for the heated classroom.",
+    "zh": "他的大衣在有暖气的教室里太热了。"
+   },
+   {
+    "en": "Yasmin hung her overcoat by the door, shook the sleet from the collar, and kept a lighter jacket for the afternoon lab.",
+    "zh": "Yasmin 把大衣挂在门边，抖掉领子上的雨夹雪，下午实验改穿一件更薄的外套。"
+   }
+  ],
+  "col": [
+   "a heavy overcoat｜一件厚大衣",
+   "hang up an overcoat｜把大衣挂起来"
+  ],
+  "fam": [
+   "coat (n. 外套)"
+  ],
+  "syn": [
+   "topcoat（大衣）"
+  ],
+  "ant": [],
+  "tip": "overcoat 是穿在其他衣服外面的厚大衣，比 coat 更外层。coat 已在库里。",
+  "cefr": "B2",
+  "topic": "daily",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 2.77,
+   "ipaSource": "espeak-ng",
+   "mediaReuseCandidate": true
+  }
+ },
+ {
   "id": "conduct",
   "w": "conduct",
   "uk": "/kənˈdʌkt/",
@@ -135844,6 +136408,51 @@
   }
  },
  {
+  "id": "fingernail",
+  "w": "fingernail",
+  "uk": "/ˈfɪŋɡəˌneɪl/",
+  "us": "/ˈfɪŋɡərˌneɪl/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "手指甲",
+    "en": "the hard covering at the end of a finger"
+   }
+  ],
+  "ex": [
+   {
+    "en": "Blue ink stained one fingernail during art.",
+    "zh": "美术课上，蓝墨水染了一片手指甲。"
+   },
+   {
+    "en": "Before the lab, students scrubbed each fingernail so no paint or food remained under the nail.",
+    "zh": "实验开始前，学生们把每片手指甲都刷干净，不让甲缝里留下颜料或食物。"
+   }
+  ],
+  "col": [
+   "a broken fingernail｜一片裂开的手指甲",
+   "trim a fingernail｜修剪手指甲"
+  ],
+  "fam": [
+   "finger (n. 手指)",
+   "nail (n. 指甲)"
+  ],
+  "syn": [],
+  "ant": [],
+  "tip": "fingernail 专指手指甲。库里的 nail 第一义是钉子，看到 nail 时要看上下文才知道是不是指甲。",
+  "cefr": "B2",
+  "topic": "daily",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 2.73,
+   "ipaSource": "espeak-ng",
+   "mediaReuseCandidate": false
+  }
+ },
+ {
   "id": "conductor",
   "w": "conductor",
   "uk": "/kəˈndʌktə/",
@@ -136814,6 +137423,54 @@
    "source": "gaokao-outline-3500+wordfreq-zipf",
    "batch": 14,
    "zipf": 3.9,
+   "ipaSource": "espeak-ng",
+   "mediaReuseCandidate": true
+  }
+ },
+ {
+  "id": "astonish",
+  "w": "astonish",
+  "uk": "/əˈstɒnɪʃ/",
+  "us": "/əˈstɑːnɪʃ/",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "使惊讶",
+    "en": "to surprise someone very much"
+   }
+  ],
+  "ex": [
+   {
+    "en": "The quiet score did not astonish the judges.",
+    "zh": "这个不高的分数并没有让评委感到惊讶。"
+   },
+   {
+    "en": "What did astonish the judges was the encore, a solo the pianist had not listed on the printed programme.",
+    "zh": "真正让评委惊讶的是返场，那首独奏并没有印在节目单上。"
+   }
+  ],
+  "col": [
+   "astonish the audience｜使观众惊讶",
+   "be astonished at the news｜对消息感到惊讶"
+  ],
+  "fam": [
+   "astonishment (n. 惊讶)",
+   "astonished (adj. 感到惊讶的)",
+   "astonishing (adj. 令人惊讶的)"
+  ],
+  "syn": [
+   "amaze（使惊奇）"
+  ],
+  "ant": [],
+  "tip": "astonish sb。感到惊讶用 astonished，令人惊讶用 astonishing。名词是 astonishment。近义 amaze 已在库里。",
+  "cefr": "B2",
+  "topic": "emotion",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 2.47,
    "ipaSource": "espeak-ng",
    "mediaReuseCandidate": true
   }
@@ -140406,6 +141063,48 @@
   }
  },
  {
+  "id": "radium",
+  "w": "radium",
+  "uk": "/ˈreɪdiəm/",
+  "us": "/ˈreɪdiəm/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "镭",
+    "en": "a radioactive metallic element, element 88"
+   }
+  ],
+  "ex": [
+   {
+    "en": "Radium appears in the chemistry chapter on elements.",
+    "zh": "镭出现在化学课讲元素的那一章。"
+   },
+   {
+    "en": "The history-of-science unit describes how Marie Curie investigated radium, and the margin note says the metal belongs in a proper laboratory.",
+    "zh": "科学史单元讲了玛丽·居里怎样研究镭，页边注说明这种金属只属于正规实验室。"
+   }
+  ],
+  "col": [
+   "the element radium｜元素镭",
+   "a chapter on radium｜讲镭的一章"
+  ],
+  "fam": [],
+  "syn": [],
+  "ant": [],
+  "tip": "radium 是化学和科学史阅读词。只谈课文里的发现和安全提醒，不要写成如何取得或处理这种金属。",
+  "cefr": "B2",
+  "topic": "science",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 2.8,
+   "ipaSource": "espeak-ng",
+   "mediaReuseCandidate": true
+  }
+ },
+ {
   "id": "employ",
   "w": "employ",
   "uk": "/ɛˈmplɔɪ/",
@@ -142888,6 +143587,55 @@
   }
  },
  {
+  "id": "punctual",
+  "w": "punctual",
+  "uk": "/ˈpʌŋktʃuːəl/",
+  "us": "/ˈpʌŋktʃuːəl/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "准时的",
+    "en": "arriving or happening at the agreed time"
+   }
+  ],
+  "ex": [
+   {
+    "en": "The ferry is punctual even in rough weather.",
+    "zh": "即使风浪大，这班渡船也准时。"
+   },
+   {
+    "en": "Teachers trust a punctual monitor, because the register, the keys, and the late list are ready when the bell rings.",
+    "zh": "老师信任准时的班长，因为铃声一响，点名册、钥匙和迟到名单都已经备好。"
+   }
+  ],
+  "col": [
+   "be punctual for class｜上课准时",
+   "a punctual bus｜准时的公共汽车"
+  ],
+  "fam": [
+   "punctuality (n. 准时)",
+   "punctually (adv. 准时地)"
+  ],
+  "syn": [
+   "prompt（准时的）"
+  ],
+  "ant": [
+   "late（迟到的）"
+  ],
+  "tip": "be punctual for sth，名词是 punctuality。反义可以记 late。",
+  "cefr": "B2",
+  "topic": "daily",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 2.83,
+   "ipaSource": "espeak-ng",
+   "mediaReuseCandidate": true
+  }
+ },
+ {
   "id": "unrest",
   "w": "unrest",
   "uk": "/ʌˈnrɛst/",
@@ -145054,6 +145802,53 @@
    "zipf": 3.88,
    "ipaSource": "espeak-ng",
    "mediaReuseCandidate": true
+  }
+ },
+ {
+  "id": "shopkeeper",
+  "w": "shopkeeper",
+  "uk": "/ˈʃɒpkiːpə/",
+  "us": "/ˈʃɑːpkiːpər/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "店主",
+    "en": "a person who owns or runs a small shop"
+   }
+  ],
+  "ex": [
+   {
+    "en": "The corner shopkeeper counted the change twice.",
+    "zh": "街角那家店的店主把零钱数了两遍。"
+   },
+   {
+    "en": "When the tea delivery came, the shopkeeper checked every crate against the invoice before unlocking the storeroom.",
+    "zh": "茶叶送到时，店主对照发票核对了每一箱，然后才打开储藏室的锁。"
+   }
+  ],
+  "col": [
+   "a corner shopkeeper｜街角店的店主",
+   "the local shopkeeper｜当地的店主"
+  ],
+  "fam": [
+   "shop (n. 商店)",
+   "shopkeeping (n. 经营小店)"
+  ],
+  "syn": [
+   "storekeeper（店主）"
+  ],
+  "ant": [],
+  "tip": "shopkeeper 是经营小店的人。大型商场里的店员更常说 shop assistant。",
+  "cefr": "B2",
+  "topic": "work",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 2.88,
+   "ipaSource": "espeak-ng",
+   "mediaReuseCandidate": false
   }
  },
  {
@@ -147683,6 +148478,52 @@
   }
  },
  {
+  "id": "saleswoman",
+  "w": "saleswoman",
+  "uk": "/ˈseɪlswʊmən/",
+  "us": "/ˈseɪlswʊmən/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "女售货员",
+    "en": "a woman whose job is to sell goods"
+   }
+  ],
+  "ex": [
+   {
+    "en": "The saleswoman explained the warranty twice.",
+    "zh": "女售货员把保修条款解释了两遍。"
+   },
+   {
+    "en": "At the camera counter, the saleswoman compared two lenses, wrote the price, and did not rush the customer.",
+    "zh": "在相机柜台，女售货员比较了两只镜头，写下价格，也没有催顾客。"
+   }
+  ],
+  "col": [
+   "a helpful saleswoman｜一位热心的女售货员",
+   "ask the saleswoman｜询问女售货员"
+  ],
+  "fam": [
+   "sale (n. 出售)",
+   "salesman (n. 男售货员)",
+   "salesperson (n. 售货员)"
+  ],
+  "syn": [],
+  "ant": [],
+  "tip": "saleswoman 指女售货员或女推销员。现在更常说 salesperson，不强调性别。salesman 已在库里。本词仍是考纲词，分开记。",
+  "cefr": "B2",
+  "topic": "work",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 2.28,
+   "ipaSource": "espeak-ng",
+   "mediaReuseCandidate": false
+  }
+ },
+ {
   "id": "abandon",
   "w": "abandon",
   "uk": "/əˈbændən/",
@@ -148606,6 +149447,101 @@
   }
  },
  {
+  "id": "videophone",
+  "w": "videophone",
+  "uk": "/ˈvɪdɪəʊˌfəʊn/",
+  "us": "/ˈvɪdɪoʊˌfoʊn/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "可视电话",
+    "en": "a phone on which you can see the other person"
+   }
+  ],
+  "ex": [
+   {
+    "en": "A videophone let the cousins see the birthday cake.",
+    "zh": "可视电话让表亲们看见了生日蛋糕。"
+   },
+   {
+    "en": "Grandfather answered on the videophone, waved at the cake, and asked the cousins to speak one at a time.",
+    "zh": "祖父用可视电话接了起来，朝蛋糕挥了挥手，并请表亲们一个一个说。"
+   }
+  ],
+  "col": [
+   "answer the videophone｜接可视电话",
+   "talk on a videophone｜打可视电话"
+  ],
+  "fam": [
+   "video (n. 视频)",
+   "phone (n. 电话)"
+  ],
+  "syn": [],
+  "ant": [],
+  "tip": "videophone 是能看见对方的电话，按考纲连写。现在口语更常说 video call。video 和 phone 已在库里。",
+  "cefr": "C1",
+  "topic": "technology",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 1.57,
+   "ipaSource": "espeak-ng",
+   "mediaReuseCandidate": false
+  }
+ },
+ {
+  "id": "changeable",
+  "w": "changeable",
+  "uk": "/ˈtʃeɪndʒəbəl/",
+  "us": "/ˈtʃeɪndʒəbəl/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "易变的",
+    "en": "likely to change often"
+   }
+  ],
+  "ex": [
+   {
+    "en": "April weather on the coast is famously changeable.",
+    "zh": "海边四月的天气出了名地多变。"
+   },
+   {
+    "en": "Because the mountain forecast is changeable, hikers pack both a sun hat and a waterproof shell even when the morning looks clear.",
+    "zh": "山区预报容易变，所以即便早晨看着晴，徒步的人也会同时带上遮阳帽和防水外套。"
+   }
+  ],
+  "col": [
+   "changeable weather｜多变的天气",
+   "a changeable mood｜易变的心情"
+  ],
+  "fam": [
+   "change (v. 改变)",
+   "changeability (n. 易变性)",
+   "changeably (adv. 易变地)"
+  ],
+  "syn": [
+   "variable（多变的）"
+  ],
+  "ant": [
+   "constant（不变的）"
+  ],
+  "tip": "changeable 形容天气、计划或心情容易变。拼写保留 e，不要写成 changable。动词 change 已在库里。反义可记 constant。",
+  "cefr": "C1",
+  "topic": "nature",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 2.75,
+   "ipaSource": "espeak-ng",
+   "mediaReuseCandidate": true
+  }
+ },
+ {
   "id": "chalk",
   "w": "chalk",
   "uk": "/ˈtʃɔːk/",
@@ -148793,6 +149729,52 @@
    "source": "gaokao-outline-3500+wordfreq-zipf",
    "batch": 15,
    "zipf": 3.71,
+   "ipaSource": "espeak-ng",
+   "mediaReuseCandidate": true
+  }
+ },
+ {
+  "id": "woollen",
+  "w": "woollen",
+  "uk": "/ˈwʊlən/",
+  "us": "/ˈwʊlən/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "羊毛的",
+    "en": "made of wool"
+   }
+  ],
+  "ex": [
+   {
+    "en": "She bought a woollen scarf at the winter market.",
+    "zh": "她在冬季市集买了一条羊毛围巾。"
+   },
+   {
+    "en": "The woollen blanket smelled of cedar, so Chioma aired it on the balcony before putting it on the guest bed.",
+    "zh": "那条羊毛毯有雪松味，Chioma 先在阳台上晾了晾，再铺到客房的床上。"
+   }
+  ],
+  "col": [
+   "a woollen scarf｜一条羊毛围巾",
+   "woollen socks｜羊毛袜"
+  ],
+  "fam": [
+   "wool (n. 羊毛)"
+  ],
+  "syn": [
+   "woolen（羊毛的，美式）"
+  ],
+  "ant": [],
+  "tip": "woollen 是英式拼写。美式 woolen 不在这份考纲里，也不在现有词库里。名词 wool 已在库里。",
+  "cefr": "C1",
+  "topic": "daily",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 2.74,
    "ipaSource": "espeak-ng",
    "mediaReuseCandidate": true
   }
@@ -149077,6 +150059,50 @@
   }
  },
  {
+  "id": "minibus",
+  "w": "minibus",
+  "uk": "/ˈmɪnɪˌbʌs/",
+  "us": "/ˈmɪnɪˌbʌs/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "小型公共汽车",
+    "en": "a small bus for about eight to sixteen people"
+   }
+  ],
+  "ex": [
+   {
+    "en": "Our minibus seats fourteen students and one driver.",
+    "zh": "我们的小巴坐得下十四名学生和一名司机。"
+   },
+   {
+    "en": "The museum booked a minibus with seat belts, and the driver counted heads again before leaving the school gate.",
+    "zh": "博物馆订了一辆有安全带的小巴，司机在离开校门前又点了一次人数。"
+   }
+  ],
+  "col": [
+   "a school minibus｜学校小巴",
+   "travel by minibus｜乘坐小型公共汽车"
+  ],
+  "fam": [
+   "bus (n. 公共汽车)"
+  ],
+  "syn": [],
+  "ant": [],
+  "tip": "minibus 比普通公共汽车小，学校接送常用。bus 已在库里。不要和有轨电车 tram 弄混。",
+  "cefr": "C1",
+  "topic": "city",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 2.75,
+   "ipaSource": "espeak-ng",
+   "mediaReuseCandidate": true
+  }
+ },
+ {
   "id": "adolescent",
   "w": "adolescent",
   "uk": "/ˌædəˈlesənt/",
@@ -149264,6 +150290,50 @@
    "batch": 17,
    "zipf": 3.25,
    "ipaSource": "espeak-ng",
+   "mediaReuseCandidate": false
+  }
+ },
+ {
+  "id": "ambassadress",
+  "w": "ambassadress",
+  "uk": "/æmˈbæsədrəs/",
+  "us": "/æmˈbæsədrəs/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "女大使",
+    "en": "a dated word for a woman who is an ambassador"
+   }
+  ],
+  "ex": [
+   {
+    "en": "The ambassadress signed the cultural agreement.",
+    "zh": "女大使签署了文化协定。"
+   },
+   {
+    "en": "At the reception, the ambassadress greeted the student choir, thanked the hosts, and kept her remarks under three minutes.",
+    "zh": "招待会上，女大使向学生合唱团致意，感谢主人，并把发言控制在三分钟以内。"
+   }
+  ],
+  "col": [
+   "the ambassadress in residence｜驻当地的女大使",
+   "greet the ambassadress｜迎接女大使"
+  ],
+  "fam": [
+   "ambassador (n. 大使)"
+  ],
+  "syn": [],
+  "ant": [],
+  "tip": "ambassadress 是女大使的旧称。现在不论性别都更常说 ambassador，那一条已在库里。本词仍是考纲词，分开记。",
+  "cefr": "C1",
+  "topic": "government",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 1.42,
+   "ipaSource": "espeak-ng+override",
    "mediaReuseCandidate": false
   }
  },
@@ -149495,6 +150565,53 @@
   }
  },
  {
+  "id": "sunburnt",
+  "w": "sunburnt",
+  "uk": "/ˈsʌnbɜːnt/",
+  "us": "/ˈsʌnbɜːrnt/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "晒伤的",
+    "en": "burned by the sun"
+   }
+  ],
+  "ex": [
+   {
+    "en": "His ears looked sunburnt after the regatta.",
+    "zh": "帆船赛之后，他的耳朵看上去晒伤了。"
+   },
+   {
+    "en": "When the rowers came back sunburnt, the coach passed out hats and moved the picnic under the trees.",
+    "zh": "赛艇队员回来时都晒伤了，教练分发了帽子，并把野餐挪到树下。"
+   }
+  ],
+  "col": [
+   "sunburnt shoulders｜晒伤的肩膀",
+   "look sunburnt｜看上去晒伤了"
+  ],
+  "fam": [
+   "sun (n. 太阳)",
+   "sunburn (n. 晒伤)"
+  ],
+  "syn": [
+   "sunburned（晒伤的，美式）"
+  ],
+  "ant": [],
+  "tip": "sunburnt 是英式，表示已经被太阳晒伤。美式常写 sunburned。名词晒伤是 sunburn。这两条都不在现有词库里。户外记得遮阳，本卡不讲如何把皮肤晒伤。",
+  "cefr": "C1",
+  "topic": "health",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 2.36,
+   "ipaSource": "espeak-ng+override",
+   "mediaReuseCandidate": false
+  }
+ },
+ {
   "id": "accustomed",
   "w": "accustomed",
   "uk": "/əˈkʌstəmd/",
@@ -149584,6 +150701,140 @@
    "zipf": 3.57,
    "ipaSource": "espeak-ng",
    "mediaReuseCandidate": true
+  }
+ },
+ {
+  "id": "dumpling",
+  "w": "dumpling",
+  "uk": "/ˈdʌmplɪŋ/",
+  "us": "/ˈdʌmplɪŋ/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "饺子；汤团",
+    "en": "a small piece of dough, often wrapped around a filling"
+   }
+  ],
+  "ex": [
+   {
+    "en": "We boiled each dumpling in a clear vegetable soup.",
+    "zh": "我们把每个饺子放进清淡的菜汤里煮。"
+   },
+   {
+    "en": "At the winter table, Bao pinched every dumpling shut, lined them on a floured tray, and saved the sweet ones for last.",
+    "zh": "冬日的饭桌上，Bao 把每个饺子都捏严，码在撒了粉的托盘上，把甜馅的留到最后。"
+   }
+  ],
+  "col": [
+   "pork dumpling｜猪肉饺子",
+   "a bowl of dumplings｜一碗饺子"
+  ],
+  "fam": [],
+  "syn": [],
+  "ant": [],
+  "tip": "dumpling 在中国课文里常指饺子，也可以指汤圆或面团做的小吃。复数是 dumplings。",
+  "cefr": "C1",
+  "topic": "daily",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 2.67,
+   "ipaSource": "espeak-ng",
+   "mediaReuseCandidate": false
+  }
+ },
+ {
+  "id": "shortcoming",
+  "w": "shortcoming",
+  "uk": "/ˈʃɔːtkʌmɪŋ/",
+  "us": "/ˈʃɔːrtkʌmɪŋ/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "缺点",
+    "en": "a fault in someone's character or in a plan"
+   }
+  ],
+  "ex": [
+   {
+    "en": "Impatience is his only real shortcoming.",
+    "zh": "性急是他唯一真正的缺点。"
+   },
+   {
+    "en": "The review calls weak labels the one shortcoming, then lists three changes before the next trial.",
+    "zh": "评语把标签不清楚称为唯一的缺点，然后在下一次试验前列出三处修改。"
+   }
+  ],
+  "col": [
+   "a personal shortcoming｜个人缺点",
+   "admit a shortcoming｜承认一个缺点"
+  ],
+  "fam": [],
+  "syn": [
+   "weakness（缺点）",
+   "defect（缺陷）"
+  ],
+  "ant": [
+   "strength（优点）"
+  ],
+  "tip": "shortcoming 指性格、工作或计划上的缺点。复数是 shortcomings。优点用 strength。不要把它拆成 short 和 coming 来记。",
+  "cefr": "C1",
+  "topic": "thinking",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 2.57,
+   "ipaSource": "espeak-ng",
+   "mediaReuseCandidate": false
+  }
+ },
+ {
+  "id": "oilfield",
+  "w": "oilfield",
+  "uk": "/ˈɔɪlfiːld/",
+  "us": "/ˈɔɪlfiːld/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "油田",
+    "en": "an area where petroleum is found underground"
+   }
+  ],
+  "ex": [
+   {
+    "en": "That oilfield lies far north of the port.",
+    "zh": "那片油田在港口很北的地方。"
+   },
+   {
+    "en": "In geography, we locate the oilfield on a map, mark the pipeline, and discuss why towns nearby watch the water carefully.",
+    "zh": "地理课上，我们在地图上标出油田和管道，并讨论附近城镇为什么要仔细监测水质。"
+   }
+  ],
+  "col": [
+   "an offshore oilfield｜海上油田",
+   "work in an oilfield｜在油田工作"
+  ],
+  "fam": [
+   "oil (n. 石油)",
+   "field (n. 田地；场地)"
+  ],
+  "syn": [],
+  "ant": [],
+  "tip": "oilfield 按考纲连写，也可以分写成 oil field。这是地理阅读词，只谈位置和产业，不要写成开采步骤。",
+  "cefr": "C1",
+  "topic": "economy",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 2.74,
+   "ipaSource": "espeak-ng",
+   "mediaReuseCandidate": false
   }
  },
  {
@@ -149732,6 +150983,52 @@
   }
  },
  {
+  "id": "typist",
+  "w": "typist",
+  "uk": "/ˈtaɪpɪst/",
+  "us": "/ˈtaɪpɪst/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "打字员",
+    "en": "a person whose job is to type"
+   }
+  ],
+  "ex": [
+   {
+    "en": "The typist finished the letter before noon.",
+    "zh": "打字员在中午之前打完了这封信。"
+   },
+   {
+    "en": "A careful typist checked the names against the list, saved two copies, and left the signed page for the office manager.",
+    "zh": "细心的打字员对照名单核对了姓名，存了两份，并把签过字的那页留给办公室主管。"
+   }
+  ],
+  "col": [
+   "a fast typist｜打字很快的打字员",
+   "work as a typist｜当打字员"
+  ],
+  "fam": [
+   "type (v. 打字)",
+   "typing (n. 打字)",
+   "typewriter (n. 打字机)"
+  ],
+  "syn": [],
+  "ant": [],
+  "tip": "typist 是以打字为工作的人。打字机 typewriter 已在库里。不要把 typist 写成 type 的过去式。",
+  "cefr": "C1",
+  "topic": "work",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 2.63,
+   "ipaSource": "espeak-ng",
+   "mediaReuseCandidate": true
+  }
+ },
+ {
   "id": "numb",
   "w": "numb",
   "uk": "/ˈnʌm/",
@@ -149870,6 +151167,52 @@
   }
  },
  {
+  "id": "washroom",
+  "w": "washroom",
+  "uk": "/ˈwɒʃruːm/",
+  "us": "/ˈwɑːʃruːm/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "洗手间",
+    "en": "a room with a toilet and a place to wash"
+   }
+  ],
+  "ex": [
+   {
+    "en": "The washroom on the second floor is being cleaned.",
+    "zh": "二楼的洗手间正在打扫。"
+   },
+   {
+    "en": "Visitors follow the blue signs to the washroom beside the gym, where soap and paper towels sit by the sinks.",
+    "zh": "来访者顺着蓝色标志走到体育馆旁边的洗手间，水槽边放着肥皂和纸巾。"
+   }
+  ],
+  "col": [
+   "a public washroom｜公共洗手间",
+   "the washroom beside the gym｜体育馆旁的洗手间"
+  ],
+  "fam": [
+   "wash (v. 洗)"
+  ],
+  "syn": [
+   "bathroom（洗手间）"
+  ],
+  "ant": [],
+  "tip": "washroom 在加拿大英语里很常见，意思接近 bathroom。bathroom 已在库里。toilet 更直接指马桶或厕所。",
+  "cefr": "C1",
+  "topic": "daily",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 2.8,
+   "ipaSource": "espeak-ng",
+   "mediaReuseCandidate": true
+  }
+ },
+ {
   "id": "ping-pong",
   "w": "ping-pong",
   "uk": "/ˌpɪŋˈpɒŋ/",
@@ -150000,6 +151343,51 @@
   }
  },
  {
+  "id": "dictation",
+  "w": "dictation",
+  "uk": "/dɪˈkteɪʃən/",
+  "us": "/dɪˈkteɪʃən/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "听写",
+    "en": "a classroom exercise in which students write what is read aloud"
+   }
+  ],
+  "ex": [
+   {
+    "en": "Friday's dictation includes twenty short words.",
+    "zh": "周五的听写有二十个短词。"
+   },
+   {
+    "en": "During dictation, Mr. Okonkwo reads each sentence twice, pauses, and only then lets the class check the spelling.",
+    "zh": "听写时，Okonkwo 老师把每个句子读两遍，停一停，然后才让全班核对拼写。"
+   }
+  ],
+  "col": [
+   "a spelling dictation｜拼写听写",
+   "write from dictation｜按听写写下"
+  ],
+  "fam": [
+   "dictate (v. 口授)",
+   "dictator (n. 独裁者)"
+  ],
+  "syn": [],
+  "ant": [],
+  "tip": "课堂听写是 dictation。动词 dictate 是朗读让人写下，也可以表示强行规定。dictator 是独裁者，不要和听写当成同一个考点。",
+  "cefr": "C1",
+  "topic": "education",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 2.71,
+   "ipaSource": "espeak-ng",
+   "mediaReuseCandidate": false
+  }
+ },
+ {
   "id": "lantern",
   "w": "lantern",
   "uk": "/ˈlæntən/",
@@ -150079,6 +151467,189 @@
    "source": "gaokao-outline-3500+wordfreq-zipf",
    "batch": 17,
    "zipf": 3.46,
+   "ipaSource": "espeak-ng",
+   "mediaReuseCandidate": true
+  }
+ },
+ {
+  "id": "sharpener",
+  "w": "sharpener",
+  "uk": "/ˈʃɑːpənə/",
+  "us": "/ˈʃɑːrpənər/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "卷笔刀",
+    "en": "a tool for making pencils sharp"
+   }
+  ],
+  "ex": [
+   {
+    "en": "This sharpener chews up soft pencils.",
+    "zh": "这只卷笔刀会把软铅笔咬坏。"
+   },
+   {
+    "en": "Before the sketching test, Lena borrowed a sharpener, emptied the shavings into the bin, and returned it to the pencil tray.",
+    "zh": "素描测验前，Lena 借了一只卷笔刀，把铅笔屑倒进垃圾桶，再把它放回铅笔盘。"
+   }
+  ],
+  "col": [
+   "a pencil sharpener｜一只卷笔刀",
+   "borrow a sharpener｜借一只卷笔刀"
+  ],
+  "fam": [
+   "sharp (adj. 锋利的)",
+   "sharpen (v. 削尖)"
+  ],
+  "syn": [],
+  "ant": [],
+  "tip": "考纲里的 sharpener 通常指卷笔刀，全称是 pencil sharpener。动词 sharpen 已在库里。",
+  "cefr": "C1",
+  "topic": "education",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 2.53,
+   "ipaSource": "espeak-ng",
+   "mediaReuseCandidate": false
+  }
+ },
+ {
+  "id": "salesgirl",
+  "w": "salesgirl",
+  "uk": "/ˈseɪlsɡɜːl/",
+  "us": "/ˈseɪlsɡɜːl/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "女店员",
+    "en": "a dated word for a girl or young woman who sells goods in a shop"
+   }
+  ],
+  "ex": [
+   {
+    "en": "Ask the salesgirl where the paintbrushes are.",
+    "zh": "问女店员画笔放在哪里。"
+   },
+   {
+    "en": "The salesgirl wrapped the brushes in paper, counted the change carefully, and pointed to the receipt on the counter.",
+    "zh": "女店员用纸把画笔包好，仔细数了零钱，并指向柜台上的收据。"
+   }
+  ],
+  "col": [
+   "the salesgirl at the counter｜柜台的女店员",
+   "ask a salesgirl｜询问女店员"
+  ],
+  "fam": [
+   "sale (n. 出售)",
+   "girl (n. 女孩)",
+   "salesperson (n. 售货员)"
+  ],
+  "syn": [],
+  "ant": [],
+  "tip": "salesgirl 是旧称，听起来像在强调年轻女孩。现在更常说 sales assistant 或 salesperson。本批另有 saleswoman，两条都要分开记。",
+  "cefr": "C1",
+  "topic": "work",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 1.7,
+   "ipaSource": "espeak-ng",
+   "mediaReuseCandidate": false
+  }
+ },
+ {
+  "id": "airmail",
+  "w": "airmail",
+  "uk": "/ˈeəmeɪl/",
+  "us": "/ˈerˌmeɪl/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "航空邮件",
+    "en": "mail carried by aircraft"
+   }
+  ],
+  "ex": [
+   {
+    "en": "Send the contract by airmail on Monday.",
+    "zh": "周一用航空邮件把合同寄出。"
+   },
+   {
+    "en": "The clerk weighed the parcel, marked it airmail, and told us the letter would leave on the evening flight.",
+    "zh": "职员称了包裹，标上航空邮件，并告诉我们这封信会随当晚的航班离开。"
+   }
+  ],
+  "col": [
+   "by airmail｜用航空邮件",
+   "an airmail stamp｜一张航空邮票"
+  ],
+  "fam": [
+   "air (n. 空气)",
+   "mail (n. 邮件)"
+  ],
+  "syn": [],
+  "ant": [],
+  "tip": "airmail 按考纲连写，也可以分成 air mail。寄航空信用 by airmail。mail 已在库里。",
+  "cefr": "C1",
+  "topic": "daily",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 2.5,
+   "ipaSource": "espeak-ng+override",
+   "mediaReuseCandidate": true
+  }
+ },
+ {
+  "id": "ripen",
+  "w": "ripen",
+  "uk": "/ˈraɪpən/",
+  "us": "/ˈraɪpən/",
+  "senses": [
+   {
+    "pos": "v.",
+    "zh": "（使）成熟",
+    "en": "to become ripe, or to make something ripe"
+   }
+  ],
+  "ex": [
+   {
+    "en": "Green tomatoes ripen on a sunny windowsill.",
+    "zh": "青番茄在向阳的窗台上会变熟。"
+   },
+   {
+    "en": "The orchard workers let the pears ripen on the branch, then pick only the ones that smell sweet.",
+    "zh": "果园工人让梨在枝上成熟，然后只摘那些闻着发甜的。"
+   }
+  ],
+  "col": [
+   "ripen on the tree｜在树上成熟",
+   "let fruit ripen｜让水果变熟"
+  ],
+  "fam": [
+   "ripe (adj. 成熟的)",
+   "ripeness (n. 成熟)"
+  ],
+  "syn": [
+   "mature（变成熟）"
+  ],
+  "ant": [],
+  "tip": "水果自己变熟，或人让它变熟，都可以用 ripen。形容词 ripe 已在库里。过去式是 ripened。",
+  "cefr": "C1",
+  "topic": "nature",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 2.64,
    "ipaSource": "espeak-ng",
    "mediaReuseCandidate": true
   }
@@ -150746,6 +152317,51 @@
   }
  },
  {
+  "id": "trolleybus",
+  "w": "trolleybus",
+  "uk": "/ˈtrɒlibʌs/",
+  "us": "/ˈtrɑːlibʌs/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "无轨电车",
+    "en": "a bus that draws power from overhead electric wires"
+   }
+  ],
+  "ex": [
+   {
+    "en": "A trolleybus glided under the overhead wires.",
+    "zh": "一辆无轨电车在架空电线下平稳驶过。"
+   },
+   {
+    "en": "When the wires lost power, the trolleybus stopped at the corner and passengers walked to the next tram stop.",
+    "zh": "电线断电后，无轨电车停在街角，乘客步行去下一站有轨电车。"
+   }
+  ],
+  "col": [
+   "ride a trolleybus｜乘坐无轨电车",
+   "a city trolleybus｜城市无轨电车"
+  ],
+  "fam": [
+   "bus (n. 公共汽车)",
+   "trolley (n. 电车；手推车)"
+  ],
+  "syn": [],
+  "ant": [],
+  "tip": "trolleybus 用电线供电，不靠铁轨。有轨电车 tram 已在库里。考纲把本词连写，也可以分成 trolley bus。",
+  "cefr": "C1",
+  "topic": "city",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 2.06,
+   "ipaSource": "espeak-ng+override",
+   "mediaReuseCandidate": false
+  }
+ },
+ {
   "id": "buffet",
   "w": "buffet",
   "uk": "/ˈbʊfeɪ/",
@@ -150790,6 +152406,53 @@
    "zipf": 3.54,
    "ipaSource": "espeak-ng+override",
    "mediaReuseCandidate": true
+  }
+ },
+ {
+  "id": "bridegroom",
+  "w": "bridegroom",
+  "uk": "/ˈbraɪdɡruːm/",
+  "us": "/ˈbraɪdɡruːm/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "新郎",
+    "en": "a man on his wedding day"
+   }
+  ],
+  "ex": [
+   {
+    "en": "The bridegroom waited by the chapel door.",
+    "zh": "新郎在小教堂门口等着。"
+   },
+   {
+    "en": "During the rehearsal, the bridegroom practiced the vow slowly, and the bride reminded him where to stand.",
+    "zh": "彩排时，新郎把誓言慢慢练了一遍，新娘提醒他该站在哪里。"
+   }
+  ],
+  "col": [
+   "the nervous bridegroom｜紧张的新郎",
+   "bride and bridegroom｜新娘和新郎"
+  ],
+  "fam": [
+   "bride (n. 新娘)",
+   "groom (n. 新郎)"
+  ],
+  "syn": [
+   "groom（新郎）"
+  ],
+  "ant": [],
+  "tip": "bridegroom 就是婚礼上的新郎，口语也说 groom。新娘是 bride，已在库里。groom 另有马夫的意思，读婚礼课文时不要只想到马。",
+  "cefr": "C1",
+  "topic": "society",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 2.76,
+   "ipaSource": "espeak-ng",
+   "mediaReuseCandidate": false
   }
  },
  {
@@ -151171,6 +152834,51 @@
   }
  },
  {
+  "id": "greengrocer",
+  "w": "greengrocer",
+  "uk": "/ˈɡriːŋɡrəʊsə/",
+  "us": "/ˈɡriːŋɡroʊsər/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "蔬菜水果商",
+    "en": "a shopkeeper who sells fruit and vegetables"
+   }
+  ],
+  "ex": [
+   {
+    "en": "The greengrocer stacked lemons in a pyramid.",
+    "zh": "蔬菜水果商把柠檬码成金字塔形。"
+   },
+   {
+    "en": "Before closing, the greengrocer reduced the price of soft peaches and gave the last herbs to the soup kitchen.",
+    "zh": "打烊前，蔬菜水果商降低了软桃子的价格，并把最后的香草送给了施粥处。"
+   }
+  ],
+  "col": [
+   "the local greengrocer｜当地的蔬菜水果商",
+   "at the greengrocer's｜在蔬菜水果店"
+  ],
+  "fam": [
+   "grocer (n. 食品杂货商)",
+   "green (adj. 绿色的)"
+  ],
+  "syn": [],
+  "ant": [],
+  "tip": "greengrocer 卖蔬菜和水果。grocer 卖一般食品杂货，已在库里。店铺常说 the greengrocer's。",
+  "cefr": "C1",
+  "topic": "work",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 2.04,
+   "ipaSource": "espeak-ng",
+   "mediaReuseCandidate": false
+  }
+ },
+ {
   "id": "furnished",
   "w": "furnished",
   "uk": "/ˈfɜːnɪʃt/",
@@ -151392,6 +153100,53 @@
    "batch": 17,
    "zipf": 3.33,
    "ipaSource": "espeak-ng",
+   "mediaReuseCandidate": false
+  }
+ },
+ {
+  "id": "schoolbag",
+  "w": "schoolbag",
+  "uk": "/ˈskuːlbæɡ/",
+  "us": "/ˈskuːlbæɡ/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "书包",
+    "en": "a bag for carrying school books"
+   }
+  ],
+  "ex": [
+   {
+    "en": "Her schoolbag holds a flute and two apples.",
+    "zh": "她的书包里有一支长笛和两个苹果。"
+   },
+   {
+    "en": "Ziad emptied his schoolbag onto the desk, found the missing graph paper, and packed the heavy atlas at the bottom.",
+    "zh": "Ziad 把书包倒在桌上，找到了不见的坐标纸，并把那本沉重的地图册垫在最下面。"
+   }
+  ],
+  "col": [
+   "a heavy schoolbag｜一个沉重的书包",
+   "pack a schoolbag｜收拾书包"
+  ],
+  "fam": [
+   "school (n. 学校)",
+   "bag (n. 包)"
+  ],
+  "syn": [
+   "satchel（书包）"
+  ],
+  "ant": [],
+  "tip": "schoolbag 是学生装书的包，按考纲连写，也可以分成 school bag。school 和 bag 已在库里。",
+  "cefr": "C1",
+  "topic": "education",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 1.75,
+   "ipaSource": "espeak-ng+override",
    "mediaReuseCandidate": false
   }
  },
@@ -151898,6 +153653,96 @@
   }
  },
  {
+  "id": "thermos",
+  "w": "thermos",
+  "uk": "/ˈθɜːməs/",
+  "us": "/ˈθɜːməs/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "保温瓶",
+    "en": "a container that keeps drinks hot or cold"
+   }
+  ],
+  "ex": [
+   {
+    "en": "A thermos of barley tea stayed hot until noon.",
+    "zh": "保温瓶里的大麦茶到中午还是热的。"
+   },
+   {
+    "en": "Hikers passed around one thermos, poured small cups, and capped it quickly so the tea would not cool on the ridge.",
+    "zh": "徒步的人传着同一只保温瓶，倒了小杯，并赶快盖上，免得茶在山脊上变凉。"
+   }
+  ],
+  "col": [
+   "a thermos of tea｜一保温瓶茶",
+   "cap the thermos｜盖上保温瓶"
+  ],
+  "fam": [],
+  "syn": [
+   "vacuum flask（保温瓶）"
+  ],
+  "ant": [],
+  "tip": "thermos 在课堂里按普通名词记，指保温瓶。它也可以是商标 Thermos。一瓶茶说 a thermos of tea。",
+  "cefr": "C1",
+  "topic": "daily",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 2.65,
+   "ipaSource": "espeak-ng",
+   "mediaReuseCandidate": false
+  }
+ },
+ {
+  "id": "congratulation",
+  "w": "congratulation",
+  "uk": "/kənˌɡrætʃəˈleɪʃən/",
+  "us": "/kənˌɡrætʃəˈleɪʃən/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "祝贺",
+    "en": "a message or remark that praises someone's success"
+   }
+  ],
+  "ex": [
+   {
+    "en": "One congratulation arrived on a handwritten card.",
+    "zh": "一句祝贺写在手写的卡片上送到了。"
+   },
+   {
+    "en": "The team read each congratulation aloud, then pinned the cards above the score sheet so younger players could see them.",
+    "zh": "队员把每一句祝贺都大声读出来，再把卡片钉在记分表上方，让年纪更小的队员也能看见。"
+   }
+  ],
+  "col": [
+   "a letter of congratulation｜一封贺信",
+   "offer a congratulation｜表示祝贺"
+  ],
+  "fam": [
+   "congratulate (v. 祝贺)",
+   "congratulations (n. 祝贺，复数)",
+   "congratulatory (adj. 祝贺的)"
+  ],
+  "syn": [],
+  "ant": [],
+  "tip": "口头祝贺常用复数 congratulations。动词 congratulate 已在库里，搭配是 congratulate sb on sth。",
+  "cefr": "C1",
+  "topic": "emotion",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 2.73,
+   "ipaSource": "espeak-ng+override",
+   "mediaReuseCandidate": true
+  }
+ },
+ {
   "id": "crayon",
   "w": "crayon",
   "uk": "/ˈkreɪɒn/",
@@ -152312,6 +154157,51 @@
    "zipf": 3.21,
    "ipaSource": "espeak-ng+override",
    "mediaReuseCandidate": true
+  }
+ },
+ {
+  "id": "headmistress",
+  "w": "headmistress",
+  "uk": "/ˌhɛdˈmɪstrəs/",
+  "us": "/ˌhɛdˈmɪstrəs/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "女校长",
+    "en": "a woman who is the head of a school"
+   }
+  ],
+  "ex": [
+   {
+    "en": "The headmistress opened the prize meeting at noon.",
+    "zh": "女校长在中午宣布颁奖会开始。"
+   },
+   {
+    "en": "As headmistress, Mrs. Rahman welcomed the new class, introduced the librarians, and kept the timetable on one page.",
+    "zh": "作为校长，Rahman 夫人欢迎新班级，介绍了图书馆老师，并把课程表收在一页纸上。"
+   }
+  ],
+  "col": [
+   "the school headmistress｜学校的女校长",
+   "serve as headmistress｜担任女校长"
+  ],
+  "fam": [
+   "headmaster (n. 男校长)",
+   "head teacher (n. 校长)"
+  ],
+  "syn": [],
+  "ant": [],
+  "tip": "headmistress 是女校长的旧称。现在更常说 head teacher，不强调性别。男校长 headmaster 已在库里。本词仍是考纲词，分开记。",
+  "cefr": "C1",
+  "topic": "education",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 2.68,
+   "ipaSource": "espeak-ng+override",
+   "mediaReuseCandidate": false
   }
  },
  {
@@ -152859,6 +154749,51 @@
   }
  },
  {
+  "id": "stateswoman",
+  "w": "stateswoman",
+  "uk": "/ˈsteɪtswʊmən/",
+  "us": "/ˈsteɪtswʊmən/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "女政治家",
+    "en": "a woman who is a respected political leader"
+   }
+  ],
+  "ex": [
+   {
+    "en": "The speech quotes a stateswoman from the 1960s.",
+    "zh": "这篇演讲引用了一位二十世纪六十年代的女政治家。"
+   },
+   {
+    "en": "Our textbook prints a speech by a stateswoman who asks two cities to share one river, and the question asks why she rejects a hasty vote.",
+    "zh": "课本印了一位女政治家的演讲，她请两座城市共用一条河，课后问题问她为什么拒绝仓促表决。"
+   }
+  ],
+  "col": [
+   "a respected stateswoman｜一位受尊敬的女政治家",
+   "quote a stateswoman｜引用一位女政治家"
+  ],
+  "fam": [
+   "statesman (n. 政治家)",
+   "statesmanship (n. 政治才能)"
+  ],
+  "syn": [],
+  "ant": [],
+  "tip": "stateswoman 是女政治家，语气比 politician 更尊敬。statesman 已在库里。本词仍是考纲词，分开记。",
+  "cefr": "C1",
+  "topic": "government",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 1.26,
+   "ipaSource": "espeak-ng",
+   "mediaReuseCandidate": false
+  }
+ },
+ {
   "id": "fragrant",
   "w": "fragrant",
   "uk": "/ˈfreɪɡrənt/",
@@ -152989,6 +154924,51 @@
    "zipf": 3.56,
    "ipaSource": "espeak-ng",
    "mediaReuseCandidate": false
+  }
+ },
+ {
+  "id": "spoonful",
+  "w": "spoonful",
+  "uk": "/ˈspuːnfəl/",
+  "us": "/ˈspuːnfəl/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "一匙之量",
+    "en": "as much as a spoon can hold"
+   }
+  ],
+  "ex": [
+   {
+    "en": "Stir one spoonful of honey into the ginger tea.",
+    "zh": "往姜茶里搅入一匙蜂蜜。"
+   },
+   {
+    "en": "While the porridge was still hot, Ines measured a level spoonful of brown sugar and let it melt before she tasted it.",
+    "zh": "粥还烫着的时候，Ines 量了一平匙红糖，等糖化开再尝。"
+   }
+  ],
+  "col": [
+   "a spoonful of honey｜一匙蜂蜜",
+   "a level spoonful｜一平匙"
+  ],
+  "fam": [
+   "spoon (n. 勺子)",
+   "spoonfuls (n. 数匙)"
+  ],
+  "syn": [],
+  "ant": [],
+  "tip": "a spoonful of 表示一匙的量。复数现在一般写 spoonfuls。勺子本身是 spoon，已在库里。",
+  "cefr": "C1",
+  "topic": "daily",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 2.87,
+   "ipaSource": "espeak-ng",
+   "mediaReuseCandidate": true
   }
  },
  {
@@ -153371,6 +155351,51 @@
    "zipf": 3.7,
    "ipaSource": "espeak-ng",
    "mediaReuseCandidate": true
+  }
+ },
+ {
+  "id": "semicircle",
+  "w": "semicircle",
+  "uk": "/ˈsɛmɪˌsɜːkəl/",
+  "us": "/ˈsɛmɪˌsɜːrkəl/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "半圆",
+    "en": "half of a circle"
+   }
+  ],
+  "ex": [
+   {
+    "en": "Chairs formed a semicircle around the piano.",
+    "zh": "椅子在钢琴周围摆成一个半圆。"
+   },
+   {
+    "en": "In geometry, a semicircle has a straight diameter, and the curved part is exactly half of the full circle.",
+    "zh": "在几何里，半圆有一条直的直径，弯的那一段正好是整圆的一半。"
+   }
+  ],
+  "col": [
+   "in a semicircle｜成半圆形",
+   "draw a semicircle｜画一个半圆"
+  ],
+  "fam": [
+   "circle (n. 圆)",
+   "semicircular (adj. 半圆形的)"
+  ],
+  "syn": [],
+  "ant": [],
+  "tip": "semicircle 是半圆。坐成半圆说 in a semicircle。圆 circle 已在库里。",
+  "cefr": "C1",
+  "topic": "science",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 2.27,
+   "ipaSource": "espeak-ng+override",
+   "mediaReuseCandidate": false
   }
  },
  {
@@ -153793,6 +155818,100 @@
   }
  },
  {
+  "id": "shaver",
+  "w": "shaver",
+  "uk": "/ˈʃeɪvə/",
+  "us": "/ˈʃeɪvər/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "电动剃须刀",
+    "en": "an electric tool for shaving"
+   }
+  ],
+  "ex": [
+   {
+    "en": "This travel shaver fits in a small wash bag.",
+    "zh": "这只旅行用的电动剃须刀能放进小洗漱包。"
+   },
+   {
+    "en": "Before the early train, Hugo charged his shaver, packed the guard cap, and left the bathroom plug on the shelf.",
+    "zh": "早班火车出发前，Hugo 给电动剃须刀充了电，装上保护盖，把浴室插头留在架子上。"
+   }
+  ],
+  "col": [
+   "an electric shaver｜一只电动剃须刀",
+   "a travel shaver｜旅行电动剃须刀"
+  ],
+  "fam": [
+   "shave (v. 刮)",
+   "shaving (n. 修面)"
+  ],
+  "syn": [
+   "razor（剃须刀）"
+  ],
+  "ant": [],
+  "tip": "高考里的 shaver 通常指电动剃须刀。刮脸的人也可以叫 shaver，本卡以电器为主。动词 shave 和名词 razor 已在库里。",
+  "cefr": "C1",
+  "topic": "daily",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 2.79,
+   "ipaSource": "espeak-ng",
+   "mediaReuseCandidate": false
+  }
+ },
+ {
+  "id": "seashell",
+  "w": "seashell",
+  "uk": "/ˈsiːʃɛl/",
+  "us": "/ˈsiːʃɛl/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "海贝壳",
+    "en": "the empty shell of a sea animal"
+   }
+  ],
+  "ex": [
+   {
+    "en": "She pocketed one striped seashell.",
+    "zh": "她把一只带条纹的海贝壳放进了口袋。"
+   },
+   {
+    "en": "Along the tideline, Kofi found a seashell with a chipped edge and left the living crabs alone.",
+    "zh": "Kofi 在潮线边发现一只边缘缺损的海贝壳，没有去动那些活着的蟹。"
+   }
+  ],
+  "col": [
+   "a striped seashell｜一只带条纹的海贝壳",
+   "collect a seashell｜捡一只海贝壳"
+  ],
+  "fam": [
+   "sea (n. 海)",
+   "shell (n. 贝壳)"
+  ],
+  "syn": [
+   "shell（贝壳）"
+  ],
+  "ant": [],
+  "tip": "seashell 是海里软体动物留下的壳，按考纲连写，也可以分成 sea shell。sea 已在库里。",
+  "cefr": "C1",
+  "topic": "nature",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 2.39,
+   "ipaSource": "espeak-ng",
+   "mediaReuseCandidate": false
+  }
+ },
+ {
   "id": "gymnasium",
   "w": "gymnasium",
   "uk": "/dʒɪmˈneɪziəm/",
@@ -153837,6 +155956,99 @@
    "zipf": 3.19,
    "ipaSource": "espeak-ng+override",
    "mediaReuseCandidate": false
+  }
+ },
+ {
+  "id": "forgetful",
+  "w": "forgetful",
+  "uk": "/fəˈɡɛtfəl/",
+  "us": "/fərˈɡɛtfəl/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "健忘的",
+    "en": "often unable to remember things"
+   }
+  ],
+  "ex": [
+   {
+    "en": "A forgetful goalkeeper left both gloves on the bench.",
+    "zh": "健忘的守门员把两只手套都落在了长凳上。"
+   },
+   {
+    "en": "Because Tomas is forgetful about small objects, he clips a checklist inside his locker for keys, glasses, and the bus pass.",
+    "zh": "Tomas 容易忘掉小东西，所以他在储物柜里夹了一张清单，用来提醒自己带钥匙、眼镜和公交卡。"
+   }
+  ],
+  "col": [
+   "a forgetful student｜一个健忘的学生",
+   "be forgetful about names｜容易忘记名字"
+  ],
+  "fam": [
+   "forget (v. 忘记)",
+   "forgetfulness (n. 健忘)",
+   "forgetfully (adv. 健忘地)"
+  ],
+  "syn": [
+   "absent-minded（心不在焉的）"
+  ],
+  "ant": [],
+  "tip": "forgetful 形容人容易忘记。动词是 forget，名词是 forgetfulness。没有一个刚好相反的形容词，对照的动作是 remember。",
+  "cefr": "C1",
+  "topic": "daily",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 2.87,
+   "ipaSource": "espeak-ng",
+   "mediaReuseCandidate": false
+  }
+ },
+ {
+  "id": "stewardess",
+  "w": "stewardess",
+  "uk": "/ˌstjuːəˈdɛs/",
+  "us": "/ˈstuːərdɛs/",
+  "senses": [
+   {
+    "pos": "n.",
+    "zh": "女乘务员",
+    "en": "a woman who serves passengers, especially on a plane"
+   }
+  ],
+  "ex": [
+   {
+    "en": "A stewardess welcomed passengers in two languages.",
+    "zh": "一位女乘务员用两种语言迎接旅客。"
+   },
+   {
+    "en": "Once the cabin door shut, the stewardess pointed out the exits, then walked the aisle to check that every belt was fastened.",
+    "zh": "舱门关上后，女乘务员指出了紧急出口，再沿着过道检查每位旅客是否系好了安全带。"
+   }
+  ],
+  "col": [
+   "a cabin stewardess｜机舱女乘务员",
+   "the airline stewardess｜航空公司的女乘务员"
+  ],
+  "fam": [
+   "steward (n. 乘务员)",
+   "flight attendant (n. 空乘人员)"
+  ],
+  "syn": [],
+  "ant": [],
+  "tip": "stewardess 是女乘务员的旧称，多指空乘。现在更常说 flight attendant，不强调性别。steward 已在库里。本词仍是考纲词，分开记。",
+  "cefr": "C1",
+  "topic": "travel",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 2.62,
+   "ipaSource": "espeak-ng+override",
+   "mediaReuseCandidate": true
   }
  },
  {
@@ -153968,6 +156180,50 @@
    "source": "gaokao-outline-3500+wordfreq-zipf",
    "batch": 17,
    "zipf": 2.94,
+   "ipaSource": "espeak-ng",
+   "mediaReuseCandidate": true
+  }
+ },
+ {
+  "id": "centigrade",
+  "w": "centigrade",
+  "uk": "/ˈsɛntɪˌɡreɪd/",
+  "us": "/ˈsɛntɪˌɡreɪd/",
+  "senses": [
+   {
+    "pos": "adj.",
+    "zh": "摄氏的",
+    "en": "measured on the Celsius scale"
+   }
+  ],
+  "ex": [
+   {
+    "en": "Ice melts at about zero degrees centigrade.",
+    "zh": "冰大约在零摄氏度融化。"
+   },
+   {
+    "en": "Sofia read the greenhouse thermometer, called out eighteen degrees centigrade, and opened a roof vent before the seedlings wilted.",
+    "zh": "Sofia 看了温室温度计，报出十八摄氏度，并在幼苗蔫掉之前打开了屋顶通风口。"
+   }
+  ],
+  "col": [
+   "degrees centigrade｜摄氏度",
+   "twenty degrees centigrade｜二十摄氏度"
+  ],
+  "fam": [],
+  "syn": [
+   "Celsius（摄氏的）"
+  ],
+  "ant": [],
+  "tip": "三十摄氏度说 thirty degrees centigrade，degree 要一起出现。科学课现在更常说 Celsius。本卡第一义是形容词。",
+  "cefr": "C1",
+  "topic": "science",
+  "note": "",
+  "meta": {
+   "gaokaoFreq": "high",
+   "source": "gaokao-outline-3500+wordfreq-zipf",
+   "batch": 18,
+   "zipf": 2.47,
    "ipaSource": "espeak-ng",
    "mediaReuseCandidate": true
   }

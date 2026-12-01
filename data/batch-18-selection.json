@@ -1,0 +1,557 @@
+[
+ {
+  "id": "shopkeeper",
+  "w": "shopkeeper",
+  "zipf": 2.88,
+  "zipfRaw": 2.88,
+  "zipfVia": "shopkeeper",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "shopkeeper"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "forgetful",
+  "w": "forgetful",
+  "zipf": 2.87,
+  "zipfRaw": 2.87,
+  "zipfVia": "forgetful",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "spoonful",
+  "w": "spoonful",
+  "zipf": 2.87,
+  "zipfRaw": 2.87,
+  "zipfVia": "spoonful",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "pollute",
+  "w": "pollute",
+  "zipf": 2.86,
+  "zipfRaw": 2.86,
+  "zipfVia": "pollute",
+  "cefrj": [
+   {
+    "pos": "verb",
+    "cefr": "A2",
+    "headword": "pollute"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "grandparent",
+  "w": "grandparent",
+  "zipf": 2.83,
+  "zipfRaw": 2.83,
+  "zipfVia": "grandparent",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "A1",
+    "headword": "grandparent"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "punctual",
+  "w": "punctual",
+  "zipf": 2.83,
+  "zipfRaw": 2.83,
+  "zipfVia": "punctual",
+  "cefrj": [
+   {
+    "pos": "adjective",
+    "cefr": "B2",
+    "headword": "punctual"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "scold",
+  "w": "scold",
+  "zipf": 2.81,
+  "zipfRaw": 2.81,
+  "zipfVia": "scold",
+  "cefrj": [
+   {
+    "pos": "verb",
+    "cefr": "B1",
+    "headword": "scold"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "radium",
+  "w": "radium",
+  "zipf": 2.8,
+  "zipfRaw": 2.8,
+  "zipfVia": "radium",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "radium"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "terrify",
+  "w": "terrify",
+  "zipf": 2.8,
+  "zipfRaw": 2.8,
+  "zipfVia": "terrify",
+  "cefrj": [
+   {
+    "pos": "verb",
+    "cefr": "A2",
+    "headword": "terrify"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "washroom",
+  "w": "washroom",
+  "zipf": 2.8,
+  "zipfRaw": 2.8,
+  "zipfVia": "washroom",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "shaver",
+  "w": "shaver",
+  "zipf": 2.79,
+  "zipfRaw": 2.79,
+  "zipfVia": "shaver",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "overcoat",
+  "w": "overcoat",
+  "zipf": 2.77,
+  "zipfRaw": 2.77,
+  "zipfVia": "overcoat",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "overcoat"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "bridegroom",
+  "w": "bridegroom",
+  "zipf": 2.76,
+  "zipfRaw": 2.76,
+  "zipfVia": "bridegroom",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "toothache",
+  "w": "toothache",
+  "zipf": 2.76,
+  "zipfRaw": 2.76,
+  "zipfVia": "toothache",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "toothache"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "changeable",
+  "w": "changeable",
+  "zipf": 2.75,
+  "zipfRaw": 2.75,
+  "zipfVia": "changeable",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "minibus",
+  "w": "minibus",
+  "zipf": 2.75,
+  "zipfRaw": 2.75,
+  "zipfVia": "minibus",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "oilfield",
+  "w": "oilfield",
+  "zipf": 2.74,
+  "zipfRaw": 2.74,
+  "zipfVia": "oilfield",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "woollen",
+  "w": "woollen",
+  "zipf": 2.74,
+  "zipfRaw": 2.74,
+  "zipfVia": "woollen",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "congratulation",
+  "w": "congratulation",
+  "zipf": 2.73,
+  "zipfRaw": 2.73,
+  "zipfVia": "congratulation",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "fingernail",
+  "w": "fingernail",
+  "zipf": 2.73,
+  "zipfRaw": 2.73,
+  "zipfVia": "fingernail",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "fingernail"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "dictation",
+  "w": "dictation",
+  "zipf": 2.71,
+  "zipfRaw": 2.71,
+  "zipfVia": "dictation",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "headmistress",
+  "w": "headmistress",
+  "zipf": 2.68,
+  "zipfRaw": 2.68,
+  "zipfVia": "headmistress",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "raincoat",
+  "w": "raincoat",
+  "zipf": 2.68,
+  "zipfRaw": 2.68,
+  "zipfVia": "raincoat",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "raincoat"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "dumpling",
+  "w": "dumpling",
+  "zipf": 2.67,
+  "zipfRaw": 2.67,
+  "zipfVia": "dumpling",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "thermos",
+  "w": "thermos",
+  "zipf": 2.65,
+  "zipfRaw": 2.65,
+  "zipfVia": "thermos",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "ripen",
+  "w": "ripen",
+  "zipf": 2.64,
+  "zipfRaw": 2.64,
+  "zipfVia": "ripen",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "typist",
+  "w": "typist",
+  "zipf": 2.63,
+  "zipfRaw": 2.63,
+  "zipfVia": "typist",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "stewardess",
+  "w": "stewardess",
+  "zipf": 2.62,
+  "zipfRaw": 2.62,
+  "zipfVia": "stewardess",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "shortcoming",
+  "w": "shortcoming",
+  "zipf": 2.57,
+  "zipfRaw": 2.57,
+  "zipfVia": "shortcoming",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "dustbin",
+  "w": "dustbin",
+  "zipf": 2.56,
+  "zipfRaw": 2.56,
+  "zipfVia": "dustbin",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "dustbin"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "policewoman",
+  "w": "policewoman",
+  "zipf": 2.54,
+  "zipfRaw": 2.54,
+  "zipfVia": "policewoman",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "A2",
+    "headword": "policewoman"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "sharpener",
+  "w": "sharpener",
+  "zipf": 2.53,
+  "zipfRaw": 2.53,
+  "zipfVia": "sharpener",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "westwards",
+  "w": "westwards",
+  "zipf": 2.51,
+  "zipfRaw": 2.51,
+  "zipfVia": "westwards",
+  "cefrj": [
+   {
+    "pos": "adverb",
+    "cefr": "B1",
+    "headword": "westwards"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "airmail",
+  "w": "airmail",
+  "zipf": 2.5,
+  "zipfRaw": 2.5,
+  "zipfVia": "airmail",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "astonish",
+  "w": "astonish",
+  "zipf": 2.47,
+  "zipfRaw": 2.47,
+  "zipfVia": "astonish",
+  "cefrj": [
+   {
+    "pos": "verb",
+    "cefr": "B2",
+    "headword": "astonish"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "centigrade",
+  "w": "centigrade",
+  "zipf": 2.47,
+  "zipfRaw": 2.47,
+  "zipfVia": "centigrade",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "centigrade"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "seashell",
+  "w": "seashell",
+  "zipf": 2.39,
+  "zipfRaw": 2.39,
+  "zipfVia": "seashell",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "sunburnt",
+  "w": "sunburnt",
+  "zipf": 2.36,
+  "zipfRaw": 2.36,
+  "zipfVia": "sunburnt",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "schoolmate",
+  "w": "schoolmate",
+  "zipf": 2.32,
+  "zipfRaw": 2.32,
+  "zipfVia": "schoolmate",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B1",
+    "headword": "schoolmate"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "saleswoman",
+  "w": "saleswoman",
+  "zipf": 2.28,
+  "zipfRaw": 2.28,
+  "zipfVia": "saleswoman",
+  "cefrj": [
+   {
+    "pos": "noun",
+    "cefr": "B2",
+    "headword": "saleswoman"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "semicircle",
+  "w": "semicircle",
+  "zipf": 2.27,
+  "zipfRaw": 2.27,
+  "zipfVia": "semicircle",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "retell",
+  "w": "retell",
+  "zipf": 2.24,
+  "zipfRaw": 2.24,
+  "zipfVia": "retell",
+  "cefrj": [
+   {
+    "pos": "verb",
+    "cefr": "B1",
+    "headword": "retell"
+   }
+  ],
+  "cefrj_via": null
+ },
+ {
+  "id": "trolleybus",
+  "w": "trolleybus",
+  "zipf": 2.06,
+  "zipfRaw": 2.06,
+  "zipfVia": "trolleybus",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "greengrocer",
+  "w": "greengrocer",
+  "zipf": 2.04,
+  "zipfRaw": 2.04,
+  "zipfVia": "greengrocer",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "schoolbag",
+  "w": "schoolbag",
+  "zipf": 1.75,
+  "zipfRaw": 1.75,
+  "zipfVia": "schoolbag",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "salesgirl",
+  "w": "salesgirl",
+  "zipf": 1.7,
+  "zipfRaw": 1.7,
+  "zipfVia": "salesgirl",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "videophone",
+  "w": "videophone",
+  "zipf": 1.57,
+  "zipfRaw": 1.57,
+  "zipfVia": "videophone",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "ambassadress",
+  "w": "ambassadress",
+  "zipf": 1.42,
+  "zipfRaw": 1.42,
+  "zipfVia": "ambassadress",
+  "cefrj": [],
+  "cefrj_via": null
+ },
+ {
+  "id": "stateswoman",
+  "w": "stateswoman",
+  "zipf": 1.26,
+  "zipfRaw": 1.26,
+  "zipfVia": "stateswoman",
+  "cefrj": [],
+  "cefrj_via": null
+ }
+]
