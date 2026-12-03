@@ -1,5 +1,5 @@
 {
-  "source": "A sentence file may play only when the current example normalizes to verified[id][index]. Kokoro slots were synthesized locally from that exact text with kokoro-onnx 0.6.1, voice af_heart, lang en-us, speed 1.0. Retained slots are upstream recordings whose script still matches; they were not regenerated. verified clips are US English unless clipAccent says otherwise. high/0 remains the British ElevenLabs everyday clip. Retained second examples remain US ElevenLabs. Kokoro clips are US af_heart and must not be described as British. A later text edit that does not update this script fails validation and withholds playback. Batch 15 added 400 new-card examples with the same Kokoro voice, language, and speed. Older verified scripts were not regenerated. Batch 16 added 400 new-card examples with the same Kokoro voice, language, and speed. Older verified scripts were not regenerated. Batch 17 added 400 new-card examples with the same Kokoro voice, language, and speed. Older verified scripts were not regenerated.",
+  "source": "A sentence file may play only when the current example normalizes to verified[id][index]. Kokoro slots were synthesized locally from that exact text with kokoro-onnx 0.6.1, voice af_heart, lang en-us, speed 1.0. Retained slots are upstream recordings whose script still matches; they were not regenerated. verified clips are US English unless clipAccent says otherwise. high/0 remains the British ElevenLabs everyday clip. Retained second examples remain US ElevenLabs. Kokoro clips are US af_heart and must not be described as British. A later text edit that does not update this script fails validation and withholds playback. Batch 15 added 400 new-card examples with the same Kokoro voice, language, and speed. Older verified scripts were not regenerated. Batch 16 added 400 new-card examples with the same Kokoro voice, language, and speed. Older verified scripts were not regenerated. Batch 17 added 400 new-card examples with the same Kokoro voice, language, and speed. Older verified scripts were not regenerated. Batch 18 added 98 new-card examples with the same Kokoro voice, language, and speed. Older verified scripts were not regenerated.",
   "generator": {
     "engine": "kokoro-onnx",
     "engineVersion": "0.6.1",
@@ -19189,6 +19189,202 @@
     "bean-curd": {
       "0": "for lunch, lila fried bean curd with greens.",
       "1": "in the home kitchen, lila cubed bean curd, warmed it in a light soup, and added spinach at the end."
+    },
+    "shopkeeper": {
+      "0": "the corner shopkeeper counted the change twice.",
+      "1": "when the tea delivery came, the shopkeeper checked every crate against the invoice before unlocking the storeroom."
+    },
+    "forgetful": {
+      "0": "a forgetful goalkeeper left both gloves on the bench.",
+      "1": "because tomas is forgetful about small objects, he clips a checklist inside his locker for keys, glasses, and the bus pass."
+    },
+    "spoonful": {
+      "0": "stir one spoonful of honey into the ginger tea.",
+      "1": "while the porridge was still hot, ines measured a level spoonful of brown sugar and let it melt before she tasted it."
+    },
+    "pollute": {
+      "0": "dye waste can pollute this narrow stream.",
+      "1": "after the water test, the science club showed how a cracked pipe could pollute the fish pond, then drafted a cleanup note for the town office."
+    },
+    "grandparent": {
+      "0": "only one grandparent still lives on that farm.",
+      "1": "on quiet sundays, leila video-calls a grandparent, asks about the pear trees, and copies any family story into her notebook."
+    },
+    "punctual": {
+      "0": "the ferry is punctual even in rough weather.",
+      "1": "teachers trust a punctual monitor, because the register, the keys, and the late list are ready when the bell rings."
+    },
+    "scold": {
+      "0": "do not scold a child for asking a question.",
+      "1": "instead of shouting, the tutor refused to scold amina in front of everyone and asked her to rewrite the paragraph after lunch."
+    },
+    "radium": {
+      "0": "radium appears in the chemistry chapter on elements.",
+      "1": "the history-of-science unit describes how marie curie investigated radium, and the margin note says the metal belongs in a proper laboratory."
+    },
+    "terrify": {
+      "0": "sudden thunder can terrify a small dog.",
+      "1": "the storm documentary did not terrify the children, because the host named each cloud before the speakers grew loud."
+    },
+    "washroom": {
+      "0": "the washroom on the second floor is being cleaned.",
+      "1": "visitors follow the blue signs to the washroom beside the gym, where soap and paper towels sit by the sinks."
+    },
+    "shaver": {
+      "0": "this travel shaver fits in a small wash bag.",
+      "1": "before the early train, hugo charged his shaver, packed the guard cap, and left the bathroom plug on the shelf."
+    },
+    "overcoat": {
+      "0": "his overcoat was too warm for the heated classroom.",
+      "1": "yasmin hung her overcoat by the door, shook the sleet from the collar, and kept a lighter jacket for the afternoon lab."
+    },
+    "bridegroom": {
+      "0": "the bridegroom waited by the chapel door.",
+      "1": "during the rehearsal, the bridegroom practiced the vow slowly, and the bride reminded him where to stand."
+    },
+    "toothache": {
+      "0": "a toothache kept nia awake after midnight.",
+      "1": "nia told the school nurse about the toothache, skipped the hard apple at lunch, and booked a dentist for thursday."
+    },
+    "changeable": {
+      "0": "april weather on the coast is famously changeable.",
+      "1": "because the mountain forecast is changeable, hikers pack both a sun hat and a waterproof shell even when the morning looks clear."
+    },
+    "minibus": {
+      "0": "our minibus seats fourteen students and one driver.",
+      "1": "the museum booked a minibus with seat belts, and the driver counted heads again before leaving the school gate."
+    },
+    "oilfield": {
+      "0": "that oilfield lies far north of the port.",
+      "1": "in geography, we locate the oilfield on a map, mark the pipeline, and discuss why towns nearby watch the water carefully."
+    },
+    "woollen": {
+      "0": "she bought a woollen scarf at the winter market.",
+      "1": "the woollen blanket smelled of cedar, so chioma aired it on the balcony before putting it on the guest bed."
+    },
+    "congratulation": {
+      "0": "one congratulation arrived on a handwritten card.",
+      "1": "the team read each congratulation aloud, then pinned the cards above the score sheet so younger players could see them."
+    },
+    "fingernail": {
+      "0": "blue ink stained one fingernail during art.",
+      "1": "before the lab, students scrubbed each fingernail so no paint or food remained under the nail."
+    },
+    "dictation": {
+      "0": "friday's dictation includes twenty short words.",
+      "1": "during dictation, mr. okonkwo reads each sentence twice, pauses, and only then lets the class check the spelling."
+    },
+    "headmistress": {
+      "0": "the headmistress opened the prize meeting at noon.",
+      "1": "as headmistress, mrs. rahman welcomed the new class, introduced the librarians, and kept the timetable on one page."
+    },
+    "raincoat": {
+      "0": "bring a raincoat if those clouds stay low.",
+      "1": "willa folded the raincoat into her schoolbag, because the walk from the station has no shelter when the rain starts."
+    },
+    "dumpling": {
+      "0": "we boiled each dumpling in a clear vegetable soup.",
+      "1": "at the winter table, bao pinched every dumpling shut, lined them on a floured tray, and saved the sweet ones for last."
+    },
+    "thermos": {
+      "0": "a thermos of barley tea stayed hot until noon.",
+      "1": "hikers passed around one thermos, poured small cups, and capped it quickly so the tea would not cool on the ridge."
+    },
+    "ripen": {
+      "0": "green tomatoes ripen on a sunny windowsill.",
+      "1": "the orchard workers let the pears ripen on the branch, then pick only the ones that smell sweet."
+    },
+    "typist": {
+      "0": "the typist finished the letter before noon.",
+      "1": "a careful typist checked the names against the list, saved two copies, and left the signed page for the office manager."
+    },
+    "stewardess": {
+      "0": "a stewardess welcomed passengers in two languages.",
+      "1": "once the cabin door shut, the stewardess pointed out the exits, then walked the aisle to check that every belt was fastened."
+    },
+    "shortcoming": {
+      "0": "impatience is his only real shortcoming.",
+      "1": "the review calls weak labels the one shortcoming, then lists three changes before the next trial."
+    },
+    "dustbin": {
+      "0": "please drop the peel into the dustbin.",
+      "1": "after the picnic, volunteers wheeled the dustbin to the gate and sorted bottles before the truck arrived."
+    },
+    "policewoman": {
+      "0": "a policewoman directed cars at the flooded crossing.",
+      "1": "the policewoman asked witnesses to wait by the bakery, wrote down the plate number, and called another officer for help."
+    },
+    "sharpener": {
+      "0": "this sharpener chews up soft pencils.",
+      "1": "before the sketching test, lena borrowed a sharpener, emptied the shavings into the bin, and returned it to the pencil tray."
+    },
+    "westwards": {
+      "0": "the river flows westwards toward the sea.",
+      "1": "from the ridge, the path runs westwards for two kilometres, then drops into a valley of pine trees."
+    },
+    "airmail": {
+      "0": "send the contract by airmail on monday.",
+      "1": "the clerk weighed the parcel, marked it airmail, and told us the letter would leave on the evening flight."
+    },
+    "astonish": {
+      "0": "the quiet score did not astonish the judges.",
+      "1": "what did astonish the judges was the encore, a solo the pianist had not listed on the printed programme."
+    },
+    "centigrade": {
+      "0": "ice melts at about zero degrees centigrade.",
+      "1": "sofia read the greenhouse thermometer, called out eighteen degrees centigrade, and opened a roof vent before the seedlings wilted."
+    },
+    "seashell": {
+      "0": "she pocketed one striped seashell.",
+      "1": "along the tideline, kofi found a seashell with a chipped edge and left the living crabs alone."
+    },
+    "sunburnt": {
+      "0": "his ears looked sunburnt after the regatta.",
+      "1": "when the rowers came back sunburnt, the coach passed out hats and moved the picnic under the trees."
+    },
+    "schoolmate": {
+      "0": "my schoolmate plays cello in the lunch hall.",
+      "1": "a schoolmate from the year above helped mei find the lost recorder, even though they were not in the same class."
+    },
+    "saleswoman": {
+      "0": "the saleswoman explained the warranty twice.",
+      "1": "at the camera counter, the saleswoman compared two lenses, wrote the price, and did not rush the customer."
+    },
+    "semicircle": {
+      "0": "chairs formed a semicircle around the piano.",
+      "1": "in geometry, a semicircle has a straight diameter, and the curved part is exactly half of the full circle."
+    },
+    "retell": {
+      "0": "please retell the fable in your own words.",
+      "1": "after hearing the folktale once, oscar had to retell it without looking at the book, keeping the ending unchanged."
+    },
+    "trolleybus": {
+      "0": "a trolleybus glided under the overhead wires.",
+      "1": "when the wires lost power, the trolleybus stopped at the corner and passengers walked to the next tram stop."
+    },
+    "greengrocer": {
+      "0": "the greengrocer stacked lemons in a pyramid.",
+      "1": "before closing, the greengrocer reduced the price of soft peaches and gave the last herbs to the soup kitchen."
+    },
+    "schoolbag": {
+      "0": "her schoolbag holds a flute and two apples.",
+      "1": "ziad emptied his schoolbag onto the desk, found the missing graph paper, and packed the heavy atlas at the bottom."
+    },
+    "salesgirl": {
+      "0": "ask the salesgirl where the paintbrushes are.",
+      "1": "the salesgirl wrapped the brushes in paper, counted the change carefully, and pointed to the receipt on the counter."
+    },
+    "videophone": {
+      "0": "a videophone let the cousins see the birthday cake.",
+      "1": "grandfather answered on the videophone, waved at the cake, and asked the cousins to speak one at a time."
+    },
+    "ambassadress": {
+      "0": "the ambassadress signed the cultural agreement.",
+      "1": "at the reception, the ambassadress greeted the student choir, thanked the hosts, and kept her remarks under three minutes."
+    },
+    "stateswoman": {
+      "0": "the speech quotes a stateswoman from the 1960s.",
+      "1": "our textbook prints a speech by a stateswoman who asks two cities to share one river, and the question asks why she rejects a hasty vote."
     }
   }
 }

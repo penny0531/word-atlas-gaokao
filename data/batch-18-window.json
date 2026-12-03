@@ -1,0 +1,424 @@
+{
+ "outlineLinesWc": 3530,
+ "uniqueHeadwords": 3487,
+ "catalogBefore": 3397,
+ "selected": 49,
+ "catalogAfter": 3446,
+ "first": {
+  "id": "shopkeeper",
+  "w": "shopkeeper",
+  "zipf": 2.88
+ },
+ "last": {
+  "id": "stateswoman",
+  "w": "stateswoman",
+  "zipf": 1.26
+ },
+ "zipfCounts": {
+  "2.88": 1,
+  "2.87": 2,
+  "2.86": 1,
+  "2.83": 2,
+  "2.81": 1,
+  "2.8": 3,
+  "2.79": 1,
+  "2.77": 1,
+  "2.76": 2,
+  "2.75": 2,
+  "2.74": 2,
+  "2.73": 2,
+  "2.71": 1,
+  "2.68": 2,
+  "2.67": 1,
+  "2.65": 1,
+  "2.64": 1,
+  "2.63": 1,
+  "2.62": 1,
+  "2.57": 1,
+  "2.56": 1,
+  "2.54": 1,
+  "2.53": 1,
+  "2.51": 1,
+  "2.5": 1,
+  "2.47": 2,
+  "2.39": 1,
+  "2.36": 1,
+  "2.32": 1,
+  "2.28": 1,
+  "2.27": 1,
+  "2.24": 1,
+  "2.06": 1,
+  "2.04": 1,
+  "1.75": 1,
+  "1.7": 1,
+  "1.57": 1,
+  "1.42": 1,
+  "1.26": 1
+ },
+ "inWindowSkips": [
+  {
+   "id": "p-e",
+   "w": "P.E.",
+   "zipf": 2.79,
+   "reason": "already-on-main-as-another-spelling",
+   "catalogId": "pe"
+  },
+  {
+   "id": "moslem",
+   "w": "Moslem",
+   "zipf": 2.56,
+   "reason": "already-on-main-as-another-spelling",
+   "catalogId": "muslim"
+  },
+  {
+   "id": "centimetre",
+   "w": "centimetre",
+   "zipf": 2.55,
+   "reason": "already-on-main-as-another-spelling",
+   "catalogId": "centimeter"
+  },
+  {
+   "id": "vcd",
+   "w": "VCD",
+   "zipf": 2.13,
+   "reason": "already-on-main-as-another-spelling",
+   "catalogId": "versatile-compact-disk"
+  },
+  {
+   "id": "kilogramme",
+   "w": "kilogramme",
+   "zipf": 1.66,
+   "reason": "already-on-main-as-another-spelling",
+   "catalogId": "kilogram"
+  },
+  {
+   "id": "gramme",
+   "w": "gramme",
+   "zipf": 1.64,
+   "reason": "already-on-main-as-another-spelling",
+   "catalogId": "gram"
+  }
+ ],
+ "aliasSkips": [
+  {
+   "id": "p-e",
+   "w": "P.E.",
+   "zipf": 2.79,
+   "catalogId": "pe"
+  },
+  {
+   "id": "moslem",
+   "w": "Moslem",
+   "zipf": 2.56,
+   "catalogId": "muslim"
+  },
+  {
+   "id": "centimetre",
+   "w": "centimetre",
+   "zipf": 2.55,
+   "catalogId": "centimeter"
+  },
+  {
+   "id": "vcd",
+   "w": "VCD",
+   "zipf": 2.13,
+   "catalogId": "versatile-compact-disk"
+  },
+  {
+   "id": "kilogramme",
+   "w": "kilogramme",
+   "zipf": 1.66,
+   "catalogId": "kilogram"
+  },
+  {
+   "id": "gramme",
+   "w": "gramme",
+   "zipf": 1.64,
+   "catalogId": "gram"
+  }
+ ],
+ "closedClassNotAdded": [
+  "a",
+  "an",
+  "and",
+  "are",
+  "be",
+  "being",
+  "but",
+  "he",
+  "her",
+  "him",
+  "his",
+  "i",
+  "is",
+  "it",
+  "its",
+  "me",
+  "my",
+  "of",
+  "or",
+  "our",
+  "she",
+  "the",
+  "their",
+  "them",
+  "they",
+  "to",
+  "us",
+  "we",
+  "you",
+  "your"
+ ],
+ "stillMissingOutsideWindow": [
+  {
+   "id": "the",
+   "w": "the",
+   "zipf": 7.73
+  },
+  {
+   "id": "to",
+   "w": "to",
+   "zipf": 7.43
+  },
+  {
+   "id": "and",
+   "w": "and",
+   "zipf": 7.41
+  },
+  {
+   "id": "of",
+   "w": "of",
+   "zipf": 7.4
+  },
+  {
+   "id": "a",
+   "w": "a",
+   "zipf": 7.36
+  },
+  {
+   "id": "i",
+   "w": "I",
+   "zipf": 7.09
+  },
+  {
+   "id": "is",
+   "w": "is",
+   "zipf": 7.07
+  },
+  {
+   "id": "you",
+   "w": "you",
+   "zipf": 6.98
+  },
+  {
+   "id": "it",
+   "w": "it",
+   "zipf": 6.95
+  },
+  {
+   "id": "be",
+   "w": "be",
+   "zipf": 6.79
+  },
+  {
+   "id": "are",
+   "w": "are",
+   "zipf": 6.74
+  },
+  {
+   "id": "he",
+   "w": "he",
+   "zipf": 6.69
+  },
+  {
+   "id": "but",
+   "w": "but",
+   "zipf": 6.63
+  },
+  {
+   "id": "my",
+   "w": "my",
+   "zipf": 6.57
+  },
+  {
+   "id": "or",
+   "w": "or",
+   "zipf": 6.54
+  },
+  {
+   "id": "we",
+   "w": "we",
+   "zipf": 6.54
+  },
+  {
+   "id": "an",
+   "w": "an",
+   "zipf": 6.53
+  },
+  {
+   "id": "your",
+   "w": "your",
+   "zipf": 6.53
+  },
+  {
+   "id": "his",
+   "w": "his",
+   "zipf": 6.51
+  },
+  {
+   "id": "they",
+   "w": "they",
+   "zipf": 6.5
+  },
+  {
+   "id": "me",
+   "w": "me",
+   "zipf": 6.48
+  },
+  {
+   "id": "their",
+   "w": "their",
+   "zipf": 6.33
+  },
+  {
+   "id": "her",
+   "w": "her",
+   "zipf": 6.3
+  },
+  {
+   "id": "she",
+   "w": "she",
+   "zipf": 6.26
+  },
+  {
+   "id": "them",
+   "w": "them",
+   "zipf": 6.19
+  },
+  {
+   "id": "its",
+   "w": "its",
+   "zipf": 6.14
+  },
+  {
+   "id": "our",
+   "w": "our",
+   "zipf": 6.14
+  },
+  {
+   "id": "him",
+   "w": "him",
+   "zipf": 6.11
+  },
+  {
+   "id": "us",
+   "w": "us",
+   "zipf": 6.04
+  },
+  {
+   "id": "being",
+   "w": "being",
+   "zipf": 5.95
+  },
+  {
+   "id": "am",
+   "w": "am",
+   "zipf": 5.78
+  }
+ ],
+ "leftoversSameZipf": [],
+ "nextNewHeadword": null,
+ "media": {
+  "plate": 23,
+  "missingPlate": [
+   "shopkeeper",
+   "forgetful",
+   "shaver",
+   "bridegroom",
+   "oilfield",
+   "fingernail",
+   "dictation",
+   "headmistress",
+   "dumpling",
+   "thermos",
+   "shortcoming",
+   "policewoman",
+   "sharpener",
+   "westwards",
+   "seashell",
+   "sunburnt",
+   "schoolmate",
+   "saleswoman",
+   "semicircle",
+   "trolleybus",
+   "greengrocer",
+   "schoolbag",
+   "salesgirl",
+   "videophone",
+   "ambassadress",
+   "stateswoman"
+  ],
+  "uk": 23,
+  "us": 23,
+  "missingUk": [
+   "shopkeeper",
+   "forgetful",
+   "shaver",
+   "bridegroom",
+   "oilfield",
+   "fingernail",
+   "dictation",
+   "headmistress",
+   "dumpling",
+   "thermos",
+   "shortcoming",
+   "policewoman",
+   "sharpener",
+   "westwards",
+   "seashell",
+   "sunburnt",
+   "schoolmate",
+   "saleswoman",
+   "semicircle",
+   "trolleybus",
+   "greengrocer",
+   "schoolbag",
+   "salesgirl",
+   "videophone",
+   "ambassadress",
+   "stateswoman"
+  ],
+  "missingUs": [
+   "shopkeeper",
+   "forgetful",
+   "shaver",
+   "bridegroom",
+   "oilfield",
+   "fingernail",
+   "dictation",
+   "headmistress",
+   "dumpling",
+   "thermos",
+   "shortcoming",
+   "policewoman",
+   "sharpener",
+   "westwards",
+   "seashell",
+   "sunburnt",
+   "schoolmate",
+   "saleswoman",
+   "semicircle",
+   "trolleybus",
+   "greengrocer",
+   "schoolbag",
+   "salesgirl",
+   "videophone",
+   "ambassadress",
+   "stateswoman"
+  ],
+  "unusedEx": 23,
+  "unusedEx2": 1
+ },
+ "zipfViaNotSelf": [],
+ "batch17Check": "applaud→bean-curd reproduced; shopkeeper is the first new headword"
+}
